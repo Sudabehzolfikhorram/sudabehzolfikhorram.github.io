@@ -1,0 +1,25 @@
+// The same help as checkContact gives, in Persian.
+const SAME: Record<string, string> = {
+  "An email can’t contain spaces.": "ایمیل نمی‌تواند فاصله داشته باشد.",
+  "An email has exactly one @.": "ایمیل فقط یک @ دارد.",
+  "Add the part before the @.": "بخش قبل از @ را هم بنویسید.",
+  "The part before the @ is too long (64 characters max).": "بخش قبل از @ خیلی طولانی است (حداکثر ۶۴ نویسه).",
+  "Dots can’t start, end or repeat before the @.": "قبل از @، نقطه نمی‌تواند اول یا آخر بیاید یا پشت هم تکرار شود.",
+  "The part before the @ has a character emails can’t use.": "بخش قبل از @ نویسه‌ای دارد که در ایمیل مجاز نیست.",
+  "Add the domain after the @, like gmail.com.": "بعد از @ دامنه را بنویسید، مثل gmail.com.",
+  "That email is too long.": "این ایمیل خیلی طولانی است.",
+  "The domain needs an ending, like .com.": "دامنه پسوند می‌خواهد، مثل ‎.com.",
+  "The domain after the @ isn’t valid.": "دامنه بعد از @ درست نیست.",
+  "The domain ending isn’t valid, like .com or .ir.": "پسوند دامنه درست نیست. مثلاً ‎.com یا ‎.ir.",
+  "Add your Telegram username after the @.": "بعد از @ نام کاربری تلگرام را بنویسید.",
+  "Telegram usernames use only English letters, numbers and _.": "نام کاربری تلگرام فقط حروف انگلیسی، عدد و _ دارد.",
+  "Telegram usernames start with a letter.": "نام کاربری تلگرام با حرف شروع می‌شود.",
+  "Telegram usernames are 5 to 32 characters long.": "نام کاربری تلگرام بین ۵ تا ۳۲ نویسه است.",
+  "Telegram usernames can’t end with _ or have __ in a row.": "نام کاربری تلگرام نمی‌تواند به _ ختم شود یا دو _ پشت هم داشته باشد.",
+  "Phone numbers have at most 15 digits.": "شماره تلفن حداکثر ۱۵ رقم دارد.",
+  "Add the country code, like +44 or +98.": "کد کشور را هم بنویسید، مثل ‎+44 یا ‎+98.",
+  "Iranian mobile numbers have 11 digits, like 0912 345 6789.": "شماره موبایل ایران ۱۱ رقم دارد، مثل ۰۹۱۲۳۴۵۶۷۸۹.",
+  "Iranian mobiles look like 0912 345 6789 or +98 912 345 6789.": "شماره موبایل ایران این شکلی است: ۰۹۱۲۳۴۵۶۷۸۹.",
+  "Add an email, a phone number, or a Telegram username starting with @.": "یک ایمیل، شماره تلفن یا نام کاربری تلگرام که با @ شروع می‌شود بنویسید.",
+};
+export const inPersian = (error = "") => SAME[error] ?? "این شماره کامل به نظر نمی‌رسد. کد کشور و تعداد رقم‌ها را ببینید.";

@@ -5,7 +5,7 @@ import { answer, intents } from "../src/lib/assistant.ts";
 import { cases } from "./assistant-cases.mjs";
 
 const lines = [
-  "# جواب‌های آماده‌ی دستیار «از من بپرسید»",
+  "# جواب‌های آماده دستیار «از من بپرسید»",
   "",
   "> این فایل خودکار از `src/lib/assistant.ts` ساخته می‌شود (`npm run docs:assistant`)؛ دستی ویرایشش نکنید.",
   "",

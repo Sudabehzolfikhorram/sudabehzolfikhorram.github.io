@@ -89,7 +89,7 @@ export const heldout = [
   ["is she vegan", ""],
   ["what car does she drive", ""],
   ["what is her opinion on the latest iphone", ""],
-  ["رنگ مورد علاقت چیه", ""],
+  ["رنگ مورد علاقت چیه", "taste"],
   ["فوتبال دوست داری؟", ""],
   ["what's the capital of france", ""],
   ["can she speak german", ["languages", ""]],
@@ -123,7 +123,7 @@ export const heldout = [
   ["can i get the pdf resume", "cv"], ["whats the hardest part of design for you", "challenge"],
   ["what's tamdid about", "tamdid"], ["is kudos still used", "kudos"], ["did remeet win something", "remeet"],
   // should go to Sudabeh
-  ["does she have siblings", ""], ["what's her favourite season", ""], ["does she smoke", ""], ["what's her height", ""],
-  ["کدوم شهر بدنیا اومدی", ["location", "personal", ""]], ["do you like dogs", ""], ["what's her favorite series", ""],
+  ["does she have siblings", ""], ["what's her favourite season", "nature"], ["does she smoke", ""], ["what's her height", ""],
+  ["کدوم شهر بدنیا اومدی", ["location", "personal", ""]], ["do you like dogs", ""], ["what's her favorite series", "films"],
   ["can she cook", ""], ["what's 2+2", ""], ["who is the president of iran", ["offTopic", ""]],
 ];

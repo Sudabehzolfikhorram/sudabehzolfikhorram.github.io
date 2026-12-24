@@ -204,14 +204,28 @@ export function visitorId() {
   }
 }
 
-/** Opens the visitor's mail app with their message addressed to Sudabeh. */
-export function sendByEmail({ message, contact, topic }: Outgoing) {
+/** A link that opens the visitor's mail app with their message already in it, addressed to Sudabeh. */
+export function mailLink({ message, contact, topic }: Outgoing) {
   const subject = encodeURIComponent(topic ? `${SUBJECT} · ${topic}` : SUBJECT);
   const body = encodeURIComponent(contact ? `${message}\n\nReach me at: ${contact}` : message);
-  window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
+  return `mailto:${site.email}?subject=${subject}&body=${body}`;
 }
 
+export function sendByEmail(out: Outgoing) {
+  window.location.href = mailLink(out);
+}
+
+/** One dropped connection is not a failure: wait a moment and try once more before giving up. */
 async function post(payload: Record<string, string>) {
+  try {
+    return await postOnce(payload);
+  } catch {
+    await new Promise((r) => setTimeout(r, 1500));
+    return postOnce(payload);
+  }
+}
+
+async function postOnce(payload: Record<string, string>) {
   // text/plain keeps this a simple request, so the browser skips a CORS preflight Apps Script can't answer.
   const res = await fetch(site.contactEndpoint, {
     method: "POST",

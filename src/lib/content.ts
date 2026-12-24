@@ -88,16 +88,17 @@ export const experience: Role[] = [
   {
     company: "Algonet", title: "Product & Brand Designer", type: "Full-time", mode: "On-site", start: "2026-04", end: null,
     summary: "Atlas: an AI platform that reads how a company really works.",
-    about: "Product design for B2B platforms built for large companies with 200+ employees: monitoring systems, ERP modules and data-heavy dashboards, from new products to redesigns of live ones. I design Atlas, an AI platform that analyses how a company works and suggests simpler processes, and maintain a custom design system with production-ready components. On the brand side, I designed Algonet’s visual identity, brand book, brochure and the environmental identity for the office.",
+    about: "I design software for companies with 200+ employees: monitoring, ERP modules and dashboards full of data. I designed and vibe coded IAPS, a map of import routes, and I design Atlas, an AI platform that suggests simpler ways to work. I look after the design system behind them, and I gave Algonet its look, from the brand book to the office.",
     cases: [
+      { slug: "iaps", label: "IAPS" },
       { slug: "atlas", label: "Atlas" },
       { slug: "investment-advisor", label: "Investment Advisor" },
     ],
   },
   {
-    company: "AzMan", logo: "azman", title: "Product Designer", type: "Full-time", mode: "Remote", start: "2025-10", end: "2026-09",
+    company: "AzMan", logo: "azman", title: "Product Designer", type: "Full-time", mode: "Remote", start: "2025-10", end: "2026-11",
     summary: "Three connected products: a marketplace, a field tool and the ERP behind them.",
-    about: "I designed AzMan, a services marketplace, end to end, along with the two tools that run it, as one connected system. In the marketplace, customers describe what they need, compare experts and follow a request to completion. In Hamgam Saz, field experts’ call reports, follow-ups and contact history stay in sync. In the ERP, roles, access levels and scopes decide who can see and approve what, with documents and contracts in one place.",
+    about: "One marketplace, and the two tools that keep it running. I designed all three as one system. In AzMan, customers say what they need, compare offers and follow a request to the end. In Hamgam Saz, field experts keep their calls, follow-ups and contact history in sync. In the ERP, roles and access levels decide who sees and approves what, with documents and contracts in one place.",
     cases: [
       { slug: "azman", label: "AzMan" },
       { slug: "azman-erp", label: "ERP" },
@@ -105,29 +106,29 @@ export const experience: Role[] = [
     ],
   },
   {
-    company: "Novin Host", logo: "novinhost", title: "Product Designer", type: "Project-based", mode: "Remote", start: "2026-06", end: "2026-09",
+    company: "Novin Host", logo: "novinhost", title: "Solo Product Designer", type: "Project-based", mode: "Remote", start: "2026-06", end: "2026-11",
     summary: "A redesign for a 15-year-old hosting brand.",
-    about: "A redesign that makes Novin Host feel current and easier to choose from, without customers feeling it changed: services first, an easier way to choose a server location, and one consistent visual system. I redesigned the main pages before the collaboration ended in September 2026.",
+    about: "“Make it modern, but don’t let our customers feel that we’ve changed.” That was the brief, from a hosting company with more than 15 years behind it. I put the services first, made it easier to choose a server location, and gave every page the same visual system. The new pages were delivered in November 2026.",
     cases: [{ slug: "novinhost", label: "Novin Host" }],
     link: { label: "novinhost.org", href: "https://www.novinhost.org/" },
   },
   {
-    company: "Kaaryar Studio", logo: "kaaryar", title: "Product Designer", type: "Project-based", mode: "Remote", start: "2025-09", end: "2026-01",
+    company: "Kaaryar Studio", logo: "kaaryar", title: "Solo Product Designer", type: "Project-based", mode: "Remote", start: "2025-09", end: "2026-01",
     summary: "A website redesign for a social-impact design studio.",
-    about: "A redesign for a social-impact studio that puts Kaaryar graduates on real client projects. I restructured the site so each of its four pages has one clear job, built a mood board, style board and compact design system on the studio’s brand, and designed every section mobile first.",
+    about: "Here, Kaaryar’s graduates build real products for clients. The site had to make that easy to understand. I gave each of its four pages one job, built a small design system on the studio’s own brand, and designed every section for the phone first.",
     cases: [{ slug: "kaaryar", label: "Kaaryar Studio" }],
     link: { label: "Live site: studio.kaaryar.ir", href: "https://studio.kaaryar.ir/" },
   },
   {
     company: "Tamdid", logo: "tamdid", title: "Solo Product Designer", type: "Project-based", mode: "Remote", start: "2025-08", end: "2026-06",
     summary: "Solo designer on a fintech product, from idea to development.",
-    about: "Subscriptions, wallet and payments in one product. I designed it alone, from the first idea to development: mobile first, then web in light and dark themes, with light gamification that keeps users on top of their renewals and a custom design system shared by mobile and web.",
+    about: "Phone top-ups, data packages and game credit, paid from one wallet. I was the only designer, from the first idea to development: mobile first, then the web, in light and dark. A light game helps people stay on top of their renewals, and one design system serves every screen size.",
     cases: [{ slug: "tamdid", label: "Tamdid" }],
   },
   {
     company: "Novaday", title: "Product Designer", type: "Full-time", mode: "Hybrid", start: "2024-09", end: "2025-06",
     summary: "Kudos, an HR platform, and Remeet, an award-winning access system.",
-    about: "On Kudos, an employee-recognition and HR platform, I redesigned the home from a dashboard into a social feed, designed the employee side and HR admin, and documented every page’s flows and logic for engineering with PM and QA. Remeet (first called Access) is a multilingual access and meeting system with fingerprint and RFID check-in and Outlook sync; it won at Tehran Design Week. Across both: the design system, UI kit and variables on a Tailwind base, plus benchmarks, competitor analysis, feature lists and usability testing.",
+    about: "Two products, one design system. On Kudos, an HR platform where colleagues thank each other, I turned the home from a dashboard into a social feed. I designed the employee side and the HR admin, and wrote down every page’s rules for engineers and QA. On Remeet, first called Access, I designed how people open doors and book rooms, in step with Outlook. It won at Tehran Design Week. Both began with competitor analysis and went through usability testing.",
     cases: [
       { slug: "kudos", label: "Kudos" },
       { slug: "remeet", label: "Remeet" },
@@ -137,25 +138,25 @@ export const experience: Role[] = [
   {
     company: "ChapAgha", title: "UI/UX Designer", type: "Project-based", mode: "Remote", start: "2024-12", end: "2025-01",
     summary: "A clearer product listing page for business cards.",
-    about: "Redesigned the responsive product listing page for business cards, with a clearer layout and stronger mobile usability.",
+    about: "An online print shop. I redesigned the page where people choose their business cards, with a clearer layout that works better on a phone.",
     link: { label: "Dribbble shot", href: "https://dribbble.com/shots/26236688-Business-Card-PLP" },
   },
   {
     company: "Nan va Namak", title: "Co-founder & UI/UX Designer", type: "Own startup", mode: "Remote", start: "2024-06", end: "2024-09",
     summary: "Our own startup. It didn’t launch, and it made me a product designer.",
-    about: "A few friends and I set out to launch a cooking platform of our own, covering research, product and back end. Another designer and I took it from idea to execution across web, tablet and mobile. It never launched, but it’s where I became a product designer.",
+    about: "A few friends and I wanted to answer one question: what shall I cook today? Another designer and I took the platform from the idea to final screens for web, tablet and mobile. It never launched. It’s also where I became a product designer.",
     cases: [{ slug: "nanvanamak", label: "Nan va Namak" }],
     link: { label: "Dribbble shot", href: "https://dribbble.com/shots/26277570-Cooking-Platform-Desktop-Experience" },
   },
   {
     company: "Jaygah", title: "UI / Visual Designer", type: "Project-based", mode: "Remote", start: "2024-03", end: "2024-06",
     summary: "Campaign and social visuals for B2B and B2C brands.",
-    about: "Designed B2B and B2C marketing packages and digital content for campaigns and social media.",
+    about: "I designed marketing packages and visuals for campaigns and social media, for business and consumer brands.",
   },
   {
     company: "AlaaTV (Online School)", title: "Educational Content Designer", type: "Full-time", mode: "Hybrid", start: "2021-08", end: "2023-04",
     summary: "Where it started: designing learning content for exam prep.",
-    about: "My first design role, started alongside my law degree: designing and structuring learning content for Iran’s university entrance exam (Konkur), so dense information was easy to follow.",
+    about: "My first design job, started alongside my law degree. I designed lessons for Iran’s university entrance exam, so that heavy pages became easy to follow.",
   },
 ];
 
@@ -180,8 +181,16 @@ export const skillGroups = [
 ];
 
 export const tools = [
-  "Figma & FigJam", "Framer", "Notion", "ChatGPT", "Claude", "Google AI Studio", "Lovable", "NotebookLM",
-  "Microsoft Clarity", "GA4", "Adobe Illustrator", "ClickUp", "Slack",
+  "Figma & FigJam", "Framer", "Adobe Illustrator", "Midjourney", "Claude", "ChatGPT", "Gemini", "Perplexity", "NotebookLM",
+  "Claude Code", "Cursor", "Figma Make", "Google AI Studio", "Lovable", "v0", "Maze", "Hotjar", "Microsoft Clarity", "GA4", "Notion", "OpenProject", "ClickUp", "Jira", "Slack", "Mattermost",
+];
+/** The same tools, by what they're for. */
+export const toolGroups = [
+  { why: "To design", items: ["Figma and FigJam", "Framer", "Adobe Illustrator", "Midjourney"] },
+  { why: "To think with AI", items: ["Claude", "ChatGPT", "Gemini", "Perplexity", "NotebookLM"] },
+  { why: "To build with AI", items: ["Claude Code", "Cursor", "Figma Make", "Google AI Studio", "Lovable", "v0"] },
+  { why: "To see what people do", items: ["Maze", "Hotjar", "Microsoft Clarity", "Google Analytics 4"] },
+  { why: "To work with a team", items: ["Notion", "OpenProject", "ClickUp", "Jira", "Slack", "Mattermost"] },
 ];
 // The university isn't named on the site; the assistant names it only when asked where she studied.
 export const education = [{ title: "Bachelor of Law", years: "2021 – 2024" }];

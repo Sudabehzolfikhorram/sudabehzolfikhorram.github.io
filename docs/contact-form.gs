@@ -48,6 +48,9 @@ function doPost(e) {
     if (data.action === "ask") {
       return reply(handleAsk(data));
     }
+    if (data.action === "visit") {
+      return reply(handleVisit(data));
+    }
     var message = String(data.message || "").trim().slice(0, 5000);
     // Optional: visitors may just want to ask something without saying who they are.
     var contact = String(data.contact || "").trim().slice(0, 200);
@@ -97,6 +100,62 @@ function notifyTelegram(message, contact, id, topic) {
     escapeHtml(message) +
     "\n\n<b>Reach them at:</b> " + (contact ? contactLink(contact) : "<i>no contact left</i>");
   sendTelegram(token, chatId, text);
+}
+
+// ───────────────────────── "Somebody is on your site" ─────────────────────────
+// The site posts { action: "visit", page, from, device } once per visit. It only goes to Telegram, never to
+// email, and holds nothing about who the visitor is. To pause it, add the Script Property VISITS = off.
+var VISITS = { gapSeconds: 20, perDay: 150 };
+
+function handleVisit(data) {
+  var props = PropertiesService.getScriptProperties();
+  var token = (props.getProperty("TELEGRAM_TOKEN") || "").trim();
+  var chatId = props.getProperty("TELEGRAM_CHAT_ID");
+  if (!token || !chatId || props.getProperty("VISITS") === "off") {
+    return { ok: true };
+  }
+  // The address of this script is public, so a burst of calls must not turn into a burst of messages.
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(2000)) {
+    return { ok: true };
+  }
+  var n;
+  try {
+    var cache = CacheService.getScriptCache();
+    if (cache.get("visit-gap")) {
+      return { ok: true };
+    }
+    var day = Utilities.formatDate(new Date(), "Asia/Tehran", "yyyyMMdd");
+    var saved = (props.getProperty("VISIT_COUNT") || "").split(":");
+    n = (saved[0] === day ? Number(saved[1]) || 0 : 0) + 1;
+    if (n > VISITS.perDay) {
+      return { ok: true };
+    }
+    props.setProperty("VISIT_COUNT", day + ":" + n);
+    cache.put("visit-gap", "1", VISITS.gapSeconds);
+  } finally {
+    lock.releaseLock();
+  }
+  var page = String(data.page || "/").replace(/[^\w\/.-]/g, "").slice(0, 80) || "/";
+  var from = String(data.from || "").replace(/[^\w.-]/g, "").slice(0, 80);
+  var device = { phone: "موبایل", tablet: "تبلت", computer: "کامپیوتر" }[data.device] || "نامشخص";
+  try {
+    sendTelegram(token, chatId,
+      "✨ <b>یک نفر دارد سایتت را می‌بیند</b>\n\n" +
+      "صفحه: <code>" + escapeHtml(page) + "</code>\n" +
+      "از: " + (from ? escapeHtml(from) : "لینک مستقیم") + "\n" +
+      "با: " + device + "\n" +
+      "بازدید امروز: " + n);
+  } catch (err) {
+    console.error("Visit notice failed: " + err);
+  }
+  return { ok: true };
+}
+
+/** Run from the editor to see what a visit message looks like in Telegram. */
+function testVisit() {
+  CacheService.getScriptCache().remove("visit-gap");
+  handleVisit({ page: "/work/", from: "www.linkedin.com", device: "phone" });
 }
 
 /** Run once from the editor after pressing Start in your bot. */
@@ -198,7 +257,7 @@ var ASSISTANT = {
   maxHistory: 10,
   perVisitor: 25, // questions per visitor per hour
   perDay: 100, // questions per day across all visitors, so a bot can’t run up the bill
-  links: ["work", "cv", "contact", "about", "experience", "atlas", "tamdid", "kudos", "remeet", "azman", "azman-erp", "hamgam", "novinhost", "kaaryar", "nanvanamak"],
+  links: ["work", "cv", "contact", "about", "experience", "music", "iaps", "atlas", "investment-advisor", "tamdid", "kudos", "remeet", "azman", "azman-erp", "hamgam", "novinhost", "kaaryar", "nanvanamak"],
 };
 
 // Fixed, so the long system prompt is cached between visitors (cheaper and faster).

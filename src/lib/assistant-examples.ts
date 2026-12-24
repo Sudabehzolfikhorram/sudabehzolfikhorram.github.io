@@ -41,7 +41,13 @@ export const examples: Record<string, string[]> = {
   kudos: ["what is kudos", "tell me about the hr platform", "کودوس چیه", "درباره کودوس بگو", "kudos chie"],
   remeet: ["what is remeet", "tell me about the award winning project", "ریمیت چیه", "جایزه گرفتی", "remeet chie"],
   atlas: ["what is atlas", "tell me about the ai platform", "اطلس چیه", "درباره اطلس بگو", "atlas chie"],
-  azman: ["what is azman", "tell me about hamgam saz", "ازمان چیه", "همگام ساز چیه", "azman chie"],
+  azman: ["what is azman", "ازمان چیه", "azman chie"],
+  hamgam: ["tell me about hamgam saz", "همگام ساز چیه"],
+  music: ["what music does she listen to", "چه آهنگی گوش میدی", "what is she listening to", "che ahangi goosh midi"],
+  films: ["what's her favorite tv show", "what movies does she like", "سریال مورد علاقت چیه", "چه فیلمی دوست داری"],
+  taste: ["what's her favourite colour", "رنگ محبوبت چیه", "who is her favourite painter"],
+  nature: ["what's your favourite season", "do you like hiking", "کدوم فصل رو دوست داری"],
+  nabat: ["what does nabat mean", "why is your name nabat", "نبات یعنی چی", "اسمت چیه"],
   kaaryar: ["what is kaaryar studio", "tell me about the kaaryar redesign", "کاریار استودیو چیه", "درباره کاریار بگو", "karyar chie"],
   novinhost: ["what did you do for novin host", "tell me about the hosting redesign", "نوین هاست چیه", "درباره نوین هاست بگو", "novin host chie"],
   nanvanamak: ["what was nan va namak", "tell me about your startup", "نان و نمک چی بود", "استارتاپ داشتی", "nan o namak chie"],
@@ -95,13 +101,13 @@ export const examples: Record<string, string[]> = {
   // Not about her work and not in her CV. If a question is closest to one of these, it goes to Sudabeh
   // instead of getting a wrong answer that only looks similar ("favourite food" isn't "favourite project").
   _unknown: [
-    "does she have a dog", "what's her favourite movie star", "what music does she listen to", "what's her favourite colour",
+    "does she have a dog", 
     "does she like pizza", "what is her zodiac sign", "does she play football", "who will win the world cup",
     "what's the price of bitcoin", "where should I travel this summer", "what's her favourite dish", "is she religious",
     "what phone does she use", "does she drink coffee", "what's her favourite book", "does she have kids",
-    "غذای مورد علاقت چیه", "حیوون خونگی داری", "چه آهنگی گوش میدی", "تیم فوتبال مورد علاقت", "قیمت دلار چنده",
-    "رنگ محبوبت چیه", "قهوه دوست داری", "ghazaye morede alaghat chie",
-    "what's her favorite tv show", "favorite food?", "does she have pets", "what's her favorite sport", "سریال مورد علاقت چیه",
+    "غذای مورد علاقت چیه", "حیوون خونگی داری", "تیم فوتبال مورد علاقت", "قیمت دلار چنده",
+    "قهوه دوست داری", "ghazaye morede alaghat chie",
+    "favorite food?", "does she have pets", "what's her favorite sport",
   ],
   dribbble: ["do you have a behance", "is she on dribbble", "مدیوم داری", "بیهنس داری", "instagram dari"],
 };

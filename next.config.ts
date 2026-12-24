@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath,
   trailingSlash: true,
+  // The dev-only badge would sit on top of the buttons in the corners. Errors still show.
+  devIndicators: false,
   images: { unoptimized: true },
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
   turbopack: {

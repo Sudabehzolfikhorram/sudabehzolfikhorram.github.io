@@ -1,56 +1,57 @@
+import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Breadcrumb, MoreProjects, ScreensNote } from "@/components/case/blocks";
-import { AdvisorLayout } from "@/components/case/advisor/advisor-layout";
-import { AtlasLayout } from "@/components/case/layouts/atlas";
-import { BriefLayout } from "@/components/case/layouts/brief";
-import { DuoLayout } from "@/components/case/layouts/duo";
-import { EditorialLayout } from "@/components/case/layouts/editorial";
-import { JourneyLayout } from "@/components/case/layouts/journey";
-import { KaaryarLayout } from "@/components/case/layouts/kaaryar";
-import { SplitLayout } from "@/components/case/layouts/split";
-import { SystemLayout } from "@/components/case/layouts/system";
-import { NovinLayout } from "@/components/case/novin/novin-layout";
-import { KudosLayout } from "@/components/case/kudos/kudos-layout";
-import { TamdidLayout } from "@/components/case/tamdid/tamdid-layout";
-import { type CaseStudy, caseStudies, getCaseStudy, type Layout } from "@/lib/case-studies";
+import { stories } from "@/components/world/case/stories";
+import { Viewer } from "@/components/world/case/viewer";
+import { about, cover } from "@/components/world/projects";
+import { Tags } from "@/components/world/tags";
+import { caseStudies, getCaseStudy } from "@/lib/case-studies";
+import "@/components/world/case/case.css";
 
-// Each project gets its own page structure, chosen by `layout` in the data.
-const layouts: Record<Layout, (p: { cs: CaseStudy }) => React.ReactNode> = {
-  split: SplitLayout,
-  duo: DuoLayout,
-  journey: JourneyLayout,
-  editorial: EditorialLayout,
-  system: SystemLayout,
-  novin: NovinLayout,
-  brief: BriefLayout,
-  kaaryar: KaaryarLayout,
-  atlas: AtlasLayout,
-  tamdid: TamdidLayout,
-  kudos: KudosLayout,
-  advisor: AdvisorLayout,
-};
-
+export const dynamicParams = false;
 export function generateStaticParams() {
   return caseStudies.map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/work/[slug]">): Promise<Metadata> {
   const cs = getCaseStudy((await params).slug);
-  return cs ? { title: `${cs.name} · Case study · Sudabeh`, description: cs.tagline } : {};
+  if (!cs) return {};
+  // Sent to somebody, a story shows its own name and cover, not the ones of the home page. JPEG, because not every app reads WebP here.
+  const title = `${cs.name}, a case study by Sudabeh Zolfi Khorram`, image = `/world/share/${cs.slug}.jpg`;
+  return { title: `${cs.name} · Case study · Sudabeh`, description: cs.tagline, openGraph: { type: "article", title, description: cs.tagline, images: [{ url: image, width: 1200, height: 630, alt: `${cs.name} cover` }] }, twitter: { card: "summary_large_image", title, description: cs.tagline, images: [image] } };
 }
 
+/** One project, told as a story. Every page starts and ends the same way; what happens in between belongs to the project. */
 export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]">) {
-  const cs = getCaseStudy((await params).slug);
-  if (!cs) notFound();
-  const Body = layouts[cs.layout];
+  const { slug } = await params, cs = getCaseStudy(slug), story = stories[slug];
+  if (!cs || !story) notFound();
+  const i = caseStudies.indexOf(cs), next = caseStudies[(i + 1) % caseStudies.length];
   return (
-    <>
-      <Breadcrumb cs={cs} />
-      <Body cs={cs} />
-      {/* Honest, but at the end: it shouldn't be the first thing anyone reads. */}
-      {typeof cs.cover !== "object" && !cs.gallery && <ScreensNote />}
-      <MoreProjects cs={cs} />
-    </>
+    <Viewer>
+      <article className="case" data-slug={slug}>
+        <div aria-hidden className="case-sky" style={{ backgroundImage: `url(${cover(`${slug}-sky`)})` }} />
+        <header className="case-top">
+          <div className="case-words">
+            <Link className="case-back" href="/work#projects"><ArrowLeft aria-hidden />All projects</Link>
+            <h1><Image alt="" height={640} loading="eager" sizes="96px" src={cover(`${slug}-mark`)} width={640} />{cs.name}</h1>
+            <p className="hook">{story.hook}</p>
+            <p className="case-lead">{story.lead}</p>
+            {story.links?.map((l) => <a className="btn" href={l.href} key={l.href} rel="noopener" target="_blank">{l.label}</a>)}
+          </div>
+          <div className="case-scene">{story.scene}</div>
+          <dl className="case-facts">{story.facts.map((f) => <div key={f.name}><dt>{f.name}</dt><dd>{f.is}</dd></div>)}</dl>
+        </header>
+        {story.body}
+        <nav aria-label="More projects" className="case-next">
+          <Link href={`/work/${next.slug}`}>
+            <span className="case-next-pic"><Image alt="" height={720} loading="lazy" sizes="(max-width: 760px) 94vw, 40vw" src={cover(next.slug)} width={960} /></span>
+            <span><small>Next story</small><strong>{next.name}</strong><span>{about[next.slug].kind}</span><Tags of={about[next.slug].tags} /><span className="btn">Read it</span></span>
+          </Link>
+          <p><Link href="/work#projects">All projects</Link><Link href="/contact">Send me a letter</Link></p>
+        </nav>
+      </article>
+    </Viewer>
   );
 }

@@ -11,15 +11,18 @@ const TIMEOUT_MS = 25_000;
 
 /** The ids the backend may return, and where each one leads. Mirrors the Links list in public/assistant/knowledge.md. */
 export const LINKS: Record<string, { href: string; label: Record<Lang, string> }> = {
-  work: { href: "/work", label: { en: "See all projects", fa: "همه‌ی پروژه‌ها" } },
+  work: { href: "/work", label: { en: "See all projects", fa: "همه پروژه‌ها" } },
   cv: { href: `${BASE}/Sudabeh-Zolfi-Khorram-Resume.pdf`, label: { en: "Download CV (PDF)", fa: "دانلود رزومه (PDF)" } },
-  contact: { href: "/contact", label: { en: "Contact page", fa: "صفحه‌ی تماس" } },
+  contact: { href: "/contact", label: { en: "Contact page", fa: "صفحه تماس" } },
   about: { href: "/about", label: { en: "Her story", fa: "داستان سودابه" } },
-  experience: { href: "/experience", label: { en: "Career", fa: "سوابق کاری" } },
-  atlas: { href: "/work/atlas", label: { en: "About Atlas", fa: "درباره‌ی اطلس" } },
+  experience: { href: "/work#experience", label: { en: "Career", fa: "سوابق کاری" } },
+  iaps: { href: "/work/iaps", label: { en: "IAPS case study", fa: "کیس‌استادی آیپس" } },
+  "investment-advisor": { href: "/work/investment-advisor", label: { en: "Investment Advisor case study", fa: "کیس‌استادی مشاور سرمایه‌گذاری" } },
+  music: { href: "/about", label: { en: "Listen with her", fa: "با هم گوش بدهیم" } },
+  atlas: { href: "/work/atlas", label: { en: "About Atlas", fa: "درباره اطلس" } },
   tamdid: { href: "/work/tamdid", label: { en: "Tamdid case study", fa: "کیس‌استادی تمدید" } },
   kudos: { href: "/work/kudos", label: { en: "Kudos case study", fa: "کیس‌استادی کودوس" } },
-  remeet: { href: "/work/remeet", label: { en: "About Remeet", fa: "درباره‌ی ریمیت" } },
+  remeet: { href: "/work/remeet", label: { en: "About Remeet", fa: "درباره ریمیت" } },
   azman: { href: "/work/azman", label: { en: "AzMan case study", fa: "کیس‌استادی ازمان" } },
   "azman-erp": { href: "/work/azman-erp", label: { en: "AzMan ERP", fa: "ERP ازمان" } },
   hamgam: { href: "/work/hamgam", label: { en: "Hamgam Saz", fa: "همگام‌ساز" } },

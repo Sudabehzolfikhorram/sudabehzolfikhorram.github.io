@@ -3,6 +3,22 @@
 
 /** [question, first intent expected ("" = falls back to "I'll ask her"), forwards to Sudabeh?] */
 export const cases = [
+  ["How do you work with PMs?", "team", false],
+  ["How do you work with product managers?", "team", false],
+  // What she told about herself, and the jobs that have no case study
+  ["what music does she listen to?", "music", false],
+  ["آهنگ مورد علاقت چیه؟", "music", false],
+  ["What's your favourite movie?", "films", false],
+  ["چه فیلمی دوست داری؟", "films", false],
+  ["what's her favourite colour?", "taste", false],
+  ["کدوم فصل رو دوست داری؟", "nature", false],
+  ["What does Nabat mean?", "nabat", false],
+  ["اسمت چیه؟", "nabat", false],
+  ["What did you do at Jaygah?", "jaygah", false],
+  ["در چاپ آقا چیکار کردی؟", "chapagha", false],
+  ["tell me about AlaaTV", "alaatv", false],
+  ["tell me about the AzMan ERP", "azmanErp", false],
+  ["همگام‌ساز چیه؟", "hamgam", false],
   // Openers and small talk
   ["hi", "greet", false],
   ["سلام وقت بخیر", "greet", false],
@@ -103,8 +119,14 @@ export const cases = [
 
   // Projects
   ["Tell me about Tamdid", "tamdid", false],
-  ["درباره‌ی کودوس بگو", "kudos", false],
+  ["درباره کودوس بگو", "kudos", false],
   ["What is Atlas?", "atlas", false],
+  ["Tell me about Investment Advisor", "investment", false],
+  ["مشاور سرمایه‌گذاری چیه؟", "investment", false],
+  ["What is IAPS?", "iaps", false],
+  ["Tell me about IAPS", "iaps", false],
+  ["درباره آیپس بگویید", "iaps", false],
+  ["ایپس چیه؟", "iaps", false],
   ["Tell me about Kaaryar Studio", "kaaryar", false],
   ["کاریار استودیو چیه؟", "kaaryar", false],
   ["Can I see the Atlas designs?", "confidential", true],
@@ -124,6 +146,6 @@ export const cases = [
   ["hey there, how is it going today", "howAreYou", false],
   ["سلام خوبی؟ چرا حقوق خوندی؟", "lawToDesign", false],
   ["سلام وقتتون بخیر، لطفاً بفرمایید چه نرم‌افزارهایی کار می‌کنید؟", "tools", false],
-  ["چند سال سابقه‌ی کاری دارید؟", "experience", false],
+  ["چند سال سابقه کاری دارید؟", "experience", false],
   ["نقاط قوت‌تان چیست؟", "strengths", false],
 ];
