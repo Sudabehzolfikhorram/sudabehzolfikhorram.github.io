@@ -53,7 +53,7 @@ export function landscape(calm: boolean) {
     /** Which side words are on (-1 left, 1 right), so the sky is calm there. */
     side(v: number) { uSide.value = -v; },
     /** The sky is drawn `small` and stretched: it is soft, so nobody can tell. The stars in front of it are drawn at full size. */
-    size(aspect: number, dpr: number, small = 0.72) { uAspect.value = aspect; uPx.value = dpr; uUnit.value = 1.9 / innerHeight; still.setSize(Math.round(innerHeight * aspect * small), Math.round(innerHeight * small)); turn = 0; },
+    size(vw: number, vh: number, dpr: number, small = 0.72) { uAspect.value = vw / vh; uPx.value = dpr; uUnit.value = 1.9 / vh; still.setSize(Math.round(vw * small), Math.round(vh * small)); turn = 0; },
     /** Lets the graphics card prepare everything in the background, so the first picture does not freeze the page. */
     warm(renderer: THREE.WebGLRenderer) {
       renderer.setRenderTarget(still);

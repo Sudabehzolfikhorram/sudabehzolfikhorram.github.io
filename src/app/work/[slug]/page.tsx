@@ -43,6 +43,10 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
           <div className="case-scene">{story.scene}</div>
           <dl className="case-facts">{story.facts.map((f) => <div key={f.name}><dt>{f.name}</dt><dd>{f.is}</dd></div>)}</dl>
         </header>
+        <section aria-labelledby="short" className="short">
+          <h2 id="short">The short version</h2>
+          <ol>{(["The problem", "What I decided", "What came of it"] as const).map((name, n) => <li key={name}><h3>{name}</h3><p>{story.short[n]}</p></li>)}</ol>
+        </section>
         {story.body}
         <nav aria-label="More projects" className="case-next">
           <Link href={`/work/${next.slug}`}>

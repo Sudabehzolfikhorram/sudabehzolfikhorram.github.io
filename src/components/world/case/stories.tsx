@@ -11,6 +11,8 @@ export type Story = {
   lead: string;
   facts: { name: string; is: string }[];
   links?: { label: string; href: string }[];
+  /** The whole story in three sentences: the problem, what I decided, and how it ended. */
+  short: [string, string, string];
   /** What you see first, next to the name. It is different for every project, because the projects are. */
   scene: ReactNode;
   body: ReactNode;
@@ -40,10 +42,11 @@ const Moments = ({ label, of }: { label: string; of: [string, Pic, string][] }) 
   </div>
 );
 
-const me = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/world/sad.webp`;
+const me = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/world/sorry.webp`;
 
 export const stories: Record<string, Story> = {
   iaps: {
+    short: ["One shipment has twelve ways in, and every way has its own time, price and route.","Goods first, then the ways in, then a comparison. One small step at a time.","A live demo you can open now. It’s a demo, so there are no numbers from real people yet."],
     hook: "Twelve ways to bring in one shipment. Which one is right?",
     lead: "IAPS is a map of routes for basic goods, from feed corn to rice. You choose what you need, and it shows you every way to bring it in, with the time and the price of each.",
     facts: [{ name: "My part", is: "Product design, and vibe coding it with AI" }, { name: "Where", is: "Algonet, 2026" }, { name: "Made for", is: "Web, in dark and light" }, { name: "Now", is: "Live demo, in Persian" }],
@@ -64,8 +67,8 @@ export const stories: Record<string, Story> = {
           { name: "Last, side by side", say: "Put up to four routes next to each other. The cheapest, the fastest and the slowest are marked, so nobody has to hunt for them.", pic: pic("iaps/compare", 1800, 1125, "Three routes compared: the best one, and the slowest one, are marked") },
         ]} />} />
         <Beat title="Why a globe, and not a table" show={<Choose as="window" items={[
-          { name: "At night", say: "The dark map keeps the eyes on the routes.", pic: pic("iaps/route", 1800, 1125, "One route in the dark theme") },
-          { name: "By day", say: "The light one is for bright offices and shared screens.", pic: pic("iaps/light", 1440, 900, "The same route in the light theme") },
+          { name: "By day", say: "The light one is for bright offices and shared screens.", pic: pic("iaps/light", 1440, 900, "One route in the light theme") },
+          { name: "At night", say: "The dark map keeps the eyes on the routes.", pic: pic("iaps/route", 1800, 1125, "The same route in the dark theme") },
         ]} label="Theme" look="switch" />}>
           <p>The same facts fit in a table, and there is one, a click away. But a route is a place before it is a number. On the map you see at once that one road crosses a sea and another crosses three borders.</p>
         </Beat>
@@ -88,6 +91,7 @@ export const stories: Record<string, Story> = {
   },
 
   atlas: {
+    short: ["In a large company, nobody can see the whole path of a simple request.","Start with one question and show one path. Put every shorter way next to the one it replaces.","The first version was live in two to three days. It’s still growing."],
     hook: "Nobody designs a slow company. It grows that way, one approval at a time.",
     lead: "Atlas analyses a company’s emails, chats and workflows to map how work actually moves. Then its AI points out a better way. I design it at Algonet.",
     facts: [{ name: "My part", is: "Product design" }, { name: "Where", is: "Algonet, since April 2026" }, { name: "Made for", is: "Web dashboard" }, { name: "Now", is: "In development" }],
@@ -112,9 +116,7 @@ export const stories: Record<string, Story> = {
           <div className="pair">
             <div><h3>It has to be easy to read</h3><p>A real company has hundreds of paths. If you draw them all, you have a knot. So you start with one question, and see one path.</p></div>
             <div><h3>It has to be easy to trust</h3><p>Nobody changes how they work because a machine said so. Next to every shorter way, people need to see the way it replaces.</p></div>
-          </div>}>
-          <p>Atlas suggests, and people decide. That one rule helps me with almost every screen.</p>
-        </Beat>
+          </div>} />
         <Beat as="flip" title="Not ready for the spotlight. A small peek is fine." show={
           <Lens label="A blurred map of how work moves, with a small lens that makes part of it clear">
             <Image alt="" height={720} loading="lazy" sizes="(max-width: 760px) 94vw, 50vw" src={cover("atlas-ground")} width={960} />
@@ -123,11 +125,15 @@ export const stories: Record<string, Story> = {
           <p>Atlas is live for the teams using it, behind a login. Here it stays out of focus: bring the lens over it to see a little.</p>
           <p>I’m happy to talk about how we built it. <Link href="/contact">Write to me</Link>, and I’ll tell you more in person.</p>
         </Beat>
+        <Close title="The rule I keep">
+          <p>Atlas suggests, and people decide. That one rule helps me with almost every screen.</p>
+        </Close>
       </>
     ),
   },
 
   "investment-advisor": {
+    short: ["People had to fill in 15 to 25 fields before they saw a single project.","Take the form out. Show every project first, and let the filters do the work.","From brief to live demo in seven days and 27 rounds. It hasn’t met real users yet."],
     hook: "Four steps stood between people and a project.",
     lead: "Algonet’s investment advisor helps you find a project that fits your money and your plans. The first demo asked a lot and showed nothing. I redesigned it and vibe coded it, from brief to live demo in seven days.",
     facts: [{ name: "My part", is: "Product design, and vibe coding it with AI" }, { name: "Where", is: "Algonet, November 2026" }, { name: "Made for", is: "Landing page, in Persian" }, { name: "Now", is: "Live demo" }],
@@ -188,6 +194,7 @@ export const stories: Record<string, Story> = {
   },
 
   tamdid: {
+    short: ["People buy the same package for the same number, again and again.","Design the second purchase first: your last ones on top, with one button to renew.","Designed for phone, tablet and web, in two themes. It’s being built now."],
     hook: "Nobody tops up only once.",
     lead: "Tamdid sells phone top-ups, data packages and game credit, for you or for people you look after, paid from one wallet. I was its only designer, from the first idea to development.",
     facts: [{ name: "My part", is: "The only product designer" }, { name: "When", is: "August 2025 to June 2026" }, { name: "Made for", is: "Mobile first, then web and tablet" }, { name: "Now", is: "In development" }],
@@ -237,6 +244,7 @@ export const stories: Record<string, Story> = {
   },
 
   kudos: {
+    short: ["The home was a page of widgets, and saying thank you was one row among four.","Turn the home into a feed, after comparing eight products and testing a prototype.","The test agreed, and we built it. About 500 people use Kudos at ArvanCloud alone."],
     hook: "Nobody opens a dashboard to say thank you.",
     lead: "Kudos is where colleagues thank each other, and where HR sees how the team feels. At Novaday I turned its home from a dashboard into a social feed.",
     facts: [{ name: "My part", is: "Product design, with a PM, QA and engineers" }, { name: "Where", is: "Novaday, September 2024 to June 2025" }, { name: "Made for", is: "Dashboard and mobile" }, { name: "Now", is: "Live. About 500 people use it at ArvanCloud alone" }],
@@ -291,6 +299,7 @@ export const stories: Record<string, Story> = {
   },
 
   remeet: {
+    short: ["The calendar says the room is taken. The room is empty.","Put the answer on the door, in a colour you can read from the end of the hall.","The team won at Tehran Design Week with this design."],
     hook: "Is this room free? The door should know.",
     lead: "Remeet opens doors and books meeting rooms, with a finger or a card, in step with your Outlook. It started life with another name: Access.",
     facts: [{ name: "My part", is: "Product design, one of two designers" }, { name: "Where", is: "Novaday, September 2024 to June 2025" }, { name: "Made for", is: "Web, mobile and a screen on the wall" }, { name: "Now", is: "Won at Tehran Design Week, December 2025" }],
@@ -313,19 +322,36 @@ export const stories: Record<string, Story> = {
           </ol>} />
         <Beat title="A finger, and a good morning" show={<Shot of={pic("remeet/hello", 1176, 735, "The welcome screen: your fingerprint has been recorded")} />}>
           <p>Checking in takes a second, so the screen has a second to be kind. It says your name, says that it worked, and lets you go.</p>
+          <p>A card gets the same welcome. And guests have a screen of their own, because it’s their first time at this door.</p>
+        </Beat>
+        <Beat as="wide" title="A room has four kinds of day" show={
+          <ul className="days">{[
+            ["Nothing booked", "Just say so: free all day.", []],
+            ["A few meetings", "Show how long it’s free, not only that it’s free.", [[22, 14], [58, 20]]],
+            ["A meeting right now", "Who is inside, and when they finish.", [[36, 22]]],
+            ["Full until the evening", "Say it clearly, so nobody waits at the door.", [[0, 34], [35, 30], [66, 34]]],
+          ].map(([name, say, busy], i) => (
+            <li key={name as string}>
+              <h3>{name as string}</h3>
+              <i aria-hidden data-now={i === 2 || undefined}>{(busy as number[][]).map(([from, long]) => <b key={from} style={{ left: `${from}%`, width: `${long}%` }} />)}</i>
+              <p>{say as string}</p>
+            </li>
+          ))}</ul>}>
+          <p>It’s easy to draw the nice day: one meeting, one free hour. The screen on the wall has to be right on the other days too, so each of them got its own screen.</p>
         </Beat>
         <Beat as="flip" title="One booking, everywhere" show={<ul className="orbit"><li>Outlook</li><li>The web app</li><li>Your phone</li><li>The screen at the door</li></ul>}>
           <p>Nobody wants a second calendar. Remeet and Outlook stay in step, so a booking is the same wherever you look.</p>
+          <p>You can connect your own calendar, or the company can connect everyone’s at once. Two different people do that, so they got two different paths.</p>
         </Beat>
         <Beat as="wide" title="How we got there" show={
           <ol className="three">
             <li><h3>Look around</h3><p>We studied other access and booking systems first, to see what people already know how to use.</p></li>
-            <li><h3>Choose</h3><p>One list of features, and an honest talk about which ones the first version needs.</p></li>
+            <li><h3>Draw it three times</h3><p>One screen lying down and two standing up, each with another answer to “what do you see first?”</p></li>
             <li><h3>Watch</h3><p>Usability tests, because a screen on a wall behaves differently from a screen on a desk.</p></li>
           </ol>}>
           <p>We were two designers, a PM, three developers and an engineer who built the device itself.</p>
         </Beat>
-        <Beat title="Two products, one set of parts" show={<div className="pair"><div><h3>Remeet</h3><p>Doors, rooms, cards and fingerprints, in more than one language.</p></div><div><h3>Kudos</h3><p>Thank-yous, gifts and surveys. <Link href="/work/kudos">Read its story</Link></p></div></div>}>
+        <Beat title="Two products, one set of parts" show={<div className="pair"><div><h3>Remeet</h3><p>Doors, rooms, cards and fingerprints, in more than one language, light or dark.</p></div><div><h3>Kudos</h3><p>Thank-yous, gifts and surveys. <Link href="/work/kudos">Read its story</Link></p></div></div>}>
           <p>I was working on both at Novaday, so they share one design system, built on Tailwind. A button that was tested once worked twice.</p>
         </Beat>
         <Close title="How it ended">
@@ -336,6 +362,7 @@ export const stories: Record<string, Story> = {
   },
 
   azman: {
+    short: ["A real deal is rarely a simple yes or no.","Let sellers say “almost”, and always show whose turn it is.","A marketplace for web and mobile, connected to the two tools that run it."],
     hook: "You ask once. The answers come to you.",
     lead: "AzMan is a marketplace for goods and services. You say what you need, people answer with a price, and you follow it to the end from your phone.",
     facts: [{ name: "My part", is: "Product design" }, { name: "When", is: "October 2025 to November 2026" }, { name: "Made for", is: "Web app and mobile" }, { name: "Belongs to", is: "Three products that work as one" }],
@@ -381,13 +408,14 @@ export const stories: Record<string, Story> = {
   },
 
   "azman-erp": {
+    short: ["A permission table is easy to fill in wrong, and a late letter is easy to miss.","Ask what people should see before you ask what they can do.","Letters, people, contracts and ads live in one system, on desktop and mobile."],
     hook: "Before you ask what people can do, ask what they should see.",
     lead: "This is the system that runs AzMan from the inside: people and their roles, letters, contracts and ads. I was its only designer.",
     facts: [{ name: "My part", is: "The only product designer" }, { name: "When", is: "October 2025 to November 2026" }, { name: "Made for", is: "Dashboard and mobile" }, { name: "Belongs to", is: "Three products that work as one" }],
     scene: <Shot first of={pic("erp/cartable", 1800, 1415, "The inbox: letters in folders, with the urgent and late ones marked")} />,
     body: (
       <>
-        <Beat title="The first letter is rarely the important one">
+        <Beat title="The first letter is rarely the important one" show={<Shot of={pic("erp/inbox", 1440, 816, "The top of the inbox: 125 letters, three of them waiting, and the urgent and late ones marked")} />}>
           <p>There are 125 letters in this inbox, and three of them wait for an answer. That small number is what people came for, so it stands on top, before the list.</p>
           <p>In the list, an urgent letter says so, and a late one says how late: two days. A small lock means only a few people may read it. You can choose without opening anything.</p>
         </Beat>
@@ -405,9 +433,7 @@ export const stories: Record<string, Story> = {
         </Beat>
         <Beat as="flip" title="And this is the real one" show={<Shot of={pic("erp/roles", 1440, 1112, "The access table: every part of the system, and what a role may do with it")} />}>
           <p>Every part of the system is a row, and every right is a column. Giving someone access to everything is one press, so it asks you once more before it does it.</p>
-        </Beat>
-        <Beat title="First the role, then the person" show={<ul className="stackup"><li><strong>The role</strong><span>What everyone in this job may do.</span></li><li><strong>The person</strong><span>The one thing that is different for them.</span></li></ul>}>
-          <p>Most people fit their role. When someone doesn’t, you change one switch for them and leave the role alone. You can always see which is which.</p>
+          <p>Most people fit their role. When someone doesn’t, you change one switch for them and leave the role alone.</p>
         </Beat>
         <Beat as="wide" title="A new colleague, in four steps" show={<Road stops={[
           { name: "Who, and as what", say: "Name, role and area. Choose the role first, and the page only asks what that role needs.", pic: pic("erp/person-1", 1800, 1675, "Step one: information and role") },
@@ -436,6 +462,7 @@ export const stories: Record<string, Story> = {
   },
 
   hamgam: {
+    short: ["A day full of calls, folders and requests, and no clear place to start.","Open the app with one sentence: who to call, when, and why.","The same order on the phone and at the desk, so you learn it only once."],
     hook: "An expert’s day should start with one sentence.",
     lead: "Hamgam Saz is the tool AzMan’s field experts live in: calls, follow-ups and everything a customer ever said. I was its only designer.",
     facts: [{ name: "My part", is: "The only product designer" }, { name: "When", is: "October 2025 to November 2026" }, { name: "Made for", is: "Mobile, web app and dashboard" }, { name: "Belongs to", is: "Three products that work as one" }],
@@ -477,6 +504,7 @@ export const stories: Record<string, Story> = {
   },
 
   novinhost: {
+    short: ["The old site needed to look modern, without losing the people who know it by heart.","Agree first on what stays. Then change only the rest.","Eleven kinds of pages and a customer dashboard, delivered in November 2026."],
     hook: "“Make it modern. But don’t let our customers feel that we’ve changed.”",
     lead: "That was the whole brief. Novin Host has sold servers and hosting for more than fifteen years, and its customers know every corner of the old site.",
     facts: [{ name: "My part", is: "The only product designer" }, { name: "When", is: "June to November 2026" }, { name: "Made for", is: "Website and customer dashboard, desktop and mobile" }, { name: "Now", is: "Delivered" }],
@@ -526,6 +554,7 @@ export const stories: Record<string, Story> = {
   },
 
   kaaryar: {
+    short: ["Clients didn’t know this kind of studio, and the old site left their questions open.","Four pages, and one question for each of them.","The new site is live, with a small design system of its own."],
     hook: "Four pages. Each one has a single job.",
     lead: "Kaaryar teaches young people from all over Iran to code and design. At Kaaryar Studio they build real products for clients, with experienced mentors. I redesigned the site that explains it.",
     facts: [{ name: "My part", is: "Product design and a small design system" }, { name: "When", is: "September 2025 to January 2026" }, { name: "Made for", is: "Website, desktop and mobile" }, { name: "Now", is: "Live" }],
@@ -538,7 +567,12 @@ export const stories: Record<string, Story> = {
             <div><h3>What clients know</h3><p>You pay an agency and wait. Or you hire someone, and look after everything yourself.</p></div>
             <div><h3>What this is</h3><p>A small team of graduates that is managed for you, with experienced people checking the work.</p></div>
           </div>}>
-          <p>A new kind of offer is hard to sell in one line. I looked at how three other studios explain themselves, and then started somewhere else: with what you get.</p>
+          <p>A new kind of offer is hard to sell in one line. I looked at how four other studios explain themselves, one of them from abroad, and then started somewhere else: with what you get.</p>
+        </Beat>
+        <Beat title="The old site left four questions open" show={
+          <ul className="notes">{[["Who are you?", "Some of the text was unfinished, so it was hard to see how the studio works."], ["What have you made?", "There was no finished work to look at."], ["Where do I go now?", "Nothing told you what to press next."], ["And on my phone?", "Some parts fell out of place on a small screen."]].map(([t, s]) => <li key={t}><strong>{t}</strong><span>{s}</span></li>)}</ul>}>
+          <p>Before I drew anything, I wrote down what a client needs before they trust you with a project: to see your work, to know how it goes, and to know what happens next.</p>
+          <p>That list became the plan for the new pages.</p>
         </Beat>
         <Beat as="wide" title="The same page, three times" show={<Choose items={[
           { name: "Only boxes", say: "What do we say, and in which order? With no colour to like or dislike, people talk about the words.", pic: pic("kaaryar/lofi", 1280, 5045, "The home page as grey boxes") },
@@ -547,6 +581,13 @@ export const stories: Record<string, Story> = {
         ]} label="Stage" look="track" tall />} />
         <Beat as="wide" title="Four pages, four answers" show={
           <ul className="four">{[["home", 3722, "Why should I care?"], ["services", 5149, "What can you do for me?"], ["about", 3201, "Can I trust you?"], ["contact", 1574, "How do we start?"]].map(([n, h, q]) => <li key={n}><h3>{q}</h3><Shot of={pic(`kaaryar/${n}`, 1280, Number(h), `The ${n} page of Kaaryar Studio`)} tall /></li>)}</ul>} />
+        <Beat as="wide" title="Trust comes from small, clear answers" show={<Choose items={[
+          { name: "How will it go?", say: "A team is formed, the work moves in weekly rounds, and after the first version it keeps getting better.", pic: pic("kaaryar/steps", 1280, 500, "Three steps: forming the team, weekly rounds, and carrying on") },
+          { name: "Who will do it?", say: "Faces, names and what each person does. You’re not sending your idea to an empty address.", pic: pic("kaaryar/people", 1280, 500, "The people of Kaaryar Studio, with their names and roles") },
+          { name: "What happens after I write?", say: "First a short call. Then a proposal with the scope and the time. The work starts only when you say yes.", pic: pic("kaaryar/answers", 1280, 500, "Questions and answers: how it starts, the cost, the time and the support") },
+        ]} label="What a client wants to know" />}>
+          <p>Nobody hands over a project because of a nice picture. So each worry got its own place on the page, close to the button that says “Let’s start”.</p>
+        </Beat>
         <Beat title="Simple was the brief" show={<Shot as="phone" of={pic("kaaryar/home-mobile", 375, 3852, "The home page on a phone")} tall />}>
           <p>The client wanted a small, safe redesign with little room to experiment. So I put the work where the room was: in the order, and in the words.</p>
           <p>On a phone, the services stack, the projects move sideways, and the way to get in touch is never far from your thumb.</p>
@@ -560,6 +601,7 @@ export const stories: Record<string, Story> = {
   },
 
   nanvanamak: {
+    short: ["“What shall I cook today?” is a small question that comes back every day.","Help one step before the recipe: plan the week, then the shopping.","We never launched. It still made me a product designer."],
     hook: "We set the table, but we never opened the door.",
     lead: "Nan va Namak means bread and salt. It was a cooking platform that a few friends and I wanted to build ourselves. It never launched, and it made me a product designer.",
     facts: [{ name: "My part", is: "Co-founder, and one of two designers" }, { name: "When", is: "June to September 2024" }, { name: "Made for", is: "Web, tablet and mobile" }, { name: "Now", is: "It didn’t launch" }],
@@ -567,7 +609,7 @@ export const stories: Record<string, Story> = {
     scene: (
       <div className="sorry">
         <Shot first of={pic("nanvanamak/soon", 1440, 1024, "The page that was meant to be temporary: set the table, we’re on our way")} />
-        <Image alt="Me on a bean bag with a mug, a little sad" className="sorry-me" height={1200} loading="eager" sizes="(max-width: 760px) 50vw, 24vw" src={me} width={960} />
+        <Image alt="Me on the floor with my laptop, chin on my hand, sad" className="sorry-me" height={1264} loading="eager" sizes="(max-width: 760px) 54vw, 28vw" src={me} width={1143} />
         <p>I’m still a little sad about this one.</p>
       </div>
     ),
@@ -593,6 +635,18 @@ export const stories: Record<string, Story> = {
         </Beat>
         <Beat as="wide" title="First the boxes, then the taste" show={<Versus after={pic("nanvanamak/page", 1200, 940, "The finished recipes page")} before={pic("nanvanamak/boxes", 1200, 940, "The same page as grey boxes")} names={["Boxes", "Finished"]} />}>
           <p>Every page began like this: a search, a row of kinds of food, and then the recipes. Without pictures you can’t hide a bad order. Pull the line to see the same page, before and after.</p>
+        </Beat>
+        <Beat title="A card has to answer before you ask" show={
+          <ul className="notes">{[["How long?", "The cooking time is on the card, because dinner has a deadline."], ["Can I do this?", "So is the level: easy, or not for tonight."], ["Can I keep it?", "One press puts it in your own cookbook."], ["Who made it?", "A face next to the dish. It feels like a friend’s kitchen, not a catalogue."]].map(([t, s]) => <li key={t}><strong>{t}</strong><span>{s}</span></li>)}</ul>}>
+          <p>Nobody opens ten recipes to compare them. If the card says enough, you open only one.</p>
+        </Beat>
+        <Beat as="wide" title="One recipe, three moments" show={
+          <ol className="three">
+            <li><h3>Before: do I have everything?</h3><p>The first tab is only what you need, one line for each thing.</p></li>
+            <li><h3>During: what now?</h3><p>First a video, then the steps. Each step has its own picture, so you can look up for a second and still know where you are.</p></li>
+            <li><h3>After: did it work?</h3><p>Stars and comments from people who cooked it, right where you finish.</p></li>
+          </ol>}>
+          <p>You read a recipe differently in the shop, at the stove and at the table. So we didn’t put it all on one long page. We gave each moment its own tab.</p>
         </Beat>
         <Beat title="We wanted the whole kitchen at once">
           <p>Recipes, plans, shopping lists, a magazine, even a way to become a chef. Each idea was good. Together they were too much for a few friends and one summer.</p>

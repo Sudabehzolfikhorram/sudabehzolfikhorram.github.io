@@ -11,6 +11,7 @@ import { checkContact, sendInBackground, sendMessage } from "@/lib/contact";
 import { Pet } from "./pet";
 import { speak, useLang } from "./lang";
 import { LangIcon } from "./lang-switch";
+import { SHEET } from "./steady";
 
 /**
  * Nabat is a star named after the golden sugar crystal that every Persian home stirs into hot tea to make things better.
@@ -86,6 +87,7 @@ export function Nabat() {
   const field = useRef<HTMLInputElement>(null);
   const star = useRef<HTMLButtonElement>(null);
   const [awake, setAwake] = useState(false);
+  const dock = useRef<HTMLDivElement>(null);
   const open = says !== null || state === "thinking";
 
   const close = useCallback(() => {
@@ -105,7 +107,7 @@ export function Nabat() {
   // A press anywhere else lets it go back to flying.
   useEffect(() => {
     if (!awake || open) return;
-    const away = (e: PointerEvent) => { if (!(e.target as Element).closest?.(".dock,.pet")) setAwake(false); };
+    const away = (e: PointerEvent) => { if (!(e.target as Element).closest?.(".dock,.pet,.veil")) setAwake(false); };
     const off = (e: KeyboardEvent) => { if (e.key === "Escape") { setAwake(false); star.current?.focus({ preventScroll: true }); } };
     window.addEventListener("pointerdown", away);
     window.addEventListener("keydown", off);
@@ -119,8 +121,46 @@ export function Nabat() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open, close]);
 
+  // On a phone it is a sheet at the bottom. It stands on the keyboard, and the page behind it does not move.
+  useEffect(() => {
+    const el = dock.current, view = window.visualViewport;
+    if (!el || !(awake || open) || !matchMedia(SHEET).matches) return;
+    const fit = () => {
+      if (!view || view.scale > 1.05) return;
+      el.style.setProperty("--keys", `${Math.max(0, Math.round(innerHeight - view.height - view.offsetTop))}px`);
+      el.style.setProperty("--see", `${Math.round(view.height)}px`);
+    };
+    const hold = (e: TouchEvent) => { const s = (e.target as Element).closest(".dock-say"); if (!s || s.scrollHeight <= s.clientHeight) e.preventDefault(); };
+    fit();
+    view?.addEventListener("resize", fit);
+    view?.addEventListener("scroll", fit);
+    el.addEventListener("touchmove", hold, { passive: false });
+    return () => {
+      view?.removeEventListener("resize", fit); view?.removeEventListener("scroll", fit); el.removeEventListener("touchmove", hold);
+      el.style.setProperty("--keys", "0px");
+    };
+  }, [awake, open]);
+
+  /** A sheet can be pulled down to close it. */
+  const pull = (e: React.PointerEvent) => {
+    const el = dock.current;
+    if (!el || !matchMedia(SHEET).matches || (e.target as Element).closest("button")) return;
+    const from = e.clientY, since = e.timeStamp, id = e.pointerId;
+    let down = 0;
+    const move = (m: PointerEvent) => { if (m.pointerId !== id) return; down = Math.max(0, m.clientY - from); el.style.transition = "none"; el.style.translate = `0 ${down}px`; };
+    const drop = (m: PointerEvent) => {
+      if (m.pointerId !== id) return;
+      window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", drop); window.removeEventListener("pointercancel", drop);
+      el.style.transition = el.style.translate = "";
+      if (down > 90 || (down > 24 && down / (m.timeStamp - since) > 0.5)) { if (open) close(); else sleep(); }
+    };
+    window.addEventListener("pointermove", move); window.addEventListener("pointerup", drop); window.addEventListener("pointercancel", drop);
+  };
+
   /** It opens where it was pressed: beside the star, on the side with more room, and never past the edge of the window. */
   const wake = () => {
+    // The keyboard waits until the field is pressed: it would cover half of what the sheet says.
+    if (matchMedia(SHEET).matches) { setSpot({}); setAwake(true); window.setTimeout(() => dock.current?.focus({ preventScroll: true }), 60); return; }
     const b = star.current?.getBoundingClientRect(), x = b ? b.left + b.width / 2 : innerWidth / 2, y = b ? b.top + b.height / 2 : innerHeight / 2, gap = (b?.width ?? 80) * 0.5 + 22, phone = innerWidth < 760;
     const low = y > innerHeight / 2, edge = Math.max(20, (low ? innerHeight - y : y) + (phone ? gap : -54));
     setSpot({ [low ? "bottom" : "top"]: edge, ...(phone ? { left: 12, right: 12 } : x > innerWidth / 2 ? { right: innerWidth - x + gap } : { left: x + gap }), maxHeight: innerHeight - edge - 20, transformOrigin: `${x > innerWidth / 2 ? "100%" : "0"} ${low ? "100%" : "0"}` });
@@ -132,6 +172,8 @@ export function Nabat() {
     const q = raw.trim().slice(0, 600);
     if (!q || busy.current) return;
     busy.current = true;
+    // On a phone the keyboard goes away, so there is room for the answer.
+    if (matchMedia(SHEET).matches) dock.current?.focus({ preventScroll: true });
     setInput("");
     setQuestion(q);
     // Clear the last answer out of the air before the next one arrives.
@@ -174,9 +216,11 @@ export function Nabat() {
 
   return (
     <>
-      <div className="dock" data-on={awake || open} data-solid dir={lang === "fa" ? "rtl" : "ltr"} inert={!awake && !open} lang={lang} role="dialog" aria-label={ui.field} style={spot}>
-        <div className="dock-top">
-          {says || state === "thinking" ? <p className="you" dir="auto"><span className="sr-only">{ui.you} </span>{says?.question ?? question}</p> : <h2>{ui.hello}</h2>}
+      <div aria-hidden className="veil" data-on={awake || open} onClick={() => (open ? close() : sleep())} />
+      <div className="dock" data-on={awake || open} data-solid dir={lang === "fa" ? "rtl" : "ltr"} inert={!awake && !open} lang={lang} role="dialog" aria-label={ui.field} ref={dock} style={spot} tabIndex={-1}>
+        <div className="dock-top" onPointerDown={pull}>
+          <i aria-hidden className="grip" />
+          {says || state === "thinking" ? <p className="you"><span className="sr-only">{ui.you} </span><bdi lang={detectLang(says?.question ?? question)}>{says?.question ?? question}</bdi></p> : <h2>{ui.hello}</h2>}
           <LangIcon />
           <button aria-label={ui.close} className="shut" onClick={() => (open ? close() : sleep())} title={ui.close} type="button"><X aria-hidden size={20} /></button>
         </div>
@@ -196,7 +240,7 @@ export function Nabat() {
         </div>
         <form onSubmit={submit}>
           <label className="sr-only" htmlFor="nabat-ask">{ui.field}</label>
-          <input autoComplete="off" dir={input ? "auto" : undefined} enterKeyHint="send" id="nabat-ask" maxLength={600} onChange={(e) => setInput(e.target.value)} placeholder={ui.hint} ref={field} value={input} />
+          <input autoComplete="off" dir={input ? "auto" : undefined} enterKeyHint="send" id="nabat-ask" lang={input ? detectLang(input) : undefined} maxLength={600} onChange={(e) => setInput(e.target.value)} placeholder={ui.hint} ref={field} value={input} />
           <button aria-label={ui.ask} className="ask" disabled={!input.trim() || state === "thinking"} type="submit"><ArrowUp aria-hidden size={20} strokeWidth={2.4} /></button>
         </form>
       </div>

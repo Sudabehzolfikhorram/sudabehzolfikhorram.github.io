@@ -82,7 +82,7 @@ export const intents: Intent[] = [
   },
   {
     id: "role",
-    strong: ["current job", "currently", "where do you work", "where does she work", "what company", "which company", "current role", "right now", "nowadays", "الان کجا", "فعلا کجا", "کجا کار", "شغل فعلی", "latest project", "last project", "recent project", "current project", "last company", "latest company", "current company", "current employer", "آخرین پروژه", "آخرین شرکت", "پروژه فعلی", "شرکت فعلی", "پروژه الان", "الان چیکار", "الان چیکار میکنی", "مشغول", "مشغول چه", "working on", "work on now", "what does she work on", "what do you work on", "busy with", "these days", "این روزها", "این روزا", "روی چی کار", "کدوم شرکت", "کدوم شرکتی", "چه شرکتی کار", "which company is she at", "where is she working"],
+    strong: ["employed", "do you have a job", "شاغل", "شاغلی", "سر کار هستی", "سرکار", "current job", "currently", "where do you work", "where does she work", "what company", "which company", "current role", "right now", "nowadays", "الان کجا", "فعلا کجا", "کجا کار", "شغل فعلی", "latest project", "last project", "recent project", "current project", "last company", "latest company", "current company", "current employer", "آخرین پروژه", "آخرین شرکت", "پروژه فعلی", "شرکت فعلی", "پروژه الان", "الان چیکار", "الان چیکار میکنی", "مشغول", "مشغول چه", "working on", "work on now", "what does she work on", "what do you work on", "busy with", "these days", "این روزها", "این روزا", "روی چی کار", "کدوم شرکت", "کدوم شرکتی", "چه شرکتی کار", "which company is she at", "where is she working"],
     weak: ["algonet", "الگونت", "job", "شغل"],
     answer: {
       en: "I’m a full-time product designer at Algonet. My main project there is Atlas, an AI platform that shows how a company really works and suggests simpler ways to run it.",
@@ -91,7 +91,7 @@ export const intents: Intent[] = [
   },
   {
     id: "experience",
-    strong: ["years of experience", "how many years", "how long", "how much experience", "your experience", "work experience", "experienced", "senior", "junior", "سابقه", "چند سال", "تجربه کاری", "سابقه کار", "sabeghe", "chand sal", "tajrobe", "years in the field", "in the field", "چند وقته", "چند ساله", "chand sale", "chand vaghte", "how long in design"],
+    strong: ["how many projects", "how many products", "چند تا پروژه انجام", "چند پروژه انجام", "چندتا پروژه", "years of experience", "how many years", "how long", "how much experience", "your experience", "work experience", "experienced", "senior", "junior", "سابقه", "چند سال", "تجربه کاری", "سابقه کار", "sabeghe", "chand sal", "tajrobe", "years in the field", "in the field", "چند وقته", "چند ساله", "chand sale", "chand vaghte", "how long in design"],
     weak: ["experience", "تجربه"],
     answer: {
       en: "More than 5 years in product and UI/UX design, across 10 teams and products, from fintech to ERP and enterprise AI.",
@@ -236,7 +236,7 @@ export const intents: Intent[] = [
   },
   {
     id: "lawToDesign",
-    strong: ["why design", "why law", "از حقوق", "حقوق به", "حقوق اومد", "سمت دیزاین", "سمت طراحی", "پیشینه", "پیش زمینه", "law to design", "from law", "switch", "career change", "how did you start", "how did she start", "become a designer", "got into design", "چرا دیزاین", "چرا حقوق", "تغییر مسیر", "چطور دیزاینر", "چجوری دیزاینر", "چطوری دیزاینر", "دیزاینر شد", "از کجا شروع", "چجوری شروع", "law background", "legal background", "چرا حقوق خوندی", "چرا حقوق خواندی", "چرا رشته حقوق", "چرا رفتی حقوق", "why did you study law", "why did she study law", "why study law", "chera hoghoogh"],
+    strong: ["before design", "قبل از طراحی", "why design", "why law", "از حقوق", "حقوق به", "حقوق اومد", "سمت دیزاین", "سمت طراحی", "پیشینه", "پیش زمینه", "law to design", "from law", "switch", "career change", "how did you start", "how did she start", "become a designer", "got into design", "چرا دیزاین", "چرا حقوق", "تغییر مسیر", "چطور دیزاینر", "چجوری دیزاینر", "چطوری دیزاینر", "دیزاینر شد", "از کجا شروع", "چجوری شروع", "law background", "legal background", "چرا حقوق خوندی", "چرا حقوق خواندی", "چرا رشته حقوق", "چرا رفتی حقوق", "why did you study law", "why did she study law", "why study law", "chera hoghoogh"],
     answer: {
       en: "Law was what interested me at the time, and technology wasn’t yet a world I knew. When I started my first job, I realised I could become a designer too, so I followed that path and have worked every day since to grow. I still love law, though: it’s made me more aware of my rights and broadened my perspective.",
       fa: "آن زمان علاقه‌ام حقوق بود و هنوز با دنیای تکنولوژی آن‌قدر آشنا نبودم. وقتی اولین کارم را شروع کردم، متوجه شدم می‌توانم طراح هم بشوم؛ همین مسیر را ادامه دادم و از آن روز سعی کرده‌ام هر روز پیشرفت کنم و ایده‌های خلاقانه‌تری داشته باشم. ولی حقوق را هنوز هم دوست دارم: به حق‌وحقوقم آگاه‌ترم و دیدم گسترده‌تر شده.",
@@ -270,7 +270,7 @@ export const intents: Intent[] = [
   },
   {
     id: "tools",
-    strong: ["tools", "tool", "software", "figma", "framer", "sketch", "adobe xd", "webflow", "maze", "hotjar", "اسکچ", "وب فلو", "هات جار", "figjam", "illustrator", "notion", "openproject", "open project", "mattermost", "اپن پراجکت", "مترموست", "clickup", "analytics", "clarity", "ga4", "ابزار", "ابزارها", "نرم افزار", "نرم‌افزار", "فیگما", "فریمر", "abzar", "design with", "apps do you use", "programs do you use", "softwares", "what apps"],
+    strong: ["jira", "trello", "asana", "miro", "tools", "tool", "software", "figma", "framer", "sketch", "adobe xd", "webflow", "maze", "hotjar", "اسکچ", "وب فلو", "هات جار", "figjam", "illustrator", "notion", "openproject", "open project", "mattermost", "اپن پراجکت", "مترموست", "clickup", "analytics", "clarity", "ga4", "ابزار", "ابزارها", "نرم افزار", "نرم‌افزار", "فیگما", "فریمر", "abzar", "design with", "apps do you use", "programs do you use", "softwares", "what apps"],
     answer: {
       en: "Figma and FigJam every day, plus Framer and Adobe Illustrator. With teams I use Notion, OpenProject, ClickUp, Slack and Mattermost. For analytics I use Microsoft Clarity and GA4, and for testing I’ve used Maze and Hotjar. On the AI side: ChatGPT, Claude, Google AI Studio, Lovable and NotebookLM. I don’t use Sketch or Webflow.",
       fa: "هر روز با Figma و FigJam کار می‌کنم؛ به‌علاوه Framer و Adobe Illustrator. برای کار تیمی هم Notion، OpenProject، ClickUp، Slack و Mattermost. برای آنالیتیکس از Microsoft Clarity و GA4 استفاده می‌کنم و برای تست با Maze و Hotjar کار کرده‌ام. در هوش مصنوعی هم ChatGPT، Claude، Google AI Studio، Lovable و NotebookLM. با Sketch و Webflow کار نمی‌کنم.",
@@ -286,7 +286,7 @@ export const intents: Intent[] = [
   },
   {
     id: "designSystem",
-    strong: ["design system", "design systems", "ui kit", "tokens", "variables", "components", "component library", "دیزاین سیستم", "دیزاین‌سیستم", "یو آی کیت", "کامپوننت", "توکن", "وریبل", "متغیر"],
+    strong: ["tailwind", "design system", "design systems", "ui kit", "tokens", "variables", "components", "component library", "دیزاین سیستم", "دیزاین‌سیستم", "یو آی کیت", "کامپوننت", "توکن", "وریبل", "متغیر"],
     answer: {
       en: "Yes. I’ve built custom design systems for Algonet, Tamdid and Kaaryar Studio, with tokens, components and states, and I worked on a Tailwind-based system, UI kit and variables at Novaday for Kudos and Remeet.",
       fa: "بله. برای الگونت، تمدید و کاریار استودیو دیزاین‌سیستم اختصاصی ساخته‌ام، با توکن‌ها، کامپوننت‌ها و استیت‌ها، و در نوادی هم روی دیزاین‌سیستم مبتنی بر Tailwind، UI kit و variableهای کودوس و ریمیت کار کرده‌ام.",
@@ -305,7 +305,7 @@ export const intents: Intent[] = [
     strong: ["dashboard", "dashboards", "b2b", "saas", "admin panel", "internal tool", "erp", "enterprise", "complex", "داشبورد", "پنل ادمین", "پنل", "سازمانی", "پیچیده", "ای آر پی", "ساس"],
     answer: {
       en: "Yes, plenty. At Algonet I design data-heavy dashboards, monitoring tools and ERP modules; for AzMan, its ERP and the field tool Hamgam Saz; and at Novaday, Kudos’s HR admin and dashboard.",
-      fa: "بله، زیاد. در الگونت داشبوردهای پرداده، ابزارهای مانیتورینگ و ماژول‌های ERP طراحی می‌کنم؛ برای ازمان، ERP و ابزار کارشناسانش همگام‌ساز را؛ و در نوادی، پنل ادمین و داشبورد منابع انسانی کودوس را.",
+      fa: "بله، زیاد. در الگونت داشبوردهای پرداده، ابزارهای مانیتورینگ و ماژول‌های ERP طراحی می‌کنم؛ برای ازمن، ERP و ابزار کارشناسانش همگام‌ساز را؛ و در نوادی، پنل ادمین و داشبورد منابع انسانی کودوس را.",
     },
   },
   {
@@ -335,7 +335,7 @@ export const intents: Intent[] = [
   },
   {
     id: "process",
-    strong: ["process", "how do you work", "how does she work", "workflow", "approach", "method", "handoff", "working style", "work style", "سبک کار", "روند", "پروسه", "فرایند", "فرآیند", "چطور کار", "روش کار", "هندآف", "تحویل"],
+    strong: ["process", "how do you work", "how does she work", "workflow", "approach", "method", "working style", "work style", "سبک کار", "روند", "پروسه", "فرایند", "فرآیند", "چطور کار", "روش کار"],
     answer: {
       en: "Four steps. Listen: I talk to the people who use and build the product to find the real problem. Map: I draw the journeys before the screens. Systemise: components, tokens and states every screen shares. Ship: I hand off documented flows and edge cases, then review what gets built.",
       fa: "چهار مرحله. شنیدن: با کسانی که از محصول استفاده می‌کنند و آن را می‌سازند صحبت می‌کنم تا مسئله واقعی را پیدا کنم. نقشه: فلوها را قبل از صفحه‌ها می‌کشم. سیستم: کامپوننت‌ها، توکن‌ها و استیت‌هایی که همه صفحه‌ها از آن استفاده می‌کنند. تحویل: فلوها و حالت‌های خاص را مستند تحویل می‌دهم و بعد خروجی را بررسی می‌کنم.",
@@ -356,7 +356,7 @@ export const intents: Intent[] = [
     strong: ["projects", "project", "portfolio", "work samples", "your work", "her work", "see your work", "case studies", "case study", "previous work", "پروژه", "پروژه ها", "پروژه‌ها", "نمونه کار", "نمونه‌کار", "پورتفولیو", "کیس‌استادی", "nemoone kar"],
     answer: {
       en: "My lead projects are IAPS (a map of trade routes), Investment Advisor, Tamdid (fintech) and Kudos (HR). There’s also Atlas (enterprise AI), Remeet (an award winner), AzMan’s three connected products, Novin Host, Kaaryar Studio and Nan va Namak.",
-      fa: "پروژه‌های اصلی‌ام آیپس (نقشه مسیرهای تجاری)، مشاور سرمایه‌گذاری، تمدید (فین‌تک) و کودوس (منابع انسانی) هستند. به‌علاوه اطلس (هوش مصنوعی سازمانی)، ریمیت که جایزه گرفته، سه محصول به‌هم‌پیوسته ازمان، نوین هاست، کاریار استودیو و نان و نمک.",
+      fa: "پروژه‌های اصلی‌ام آیپس (نقشه مسیرهای تجاری)، مشاور سرمایه‌گذاری، تمدید (فین‌تک) و کودوس (منابع انسانی) هستند. به‌علاوه اطلس (هوش مصنوعی سازمانی)، ریمیت که جایزه گرفته، سه محصول به‌هم‌پیوسته ازمن، نوین هاست، کاریار استودیو و نان و نمک.",
     },
     link: { href: "/work", label: { en: "See all projects", fa: "همه پروژه‌ها" } },
   },
@@ -423,22 +423,22 @@ export const intents: Intent[] = [
   {
     id: "azman",
     entity: true,
-    strong: ["azman", "ازمان"],
+    strong: ["azman", "ازمن", "ازمان"],
     answer: {
       en: "AzMan is three connected products, and I designed all of them between October 2025 and November 2026: the AzMan marketplace for customers, Hamgam Saz for the field experts and their communication, and the ERP that runs both.",
-      fa: "ازمان سه محصول به‌هم‌پیوسته است که از مهر ۱۴۰۴ تا آذر ۱۴۰۵ طراحی هر سه با من بود: مارکت‌پلیس ازمان برای مشتری‌ها، همگام‌ساز برای کارشناسان و ارتباطات‌شان، و ERP که هر دو را مدیریت می‌کند.",
+      fa: "ازمن سه محصول به‌هم‌پیوسته است که از مهر ۱۴۰۴ تا آذر ۱۴۰۵ طراحی هر سه با من بود: مارکت‌پلیس ازمن برای مشتری‌ها، همگام‌ساز برای کارشناسان و ارتباطات‌شان، و ERP که هر دو را مدیریت می‌کند.",
     },
-    link: { href: "/work/azman", label: { en: "AzMan case study", fa: "کیس‌استادی ازمان" } },
+    link: { href: "/work/azman", label: { en: "AzMan case study", fa: "کیس‌استادی ازمن" } },
   },
   {
     id: "azmanErp",
     entity: true,
-    strong: ["azman erp","erp azman","azman s erp","ای ار پی ازمان","erp ازمان","ای آر پی ازمان"],
+    strong: ["azman erp","erp azman","azman s erp","ای ار پی ازمان","erp ازمان","ای آر پی ازمان","ای آر پی ازمن","erp ازمن"],
     answer: {
       en: "The ERP runs AzMan from the inside: people and their roles, letters, contracts, documents and ads. I was its only designer. The part I’m proudest of is small: a letter that shows who has seen it and what it’s waiting for, so nobody has to ask.",
-      fa: "ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش‌هایشان، نامه‌ها، قراردادها، مدارک و آگهی‌ها. تنها طراحش بودم. بخشی که بیشتر دوستش دارم کوچک است: نامه‌ای که نشان می‌دهد چه کسی دیده‌اش و منتظر چیست، تا کسی مجبور نشود بپرسد.",
+      fa: "ERP ازمن را از داخل می‌چرخاند: آدم‌ها و نقش‌هایشان، نامه‌ها، قراردادها، مدارک و آگهی‌ها. تنها طراحش بودم. بخشی که بیشتر دوستش دارم کوچک است: نامه‌ای که نشان می‌دهد چه کسی دیده‌اش و منتظر چیست، تا کسی مجبور نشود بپرسد.",
     },
-    link: { href: "/work/azman-erp", label: { en: "AzMan ERP case study", fa: "کیس‌استادی ERP ازمان" } },
+    link: { href: "/work/azman-erp", label: { en: "AzMan ERP case study", fa: "کیس‌استادی ERP ازمن" } },
   },
   {
     id: "hamgam",
@@ -446,7 +446,7 @@ export const intents: Intent[] = [
     strong: ["hamgam","hamgam saz","hamgamsaz","همگام ساز","همگام‌ساز","همگام"],
     answer: {
       en: "Hamgam Saz is the tool AzMan’s field experts live in: calls, follow-ups and everything a customer ever said. I was its only designer. It opens with one sentence, the most important call of the day and why.",
-      fa: "همگام‌ساز ابزار کار کارشناسان ازمان است: تماس‌ها، پیگیری‌ها و هر چیزی که مشتری تا حالا گفته. تنها طراحش بودم. با یک جمله باز می‌شود: مهم‌ترین تماس امروز و دلیلش.",
+      fa: "همگام‌ساز ابزار کار کارشناسان ازمن است: تماس‌ها، پیگیری‌ها و هر چیزی که مشتری تا حالا گفته. تنها طراحش بودم. با یک جمله باز می‌شود: مهم‌ترین تماس امروز و دلیلش.",
     },
     link: { href: "/work/hamgam", label: { en: "Hamgam Saz case study", fa: "کیس‌استادی همگام‌ساز" } },
   },
@@ -539,7 +539,7 @@ export const intents: Intent[] = [
     strong: ["industries", "industry", "domains", "domain", "sectors", "sector", "fields", "صنعت", "صنایع", "حوزه ها", "چه حوزه", "چه زمینه"],
     answer: {
       en: "I’ve worked across fintech (Tamdid), HR tech (Kudos), workplace access (Remeet), enterprise AI (Atlas), a services marketplace and its ERP (AzMan), web hosting (Novin Host), a social-impact studio (Kaaryar Studio), online printing (ChapAgha), education (AlaaTV) and food (Nan va Namak).",
-      fa: "در این حوزه‌ها کار کرده‌ام: فین‌تک (تمدید)، منابع انسانی (کودوس)، مدیریت دسترسی (ریمیت)، هوش مصنوعی سازمانی (اطلس)، مارکت‌پلیس خدمات و ERP آن (ازمان)، هاستینگ (نوین هاست)، استودیوی اجتماعی (کاریار استودیو)، چاپ آنلاین (چاپ آقا)، آموزش (آلاتی‌وی) و آشپزی (نان و نمک).",
+      fa: "در این حوزه‌ها کار کرده‌ام: فین‌تک (تمدید)، منابع انسانی (کودوس)، مدیریت دسترسی (ریمیت)، هوش مصنوعی سازمانی (اطلس)، مارکت‌پلیس خدمات و ERP آن (ازمن)، هاستینگ (نوین هاست)، استودیوی اجتماعی (کاریار استودیو)، چاپ آنلاین (چاپ آقا)، آموزش (آلاتی‌وی) و آشپزی (نان و نمک).",
     },
   },
   {
@@ -547,7 +547,7 @@ export const intents: Intent[] = [
     strong: ["b2c", "b2b", "consumer", "consumers", "end users", "enterprise", "saas", "مصرف کننده", "کاربر نهایی", "سازمانی"],
     answer: {
       en: "Both. Consumer-facing: Tamdid, AzMan’s marketplace and Nan va Namak. Business and internal tools: Atlas, Kudos, Remeet and AzMan’s ERP.",
-      fa: "هر دو. محصولات مصرف‌کننده: تمدید، مارکت‌پلیس ازمان و نان و نمک. ابزارهای سازمانی و داخلی: اطلس، کودوس، ریمیت و ERP ازمان.",
+      fa: "هر دو. محصولات مصرف‌کننده: تمدید، مارکت‌پلیس ازمن و نان و نمک. ابزارهای سازمانی و داخلی: اطلس، کودوس، ریمیت و ERP ازمن.",
     },
   },
   {
@@ -560,7 +560,7 @@ export const intents: Intent[] = [
   },
   {
     id: "leaving",
-    strong: ["leave algonet", "leaving algonet", "why leave", "why is she leaving", "why does she want to leave", "why is she looking", "looking for a new job", "why change", "چرا میخواد بره", "بیاد بیرون", "بره بیرون", "ترک کنه", "چرا دنبال کار", "چرا میخوای بری", "میخوای بری", "از الگونت بری", "از الگونت بیای", "از شرکتت بری", "leaving your job", "leave your job", "leaving your current", "leave your current", "why are you leaving", "why do you want to leave", "why change jobs", "quit", "quitting", "resign", "resigning", "استعفا"],
+    strong: ["why did you leave", "why did she leave", "you left", "اومدی بیرون", "چرا رفتی", "چرا از نوادی", "ازمن تموم", "leave algonet", "leaving algonet", "why leave", "why is she leaving", "why does she want to leave", "why is she looking", "looking for a new job", "why change", "چرا میخواد بره", "بیاد بیرون", "بره بیرون", "ترک کنه", "چرا دنبال کار", "چرا میخوای بری", "میخوای بری", "از الگونت بری", "از الگونت بیای", "از شرکتت بری", "leaving your job", "leave your job", "leaving your current", "leave your current", "why are you leaving", "why do you want to leave", "why change jobs", "quit", "quitting", "resign", "resigning", "استعفا"],
     forward: true,
     casual: { fa: "این را ترجیح می‌دهم خودم مستقیم جواب بدهم. سؤالت به دست خودم رسید؛ اگر راه ارتباطی بگذاری، جواب می‌دهم." },
     answer: {
@@ -570,7 +570,7 @@ export const intents: Intent[] = [
   },
   {
     id: "inquiry",
-    strong: ["design our", "for our company", "for my startup", "for my company", "for my business", "for my project", "my website", "my app", "my product", "how much for", "how much would", "how long does a project", "how long will", "how long would", "timeline", "quote", "estimate", "برای استارتاپم", "برای شرکتم", "برای کسب و کارم", "پروژه من", "سایت من", "اپ من", "چقدر طول", "زمان تحویل", "هزینه طراحی", "چقدر هزینه"],
+    strong: ["redesign my", "redesign our", "سایتمو", "سایتم", "سایتم رو", "اپم", "اپلیکیشنم", "محصولم", "design our", "for our company", "for my startup", "for my company", "for my business", "for my project", "my website", "my app", "my product", "how much for", "how much would", "how long does a project", "how long will", "how long would", "timeline", "quote", "estimate", "برای استارتاپم", "برای شرکتم", "برای کسب و کارم", "پروژه من", "سایت من", "اپ من", "چقدر طول", "زمان تحویل", "هزینه طراحی", "چقدر هزینه"],
     forward: true,
     casual: { fa: "خوشحال می‌شوم بیشتر بدانم! زمان و هزینه به بریف بستگی دارد؛ اول دقیق بررسی‌اش می‌کنم و بعد برنامه و قیمت را برایت می‌فرستم. پیامت به دست خودم رسید؛ یک راه ارتباطی بگذار." },
     answer: {
@@ -606,7 +606,7 @@ export const intents: Intent[] = [
   },
   {
     id: "challenge",
-    strong: ["hardest", "biggest challenge", "challenge", "challenging", "difficult project", "toughest", "pressure", "tight deadline", "deadline", "deadlines", "under pressure", "stress", "stressful", "prioritize", "prioritise", "time management", "سخت ترین", "چالش", "سختی", "فشار", "ددلاین", "مهلت کم", "زمان کم", "استرس", "اولویت بندی", "مدیریت زمان", "زیر فشار", "زیر فشار چطور", "فشار کاری", "under pressure how"],
+    strong: ["hardest", "biggest challenge", "challenge", "challenging", "difficult project", "toughest", "pressure", "tight deadline", "deadline", "deadlines", "under pressure", "stress", "stressful", "time management", "سخت ترین", "چالش", "سختی", "فشار", "ددلاین", "مهلت کم", "زمان کم", "استرس", "مدیریت زمان", "زیر فشار", "زیر فشار چطور", "فشار کاری", "under pressure how"],
     answer: {
       en: "Pressure is something I’ve learned to work with: on Atlas, we went from brief to a live first version in two to three days. A clear plan, AI as a partner and persistence get me through, and a real deadline actually sharpens my focus.",
       fa: "کار زیر فشار را یاد گرفته‌ام: در اطلس، در دو سه روز از بریف به اولین نسخه لایو رسیدیم. یک برنامه دقیق، هوش مصنوعی به‌عنوان همراه و پشتکار کمکم می‌کند، و ددلاین واقعی حتی تمرکزم را بیشتر می‌کند.",
@@ -614,7 +614,7 @@ export const intents: Intent[] = [
   },
   {
     id: "results",
-    strong: ["results", "impact", "metrics", "kpi", "kpis", "numbers", "how many users", "outcome", "outcomes", "achievement", "achievements", "accomplishment", "measure success", "success metrics", "data driven", "data-driven", "نتیجه", "نتایج", "دستاورد", "دستاوردها", "چند کاربر", "تعداد کاربر", "موفقیت", "سنجش"],
+    strong: ["success without data", "measure design success", "without data", "results", "impact", "metrics", "kpi", "kpis", "numbers", "how many users", "outcome", "outcomes", "achievement", "achievements", "accomplishment", "measure success", "success metrics", "data driven", "data-driven", "نتیجه", "نتایج", "دستاورد", "دستاوردها", "چند کاربر", "تعداد کاربر", "موفقیت", "سنجش"],
     answer: {
       en: "Kudos is live with real companies; at ArvanCloud alone around 500 people use it, and an A/B test validated its home redesign. Remeet, which I designed, won at Tehran Design Week. At Algonet, I design platforms for large companies with 200+ employees, and Atlas went from brief to live in two to three days.",
       fa: "کودوس در شرکت‌های واقعی استفاده می‌شود؛ فقط در ابرآروان حدود ۵۰۰ نفر کاربرش هستند و ریدیزاین صفحه اصلی‌اش با تست A/B تأیید شد. ریمیت، که طراحی‌اش با من بود، در هفته دیزاین تهران برنده شد. در الگونت برای شرکت‌های بزرگ با بیش از ۲۰۰ نفر پرسنل طراحی می‌کنم و اطلس در دو سه روز از بریف به نسخه لایو رسید.",
@@ -664,7 +664,7 @@ export const intents: Intent[] = [
   },
   {
     id: "testing",
-    strong: ["a/b", "ab test", "ab testing", "a b test", "split test", "experiment", "experiments", "تست ای بی", "ای بی تست", "آزمایش", "a/b test", "a/b testing", "تست a/b", "ای/بی"],
+    strong: ["how do you know", "users like it", "از کجا میدونی", "a/b", "ab test", "ab testing", "a b test", "split test", "experiment", "experiments", "تست ای بی", "ای بی تست", "آزمایش", "a/b test", "a/b testing", "تست a/b", "ای/بی"],
     answer: {
       en: "Yes. On Kudos I A/B tested the prototype of the redesigned home against the old dashboard. Because it was backed by solid research and benchmarks, the result confirmed the direction and the redesign shipped. I also use usability testing and analytics with Hotjar, Maze, Microsoft Clarity and GA4.",
       fa: "بله. در کودوس پروتوتایپ صفحه اصلیِ ریدیزاین‌شده را با داشبورد قبلی A/B تست کردم؛ چون پشتش ریسرچ و بنچمارک محکمی بود، نتیجه همان مسیر را تأیید کرد و ریدیزاین اجرا شد. از تست یوزبیلیتی و آنالیتیکس با Hotjar، Maze، Microsoft Clarity و GA4 هم استفاده می‌کنم.",
@@ -705,7 +705,7 @@ export const intents: Intent[] = [
   },
   {
     id: "international",
-    strong: ["international clients", "international client", "foreign clients", "foreign client", "clients abroad", "international team", "global clients", "کارفرمای خارجی", "مشتری خارجی", "تیم خارجی", "شرکت خارجی"],
+    strong: ["outside iran", "from abroad", "other countries", "از خارج", "کشورهای دیگه", "international clients", "international client", "foreign clients", "foreign client", "clients abroad", "international team", "global clients", "کارفرمای خارجی", "مشتری خارجی", "تیم خارجی", "شرکت خارجی"],
     answer: {
       en: "Yes, through Algonet: I design B2B products there for Iranian and international clients, and Atlas is heading for an international launch. I’ve also designed English and multilingual products, like Remeet, and I’m ready for an international team.",
       fa: "بله، از طریق الگونت: آنجا محصولات B2B را برای مشتری‌های ایرانی و بین‌المللی طراحی می‌کنم و اطلس هم برای لانچ بین‌المللی آماده می‌شود. محصول انگلیسی و چندزبانه، مثل ریمیت، هم طراحی کرده‌ام و برای کار در یک تیم بین‌المللی آماده‌ام.",
@@ -727,7 +727,7 @@ export const intents: Intent[] = [
     strong: ["strength", "strengths", "strong points", "strong suit", "best at", "good at", "superpower", "biggest strength", "نقطه قوت", "نقاط قوت", "نقطه قوت", "نقطه های قوت", "قوت", "بهترین مهارت", "مهم ترین مهارت", "توش قوی", "قوی ترین", "بهترین ویژگی", "best quality", "best qualities", "what are you best at", "really good at", "great at"],
     answer: {
       en: "Three things. Turning dense rules into clear flows, like roles and permissions in the AzMan ERP or wallets and payment order in Tamdid. Owning a product end to end, as the only designer on Tamdid. And making handoff painless: on Kudos I documented every page’s logic, states and edge cases for engineering.",
-      fa: "سه چیز. تبدیل قوانین پیچیده به فلوهای روشن، مثل نقش‌ها و سطح دسترسی در ERP ازمان یا کیف پول‌ها و ترتیب پرداخت در تمدید. مالکیت کامل محصول، مثل تمدید که تنها طراحش بودم. و هندآف بی‌دردسر: در کودوس منطق، استیت‌ها و حالت‌های خاص هر صفحه را برای تیم فنی مستند کردم.",
+      fa: "سه چیز. تبدیل قوانین پیچیده به فلوهای روشن، مثل نقش‌ها و سطح دسترسی در ERP ازمن یا کیف پول‌ها و ترتیب پرداخت در تمدید. مالکیت کامل محصول، مثل تمدید که تنها طراحش بودم. و هندآف بی‌دردسر: در کودوس منطق، استیت‌ها و حالت‌های خاص هر صفحه را برای تیم فنی مستند کردم.",
     },
   },
   {
@@ -740,7 +740,7 @@ export const intents: Intent[] = [
   },
   {
     id: "conflict",
-    strong: ["clashed", "clash", "conflict", "conflicts", "disagree", "disagreed", "disagreement", "push back", "pushback", "difficult stakeholder", "difficult client", "difficult person", "argument", "tension", "تعارض", "اختلاف نظر", "مخالفت", "مخالف بود", "بحث با", "کارفرمای سخت", "مشتری سخت", "درگیری", "به مشکل خوردی", "مشکل خوردی", "مشکل خورده", "اختلاف داشته", "اختلاف پیدا", "اختلاف داشتی", "اختلاف نظر داشتی", "دعوا", "دعوات", "builds it differently", "built differently", "differently than your design", "differently than the design", "doesnt match the design", "not what you designed", "not as designed", "با طراحی فرق", "مطابق طراحی نبود", "argued", "doesnt follow", "dont follow", "not following the design", "ignores your design", "ignore your design", "طراحیت رو اجرا نکرد"],
+    strong: ["clashed", "clash", "conflict", "conflicts", "disagree", "disagreed", "disagreement", "push back", "pushback", "stakeholders who disagree", "cant be built", "cannot be built", "not possible to build", "too hard to build", "نمیشه پیاده", "قابل پیاده سازی نیست", "difficult stakeholder", "difficult client", "difficult person", "argument", "tension", "تعارض", "اختلاف نظر", "مخالفت", "مخالف بود", "بحث با", "کارفرمای سخت", "مشتری سخت", "درگیری", "به مشکل خوردی", "مشکل خوردی", "مشکل خورده", "اختلاف داشته", "اختلاف پیدا", "اختلاف داشتی", "اختلاف نظر داشتی", "دعوا", "دعوات", "builds it differently", "built differently", "differently than your design", "differently than the design", "doesnt match the design", "not what you designed", "not as designed", "با طراحی فرق", "مطابق طراحی نبود", "argued", "doesnt follow", "dont follow", "not following the design", "ignores your design", "ignore your design", "طراحیت رو اجرا نکرد"],
     answer: {
       en: "Most of my disagreements have been about the gap between what I designed and what got built, and I see closing that gap as part of my job. I take the time to understand the developers’ constraints, while standing up for the flow and UX that work for the user.",
       fa: "بیشتر اختلاف‌نظرهایم سر فاصله بین طراحی و چیزی بوده که در نهایت پیاده شده، و بستن همین فاصله را بخشی از کار خودم می‌دانم. وقت می‌گذارم تا محدودیت‌های تیم فنی را بفهمم، اما پای فلو و تجربه‌ای که برای کاربر درست است هم می‌ایستم.",
@@ -814,10 +814,10 @@ export const intents: Intent[] = [
   },
   {
     id: "juggle",
-    strong: ["multiple projects", "several projects", "many projects", "juggle", "at the same time", "side projects", "چند پروژه همزمان", "چند تا پروژه", "همزمان کار", "همزمان پیش", "پروژه همزمان", "همزمان چند", "همزمان الگونت", "پیش میبری", "پیش می بری", "مدیریتش میکنی", "full time job and freelance", "full-time job and freelance", "handle a full time", "both jobs", "two jobs", "دو تا کار", "کنار کار تمام وقت", "work life balance", "work-life balance", "at once", "freelance at once", "on the side", "side project", "کنار کارت"],
+    strong: ["two full time", "two full-time", "full time jobs", "overlap", "overlapping", "دو جا", "دوجا", "همزمان", "تداخل", "multiple projects", "several projects", "many projects at once", "juggle", "at the same time", "side projects", "چند پروژه همزمان", "چند تا پروژه همزمان", "همزمان کار", "همزمان پیش", "پروژه همزمان", "همزمان چند", "همزمان الگونت", "پیش میبری", "پیش می بری", "مدیریتش میکنی", "full time job and freelance", "full-time job and freelance", "handle a full time", "both jobs", "two jobs", "دو تا کار", "کنار کار تمام وقت", "work life balance", "work-life balance", "at once", "freelance at once", "on the side", "side project", "کنار کارت"],
     answer: {
-      en: "Yes. Until November 2026 I ran Algonet alongside AzMan and Novin Host: Algonet is full-time and on-site, the other two were remote, so they had my evenings and never overlapped. They actually fed each other: what I learned on one project, I brought to the next.",
-      fa: "بله. تا آذر ۱۴۰۵ کنار الگونت، ازمان و نوین هاست را هم پیش می‌بردم: الگونت تمام‌وقت و حضوری است و آن دو ریموت بودند، برای همین عصرهایم را می‌گرفتند و هیچ‌وقت با هم تداخل نداشتند. حتی به هم کمک می‌کردند: چیزی که در یک پروژه یاد می‌گرفتم، در پروژه بعدی به کار می‌بردم.",
+      en: "Algonet is on-site and AzMan was remote, so they never sat in the same hours: the day belonged to Algonet, and AzMan had my evenings, until November 2026. What I learned in one, I brought to the other.",
+      fa: "الگونت آن‌سایت است و ازمن ریموت بود، برای همین ساعت‌هایشان روی هم نمی‌افتاد: روزها برای الگونت و عصرها برای ازمن، تا آذر ۱۴۰۵. هر چه در یکی یاد می‌گرفتم، در دیگری به کارم می‌آمد.",
     },
   },
   {
@@ -892,6 +892,271 @@ export const intents: Intent[] = [
   },
 
   // Getting in touch
+  {
+    id: "lookingFor",
+    strong: ["what role are you looking for", "what are you looking for", "looking for a role", "what position", "full time or part time", "full-time or part-time", "ideal role", "ideal job", "dream job", "دنبال چه موقعیتی", "دنبال چه کاری", "چه موقعیتی", "دنبال چی هستی", "شغل ایده ال", "کار ایده ال", "تمام وقت یا پاره وقت", "چه جور کاری"],
+    answer: {
+      en: "A product design role, and remote: full-time, part-time or project-based all work. I’m happiest with complex products that need to feel simple, and leading a design team is the next step I want.",
+      fa: "دنبال نقش پروداکت دیزاین هستم، به‌صورت ریموت: تمام‌وقت، پاره‌وقت یا پروژه‌ای. محصول‌های پیچیده‌ای که باید ساده شوند را بیشتر از همه دوست دارم و قدم بعدی‌ام لید کردن یک تیم طراحی است.",
+    },
+  },
+  {
+    id: "level",
+    strong: ["are you senior", "are you a senior", "is she senior", "is she a senior", "senior designer", "senior or mid", "junior or senior", "what level", "your level", "seniority", "سینیور", "سینیوری", "سطحت", "جونیور", "میدلول", "ارشد هستی"],
+    answer: {
+      en: "I’d rather let the work answer that. I have more than five years behind me, and on products like Tamdid and AzMan ERP I was the only designer, from the first idea to the handoff.",
+      fa: "ترجیح می‌دهم کارهایم جواب بدهند. بیش از پنج سال تجربه دارم و در محصول‌هایی مثل تمدید و ERP ازمن تنها طراح بودم؛ از اولین ایده تا تحویل به تیم فنی.",
+    },
+    link: { href: "/work/tamdid", label: { en: "Tamdid, start to finish", fa: "تمدید، از اول تا آخر" } },
+  },
+  {
+    id: "designTask",
+    strong: ["design task", "take home", "take-home", "design challenge", "design test", "test task", "home assignment", "trial task", "trial project", "تسک طراحی", "تست طراحی", "تسک میزنی", "تسک بدیم", "تسک استخدامی", "کار ازمایشی", "پروژه ازمایشی"],
+    forward: true,
+    answer: {
+      en: "Let’s agree on that together. Send me the brief and the time you have in mind, and I’ll answer you myself.",
+      fa: "این را با هم هماهنگ کنیم. بریف و زمانی را که در نظر دارید بفرستید تا خودم جواب بدهم.",
+    },
+  },
+  {
+    id: "priority",
+    strong: ["prioritize", "prioritise", "prioritization", "prioritisation", "priority", "priorities", "mvp", "which feature first", "what to build first", "اولویت بندی", "اولویت", "اولویت ها", "ام وی پی"],
+    answer: {
+      en: "I ask what a person needs to do right now, and that goes first. In Hamgam Saz I tried many home screens, until one sentence was left: who to call, when, and why. Everything else waits its turn.",
+      fa: "می‌پرسم کاربر همین حالا چه کاری باید انجام بدهد و همان را اول می‌گذارم. در همگام‌ساز خانه‌های زیادی طراحی کردم تا به یک جمله رسیدم: به چه کسی، چه ساعتی و چرا زنگ بزنم. بقیه منتظر نوبتشان می‌مانند.",
+    },
+    link: { href: "/work/hamgam", label: { en: "See the five tries", fa: "دیدن پنج ایده" } },
+  },
+  {
+    id: "done",
+    strong: ["design is done", "design is finished", "when is a design", "when do you stop", "know its done", "know when its done", "definition of done", "کی تموم میشه", "طراحی تموم", "طراحی تمام", "تموم شده", "کی کافیه"],
+    answer: {
+      en: "When its rules are written down too: who sees what, the exact words, and what happens when something goes wrong. If an engineer still has to ask me, it isn’t finished.",
+      fa: "وقتی قانون‌هایش هم نوشته شده باشد: چه کسی چه چیزی را می‌بیند، متن دقیق پیام‌ها، و اینکه اگر چیزی درست پیش نرفت چه می‌شود. تا وقتی تیم فنی باید از من بپرسد، تمام نشده است.",
+    },
+  },
+  {
+    id: "handoff",
+    strong: ["به تیم فنی تحویل", "تحویل میدی", "handoff", "hand off", "hand-off", "hand over", "handover", "deliver designs", "dev mode", "ready for dev", "هندآف", "هنداف", "تحویل به تیم فنی", "تحویل میدی", "تحویل دولوپر", "تحویل طراحی"],
+    answer: {
+      en: "With the rules next to the screens: flows, states, exact texts and the exceptions. For Kudos I made six kinds of notes in the design file, so engineers and QA could find the answer without asking me. Then I check what gets built.",
+      fa: "قانون‌ها را کنار صفحه‌ها می‌نویسم: فلوها، استیت‌ها، متن‌های دقیق و استثناها. در کودوس شش نوع یادداشت در فایل طراحی ساختم تا تیم فنی و QA بدون پرسیدن به جواب برسند. بعد هم خروجی را بررسی می‌کنم.",
+    },
+    link: { href: "/work/kudos", label: { en: "The notes in Kudos", fa: "یادداشت‌ها در کودوس" } },
+  },
+  {
+    id: "agile",
+    strong: ["agile", "scrum", "sprint", "sprints", "kanban", "iteration", "iterations", "اجایل", "اسکرام", "اسپرینت", "چابک"],
+    answer: {
+      en: "I work in short rounds: show something real, hear what’s wrong, fix that and show it again. Investment Advisor went through 27 rounds in one week. For the tasks, my teams have used tools like OpenProject and ClickUp.",
+      fa: "در دورهای کوتاه کار می‌کنم: یک چیز واقعی نشان می‌دهم، ایرادش را می‌شنوم، درستش می‌کنم و دوباره نشان می‌دهم. مشاور سرمایه‌گذاری در یک هفته ۲۷ دور عوض شد. برای تسک‌ها هم با تیم‌هایم از ابزارهایی مثل OpenProject و ClickUp استفاده کرده‌ایم.",
+    },
+  },
+  {
+    id: "uiOrUx",
+    strong: ["ui or ux", "ux or ui", "ui vs ux", "ux vs ui", "more ui", "more ux", "یوآی یا یوایکس", "یو ای یا یو ایکس", "ui یا ux", "ux یا ui", "difference between ui", "difference between ux", "ux designer and product designer", "product designer and ux", "فرق ux", "فرق پروداکت دیزاینر", "فرق یو ایکس"],
+    answer: {
+      en: "Both, in this order: first what has to happen, then how it looks. A UX designer makes something easy to use. As a product designer, I also ask why we build it and what happens to it after launch.",
+      fa: "هر دو، به این ترتیب: اول اینکه چه اتفاقی باید بیفتد و بعد اینکه چه شکلی باشد. طراح UX کار با محصول را ساده می‌کند؛ من به‌عنوان پروداکت دیزاینر این را هم می‌پرسم که چرا می‌سازیمش و بعد از لانچ چه می‌شود.",
+    },
+  },
+  {
+    id: "vibeCoding",
+    strong: ["vibe coding", "vibe coded", "vibe code", "vibecoding", "vibe coder", "وایب کد", "وایب کدینگ", "وایب کدر"],
+    answer: {
+      en: "I describe an idea, AI writes the code, and I judge the result on a live screen, not on a picture of one. I made IAPS and Investment Advisor this way. The AI is fast; every decision is still mine.",
+      fa: "ایده را توضیح می‌دهم، هوش مصنوعی کدش را می‌نویسد و من نتیجه را روی صفحه زنده قضاوت می‌کنم، نه روی عکسش. آیپس و مشاور سرمایه‌گذاری را همین‌طور ساختم. سرعت از هوش مصنوعی است و تصمیم‌ها از من.",
+    },
+    link: { href: "/work/iaps", label: { en: "See IAPS", fa: "دیدن آیپس" } },
+  },
+  {
+    id: "aiFuture",
+    strong: ["ai replace", "replace designers", "replaced by ai", "replace you", "ai take your job", "ai going to take", "future of design", "جای دیزاینر", "جای طراح", "جای تو رو", "جاتو میگیره", "جای شما را", "جای دیزاینرها", "اینده طراحی"],
+    answer: {
+      en: "I don’t think so. AI is fast and never tired, but it needs a clear direction. Finding that direction, and noticing when the result is wrong, is the designer’s job.",
+      fa: "فکر نمی‌کنم. هوش مصنوعی سریع است و خسته نمی‌شود، اما به یک مسیر روشن نیاز دارد. پیدا کردن آن مسیر، و فهمیدن اینکه نتیجه کجا درست نیست، کار دیزاینر است.",
+    },
+  },
+  {
+    id: "startHere",
+    strong: ["your best work", "your best project", "best project", "بهترین کارت چیه", "بهترین کارت کدوم", "بهترین پروژه", "which case study", "کدام کیس", "اول بخوانم", "اول بخونم", "کدوم کیس استادی", "which project should", "where should i start", "where do i start", "what should i read", "read first", "look at first", "see first", "most relevant project", "best case study", "short on time", "only have a minute", "two minutes", "کدوم پروژه شروع", "کدوم کیس", "از کجا شروع", "اول کدوم", "کدوم رو بخونم", "کدوم پروژه رو ببینم", "کدوم پروژه را ببینم", "وقت ندارم", "which project shows"],
+    answer: {
+      en: "It depends on what you’re curious about. IAPS for AI and a live demo, Kudos for research and testing, AzMan ERP for a complex system, and Tamdid for one designer from idea to handoff. Each story opens with a short version.",
+      fa: "بستگی دارد دنبال چه باشید. آیپس برای هوش مصنوعی و دموی زنده، کودوس برای تحقیق و تست، ERP ازمن برای یک سیستم پیچیده و تمدید برای مسیر کامل یک طراح از ایده تا تحویل. اول هر داستان یک نسخه کوتاه هم هست.",
+    },
+    link: { href: "/work", label: { en: "All projects", fa: "همه پروژه‌ها" } },
+  },
+  {
+    id: "live",
+    strong: ["projects live", "live projects", "are they live", "is it live", "live demo", "live demos", "can i use them", "can i try", "real products", "real product", "real project", "real projects", "which projects are live", "لانچ شده", "لانچ شدن", "لایو هستن", "لایوه", "دموی زنده", "دمو داره", "محصول واقعی", "پروژه واقعی", "میشه امتحان", "واقعی هستن"],
+    answer: {
+      en: "You can open these now: Kudos, Remeet and Kaaryar Studio are live, and IAPS and Investment Advisor have live demos with sample data. Atlas is live behind a login, and Tamdid is being built.",
+      fa: "این‌ها را همین حالا می‌شود باز کرد: کودوس، ریمیت و کاریار استودیو لایو هستند و آیپس و مشاور سرمایه‌گذاری دموی زنده با داده نمونه دارند. اطلس پشت لاگین در حال استفاده است و تمدید در حال پیاده‌سازی.",
+    },
+    link: { href: "/work", label: { en: "All projects", fa: "همه پروژه‌ها" } },
+  },
+  {
+    id: "beforeAfter",
+    strong: ["before and after", "before after", "redesigns", "redesign", "redesigned", "قبل و بعد", "ریدیزاین", "بازطراحی"],
+    answer: {
+      en: "Yes, four of them: Kudos, Novin Host, Kaaryar Studio and Investment Advisor were all redesigns. In Kudos and Novin Host you can pull a line across the screen and see the old and the new side by side.",
+      fa: "بله، چهار تا: کودوس، نوین هاست، کاریار استودیو و مشاور سرمایه‌گذاری همه بازطراحی بودند. در کودوس و نوین هاست یک خط روی صفحه هست که با کشیدنش قبل و بعد را کنار هم می‌بینید.",
+    },
+    link: { href: "/work/novinhost", label: { en: "Novin Host, before and after", fa: "نوین هاست، قبل و بعد" } },
+  },
+  {
+    id: "advice",
+    strong: ["advice", "junior designers", "become a product designer", "become a designer", "become product designer", "start in design", "get into ux", "how to start design", "tips for", "توصیه", "نصیحت", "چطور پروداکت دیزاینر", "چطوری پروداکت دیزاینر", "چطور دیزاینر بشم", "چطوری دیزاینر بشم", "از کجا یاد بگیرم", "تازه کار", "دیزاینر بشم"],
+    answer: {
+      en: "Take one small, real problem and work on it to the end. For me that was a cooking platform with friends. It never launched, and it still made me a product designer. If you have a question about your own path, write to me.",
+      fa: "یک مسئله کوچک و واقعی بردارید و تا آخرش بروید. برای من یک پلتفرم آشپزی با دوستانم بود؛ لانچ نشد، ولی همان من را پروداکت دیزاینر کرد. اگر درباره مسیر خودتان سؤالی دارید، برایم بنویسید.",
+    },
+  },
+  {
+    id: "mentorMe",
+    strong: ["mentor me", "be my mentor", "teach me", "can you teach", "portfolio review", "review my portfolio", "منتورم", "منتور من", "به من یاد", "پورتفولیوم رو", "پورتفولیو من", "تدریس", "اموزش میدی"],
+    forward: true,
+    answer: {
+      en: "That’s kind of you to ask. Tell me a little about yourself and what you’d like to work on, and I’ll answer you myself.",
+      fa: "ممنون که از من پرسیدید. کمی از خودتان و چیزی که می‌خواهید رویش کار کنید بنویسید تا خودم جواب بدهم.",
+    },
+  },
+  {
+    id: "payment",
+    strong: ["how do i pay", "how can i pay", "payment method", "payment methods", "paypal", "invoice you", "pay you", "upfront", "deposit", "installments", "چطور پرداخت کنم", "چطوری پرداخت کنم", "نحوه پرداخت", "روش پرداخت", "پیش پرداخت", "پول رو چطور"],
+    forward: true,
+    answer: {
+      en: "We agree on the price and the way to pay before any work starts, so there are no surprises. Tell me a little about your project and where you are, and I’ll write to you.",
+      fa: "قبل از شروع کار، روی مبلغ و روش پرداخت با هم توافق می‌کنیم تا چیزی غافلگیرتان نکند. کمی از پروژه و محل کارتان بنویسید تا خودم جواب بدهم.",
+    },
+  },
+  {
+    id: "character",
+    strong: ["the character", "who is the girl", "the girl", "your avatar", "this avatar", "illustration of you", "who drew", "that you on", "cartoon", "کاراکتر", "شخصیت سایت", "این دختره", "دختر توی سایت", "اواتار", "کارتونی"],
+    answer: {
+      en: "That’s me, curls and all. The pictures were made with AI from how I really look, and then I taught them to walk through this site.",
+      fa: "خودم هستم، با همین موهای فر. تصویرها را با هوش مصنوعی از روی چهره واقعی خودم ساختم و بعد یادشان دادم در این سایت راه بروند.",
+    },
+    link: { href: "/about", label: { en: "Take a walk with me", fa: "با من قدم بزنید" } },
+  },
+  {
+    id: "blackHole",
+    strong: ["black hole", "galaxy", "why space", "why the sky", "why the night", "سیاه چاله", "سیاهچاله", "کهکشان", "چرا فضا", "چرا اسمون", "چرا شب"],
+    answer: {
+      en: "I love the night sky, Interstellar and Van Gogh’s Starry Night. So this whole site happens in one night, and the black hole is my small bow to Interstellar.",
+      fa: "عاشق آسمان شب، فیلم Interstellar و «شب پرستاره» ون‌گوگ هستم. برای همین کل این سایت در یک شب اتفاق می‌افتد و سیاه‌چاله هم ادای احترام کوچکی به همان فیلم است.",
+    },
+  },
+  {
+    id: "figmaFiles",
+    strong: ["figma file", "figma files", "figma link", "source file", "source files", "design files", "share your figma", "فایل فیگما", "لینک فیگما", "فایل طراحی", "فایل پروژه", "فیگماش رو", "سورس"],
+    forward: true,
+    answer: {
+      en: "I don’t hand out the working files, because most of them belong to the companies I made them for. The case studies show the screens that matter, and I’m happy to walk you through more in a call.",
+      fa: "فایل‌های کاری را نمی‌فرستم، چون بیشترشان متعلق به شرکت‌هایی است که برایشان طراحی کرده‌ام. صفحه‌های مهم در کیس‌استادی‌ها هست و با کمال میل در یک جلسه بیشتر نشان می‌دهم.",
+    },
+  },
+  {
+    id: "changedMind",
+    strong: ["changed your mind", "change your mind", "you were wrong", "wrong decision", "undo a decision", "نظرت عوض", "نظرت رو عوض", "نظرتون عوض", "تصمیم اشتباه", "تصمیم غلط"],
+    answer: {
+      en: "In Investment Advisor I merged some project types to make a long list shorter. It looked cleaner, but it cost people real choices. So I put all 78 back and made the list easier to search instead.",
+      fa: "در مشاور سرمایه‌گذاری چند نوع پروژه را یکی کردم تا فهرست کوتاه‌تر شود. تمیزتر شد، ولی انتخاب‌های واقعی را از کاربر می‌گرفت. برای همین هر ۷۸ نوع را برگرداندم و به‌جایش جست‌وجو را ساده کردم.",
+    },
+    link: { href: "/work/investment-advisor", label: { en: "The whole story", fa: "کل داستان" } },
+  },
+  {
+    id: "present",
+    strong: ["present your work", "present your design", "present designs", "present a design", "storytelling", "explain your decisions", "ارائه میدی", "ارائه دادن", "پرزنت", "ارائه طراحی", "استوری تلینگ"],
+    answer: {
+      en: "The problem first, then the decision, then the screen. The stories on this site are built the same way, and each one opens with a short version for people in a hurry.",
+      fa: "اول مسئله، بعد تصمیم و بعد صفحه. داستان‌های این سایت هم همین‌طور ساخته شده‌اند و اول هر کدام یک نسخه کوتاه برای کسانی هست که عجله دارند.",
+    },
+  },
+  {
+    id: "ecommerce",
+    strong: ["e-commerce", "ecommerce", "e commerce", "online shop", "online store", "marketplace", "marketplaces", "فروشگاهی", "فروشگاه اینترنتی", "فروشگاه انلاین", "مارکت پلیس", "ایکامرس"],
+    answer: {
+      en: "Yes. AzMan is a marketplace for goods and services, with offers that go back and forth. Tamdid sells top-ups and data packages, with the second purchase designed first.",
+      fa: "بله. ازمن یک مارکت‌پلیس کالا و خدمات است که پیشنهادها در آن بین دو طرف رد و بدل می‌شود. تمدید هم شارژ و بسته اینترنت می‌فروشد و در آن خرید دوم را اول طراحی کردم.",
+    },
+    link: { href: "/work/azman", label: { en: "See AzMan", fa: "دیدن ازمن" } },
+  },
+  {
+    id: "darkMode",
+    strong: ["dark mode", "dark theme", "light mode", "light and dark", "dark and light", "دارک مود", "دارک", "حالت شب", "تم تیره", "لایت و دارک"],
+    answer: {
+      en: "Yes. Tamdid, IAPS and Remeet each have a light and a dark theme, built on one set of parts. In their stories you can switch between the two.",
+      fa: "بله. تمدید، آیپس و ریمیت هر کدام تم روشن و تیره دارند که روی یک مجموعه کامپوننت ساخته شده‌اند.",
+    },
+    link: { href: "/work/iaps", label: { en: "IAPS by day and by night", fa: "آیپس در روز و شب" } },
+  },
+  {
+    id: "privacy",
+    strong: ["my data", "privacy", "save my messages", "save this chat", "store my", "is this chat saved", "who reads", "who can see this", "my messages", "tracking", "cookies", "ذخیره میشه", "ذخیره میکنی", "حریم خصوصی", "اطلاعاتم", "حرف هام", "حرفام", "پیام هام", "کی میخونه"],
+    answer: {
+      en: "The chat stays in your browser. Only a question I can’t answer here, or a message you send, comes to me. I also get a short note when someone visits: which page, from which site, and phone or computer. Never who you are.",
+      fa: "این گفت‌وگو در مرورگر خودتان می‌ماند. فقط سؤالی که اینجا جوابش را ندارم، یا پیامی که خودتان بفرستید، به دستم می‌رسد. وقتی کسی به سایت سر می‌زند هم یک خبر کوتاه می‌گیرم: کدام صفحه، از کدام سایت، و با موبایل یا کامپیوتر. نه اینکه چه کسی هستید.",
+    },
+  },
+  {
+    id: "help",
+    strong: ["help", "help me", "what can i ask", "what should i ask", "what do you know", "چی بپرسم", "چی میتونم بپرسم", "کمک", "راهنمایی", "راهنما", "چی بلدی"],
+    answer: {
+      en: "Ask about my projects, how I work, my experience, or when I can start. Not sure where to begin? Ask which story to read first.",
+      fa: "از پروژه‌هایم بپرسید، از روش کارم، سابقه‌ام یا اینکه از کی می‌توانم شروع کنم. اگر نمی‌دانید از کجا شروع کنید، بپرسید کدام داستان را اول بخوانید.",
+    },
+  },
+  {
+    id: "recruiter",
+    strong: ["im a recruiter", "i am a recruiter", "recruiter here", "im from hr", "i am from hr", "talent acquisition", "im hiring", "we are hiring", "ریکروتر هستم", "ریکروترم", "از منابع انسانی", "هستم از شرکت", "جذب نیرو", "برای جذب"],
+    answer: {
+      en: "Welcome! The short version for you: a product designer with 5+ years of experience, looking for remote work, and ready one month after we agree on a full-time role. My CV is right here.",
+      fa: "خوش آمدید! خلاصه‌اش برای شما: پروداکت دیزاینر با بیش از ۵ سال تجربه، دنبال همکاری ریموت و آماده شروع یک ماه بعد از توافق برای نقش تمام‌وقت. رزومه‌ام هم همین‌جاست.",
+    },
+    link: { href: CV, label: { en: "Download CV (PDF)", fa: "دانلود رزومه (PDF)" } },
+  },
+  {
+    id: "speed",
+    strong: ["how fast", "how quickly", "work fast", "your speed", "fast do you", "چقدر سریع", "سرعتت", "سرعت کارت", "سریع کار"],
+    answer: {
+      en: "Atlas had a live first version in two to three days, and Investment Advisor took seven. A whole product needs more time: I worked on Tamdid for almost a year.",
+      fa: "اولین نسخه زنده اطلس دو تا سه روزه آماده شد و مشاور سرمایه‌گذاری هفت‌روزه. یک محصول کامل زمان بیشتری می‌خواهد: روی تمدید نزدیک به یک سال کار کردم.",
+    },
+  },
+  {
+    id: "reply",
+    strong: ["when will you reply", "when do you reply", "will you answer", "how soon will you", "response time", "get back to me", "کی جواب میدی", "جواب میدی", "کی جواب"],
+    answer: {
+      en: "Your message reaches me straight away. I’m in Tehran, and I’m around between 10:00 and 22:00 my time.",
+      fa: "پیام‌تان همان لحظه به دستم می‌رسد. ساکن تهرانم و معمولاً از ۱۰ صبح تا ۱۰ شب به وقت تهران در دسترسم.",
+    },
+  },
+  {
+    id: "play",
+    strong: ["play with you", "lets play", "wanna play", "play a game", "a game", "بازی کنیم", "بازی کنم", "بازی"],
+    answer: {
+      en: "Yes, please! Pick the star up and swing it from side to side. A few times and it says thank you. Too many, and it needs a plaster.",
+      fa: "حتماً! ستاره را بگیرید و آرام این‌طرف و آن‌طرف ببرید. چند بار که بشود تشکر می‌کند؛ اگر زیاد بشود، چسب زخم لازم دارد.",
+    },
+  },
+  {
+    id: "alone",
+    strong: ["on your own", "by yourself", "all alone", "did you do it alone", "did you do this alone", "only designer", "sole designer", "who else worked", "your contribution", "what exactly did you do", "تنها انجام", "تنهایی انجام", "به تنهایی", "تنها طراح", "سهمت", "نقشت چی بود", "چه بخشی"],
+    answer: {
+      en: "On Tamdid, AzMan ERP, Hamgam Saz, Novin Host and Kaaryar Studio I was the only designer. On Kudos I worked with a PM, QA and engineers, and Remeet had two designers. Every story says it at the top, under “My part”.",
+      fa: "در تمدید، ERP ازمن، همگام‌ساز، نوین هاست و کاریار استودیو تنها طراح بودم. در کودوس کنار مدیر محصول، QA و تیم فنی کار می‌کردم و ریمیت دو طراح داشت. بالای هر داستان، زیر «My part» هم نوشته شده است.",
+    },
+  },
+  {
+    id: "siteBug",
+    strong: ["found a bug", "a bug", "has a bug", "is broken", "not working", "doesnt work", "site is slow", "lagging", "typo", "باگ داره", "باگ", "کار نمیکنه", "خرابه", "کنده", "لگ داره", "غلط املایی"],
+    forward: true,
+    answer: {
+      en: "Thank you for telling me. What did you see, and on which device? I’ll look into it myself.",
+      fa: "ممنون که گفتید. چه چیزی دیدید و با چه دستگاهی؟ خودم بررسی‌اش می‌کنم.",
+    },
+  },
   {
     id: "contact",
     strong: ["contact", "email", "e-mail", "phone", "number", "call", "telegram", "linkedin", "reach", "talk to her", "talk to sudabeh", "get in touch", "book an interview", "schedule an interview", "job interview", "interview her", "book a call", "schedule a call", "video call", "set up a meeting", "مصاحبه کاری", "دعوت به مصاحبه", "تماس تصویری", "جلسه آنلاین", "ایمیل", "تماس", "شماره", "تلفن", "تلگرام", "لینکدین", "ارتباط", "صحبت کنم", "پیام بدم", "whatsapp", "whats app", "واتساپ", "واتس اپ", "واتس‌اپ"],
@@ -1131,7 +1396,17 @@ const overlaps = (a: string, b: string) => OVERLAP.some(([x, y]) => (x === a && 
 
 /** The best and, if clearly also asked, the second best intent for a question. */
 export function match(question: string): Match[] {
-  const text = normalize(question);
+  let text = normalize(question);
+  // "Thanks, Nabat" is a thank-you, not a question about the name.
+  if (/^ (?:hi|hello|hey|thanks|thank you|bye|good (?:job|night)|سلام|مرسی|ممنون|خداحافظ|دمت گرم) (?:nabat|نبات)(?: جان| جون)? $/.test(text)) text = text.replace(/ (?:nabat|نبات).*$/, " ");
+  // Only a question mark, or nothing that can be read: say what can be asked, and don't trouble Sudabeh with it.
+  if (!/\p{L}/u.test(text)) return [{ intent: byId("help")!, score: 6 }];
+  // How could two jobs fit in one day? One of them was on-site and the other remote, and that is the answer to all of these.
+  const algonet = /algonet|الگونت/.test(text), azman = /azman| (?:ازمن|ازمان)(?= )/.test(text);
+  if (((algonet && azman) && /same time|overlap|both|together|parallel|full time|how |همزمان|هم زمان|hamzaman|chetor|تداخل|با هم|چطور|چجوری|چطوری|کنار/.test(text)) || ((algonet || azman) && /on.?site|remote|office|hybrid|حضوری|سایت|ریموت|دورکار/.test(text))) {
+    const it = byId("juggle");
+    if (it) return [{ intent: it, score: 6 }];
+  }
   const scored = compiled
     .map(({ it, strong, weak }) => ({
       intent: it,
@@ -1300,6 +1575,11 @@ export const QUESTION_LABELS: Record<string, Record<Lang, string>> = {
   process: { en: "What’s your design process?", fa: "روند طراحی‌تان چطور است؟" },
   results: { en: "What results have you achieved?", fa: "چه نتیجه‌هایی گرفته‌اید؟" },
   tools: { en: "What tools do you use?", fa: "با چه ابزارهایی کار می‌کنید؟" },
+  startHere: { en: "Which case study should I read first?", fa: "کدام کیس‌استادی را اول بخوانم؟" },
+  live: { en: "Which projects are live?", fa: "کدام پروژه‌ها لایو هستند؟" },
+  handoff: { en: "How do you hand off designs?", fa: "طراحی را چطور به تیم فنی تحویل می‌دهید؟" },
+  priority: { en: "How do you set priorities?", fa: "اولویت‌ها را چطور مشخص می‌کنید؟" },
+  juggle: { en: "How did you do two jobs at once?", fa: "چطور همزمان دو جا کار می‌کردید؟" },
   ai: { en: "How do you use AI?", fa: "از هوش مصنوعی چطور استفاده می‌کنید؟" },
   challenge: { en: "How do you handle pressure?", fa: "زیر فشار چطور کار می‌کنید؟" },
   remote: { en: "Are you open to remote work?", fa: "ریموت کار می‌کنید؟" },
@@ -1331,15 +1611,16 @@ const FOLLOW: Record<string, string[]> = {
   whyHire: ["strengths", "results", "availability"],
   experience: ["projects", "strengths", "availability"],
   role: ["iaps", "projects", "availability"],
-  projects: ["iaps", "tamdid", "kudos"],
+  projects: ["startHere", "live", "iaps"], startHere: ["live", "process", "whyHire"], live: ["startHere", "results", "process"], level: ["startHere", "strengths", "availability"],
+  handoff: ["team", "priority", "process"], priority: ["process", "handoff", "feedback"], juggle: ["challenge", "availability", "projects"], lookingFor: ["availability", "culture", "contact"], vibeCoding: ["iaps", "ai", "process"], aiFuture: ["ai", "iaps", "process"],
   tamdid: PROJECT_NEXT, kudos: PROJECT_NEXT, iaps: PROJECT_NEXT, investment: PROJECT_NEXT, atlas: PROJECT_NEXT, remeet: PROJECT_NEXT, azman: PROJECT_NEXT,
   kaaryar: PROJECT_NEXT, novinhost: PROJECT_NEXT, nanvanamak: ["lesson", "projects", "goals"],
   strengths: ["weakness", "conflict", "results"],
   weakness: ["strengths", "challenge", "conflict"],
   conflict: ["team", "feedback", "process"],
   feedback: ["conflict", "team", "process"],
-  team: ["process", "conflict", "tools"],
-  process: ["tools", "ai", "team"],
+  team: ["handoff", "conflict", "tools"],
+  process: ["priority", "handoff", "ai"],
   tools: ["ai", "process", "projects"],
   ai: ["iaps", "tools", "process"],
   challenge: ["weakness", "atlas", "process"],

@@ -115,7 +115,10 @@ export default function WorkPage() {
         <SkillMap groups={skillGroups.map((g) => ({ title: g.title, asks: ASKS[g.title], skills: g.items.map((name) => ({ name, proof: PROOF[name]?.[0] ?? "", at: PROOF[name]?.[1] ?? [] })) }))} places={places} />
         <h3 className="more">Where I learned</h3>
         <div className="learned">
-          {education.map((e) => <p className="degree" key={e.title}><span>Degree</span><strong>{e.title}</strong><time>{e.years}</time></p>)}
+          <div className="roots">
+            {education.map((e) => <p className="degree" key={e.title}><span>Degree</span><strong>{e.title}</strong><time>{e.years}</time></p>)}
+            <dl className="talk"><dt>To talk</dt>{languages.map((l) => <dd key={l.name}><strong>{l.name}</strong> <span>{l.level.split(" · ").at(-1)!.toLowerCase()}</span></dd>)}</dl>
+          </div>
           <div>
             <p>Courses</p>
             <ul>{courses.map((c) => <li key={c.title}><strong>{c.title}</strong><span>{c.place}</span></li>)}</ul>
@@ -124,7 +127,6 @@ export default function WorkPage() {
         <h3 className="more">What I use</h3>
         <dl className="kit">
           {toolGroups.map((g) => <div key={g.why}><dt>{g.why}</dt>{g.items.map((t) => <dd key={t}><ToolMark name={t} />{t}</dd>)}</div>)}
-          <div className="talk"><dt>To talk</dt>{languages.map((l) => <dd key={l.name}>{l.name} <small>{l.level.split(" · ").at(-1)!.toLowerCase()}</small></dd>)}</div>
         </dl>
         <div className="take">
           <p>All of this, on one page.</p>

@@ -28,7 +28,7 @@ export function ProjectWall() {
         {WALL.map((slug, i) => {
           const card = (
             <>
-              <Image alt="" height={720} loading="eager" sizes="(max-width: 760px) 45vw, 24vw" src={cover(slug)} width={960} />
+              <Image alt="" fetchPriority="low" height={720} loading="eager" sizes="(max-width: 760px) 45vw, 24vw" src={cover(slug)} width={960} />
               <span className="wall-name"><strong>{about[slug].name}</strong><span><span>{about[slug].kind}</span></span></span>
             </>
           );

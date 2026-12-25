@@ -12,15 +12,19 @@ export function studio(canvas: HTMLCanvasElement, opt: SceneOptions, antialias =
   renderer.autoClear = false;
   renderer.setClearColor("#0d1c48");
   // Drawn larger than the screen where there is room for it, and made smaller by the browser: that keeps fine lines and edges clean.
-  const real = () => Math.min(2, devicePixelRatio), best = () => Math.max(Math.min(real(), Math.sqrt(8.3e6 / (innerWidth * innerHeight))), Math.min(2, Math.sqrt(4.4e6 / (innerWidth * innerHeight))));
+  const real = () => Math.min(2, devicePixelRatio), best = (area: number) => Math.max(Math.min(real(), Math.sqrt(8.3e6 / area)), Math.min(2, Math.sqrt(4.4e6 / area)));
   let level = 0, eased = false, fast = 0, last = 0, clock = 0, raf = 0, slow = 0, seen = 0, started = false, lay: (vw: number, vh: number, wide: number) => void = () => {}, frame: (dt: number, t: number) => void = () => {};
   const aim = new THREE.Vector2(), mouse = new THREE.Vector2();
+  let same = "";
   const size = () => {
-    const vw = canvas.clientWidth || innerWidth, vh = innerHeight;
-    const sharp = level < 1 ? best() : Math.min(best(), level < 3 ? real() : Math.max(1, real() * 0.8));
+    // The canvas is as high as the window without its address bar, so nothing is made again when that bar comes or goes.
+    const vw = canvas.clientWidth || innerWidth, vh = canvas.clientHeight || innerHeight, top = best(vw * vh);
+    const sharp = level < 1 ? top : Math.min(top, level < 3 ? real() : Math.max(1, real() * 0.8)), now = [vw, vh, sharp, level].join();
+    if (now === same) return;
+    same = now;
     renderer.setPixelRatio(sharp);
     renderer.setSize(vw, vh, false);
-    land.size(vw / vh, sharp, [0.72, 0.5, 0.4, 0.3][level]);
+    land.size(vw, vh, sharp, [0.72, 0.5, 0.4, 0.3][level]);
     lay(vw, vh, vw / vh);
   };
   const onMove = (e: PointerEvent) => aim.set((e.clientX / innerWidth) * 2 - 1, 1 - (e.clientY / innerHeight) * 2);
@@ -66,4 +70,4 @@ export function studio(canvas: HTMLCanvasElement, opt: SceneOptions, antialias =
   };
 }
 /** A point of a scene, in pixels on the page. */
-export const onPage = (v: THREE.Vector3, cam: THREE.Camera) => { v.project(cam); return { x: (v.x + 1) * 0.5 * innerWidth, y: (1 - v.y) * 0.5 * innerHeight }; };
+export const onPage = (v: THREE.Vector3, cam: THREE.PerspectiveCamera) => { const w = cam.view?.fullWidth ?? innerWidth, h = cam.view?.fullHeight ?? innerHeight; v.project(cam); return { x: (v.x + 1) * 0.5 * w, y: (1 - v.y) * 0.5 * h }; };

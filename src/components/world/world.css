@@ -7,13 +7,13 @@
 /* The whole site is one quiet night. What you write on or press is lit, so it keeps dark ink. */
 .world :is(.dock > form, .by-key, .leave input) { --blue: #2f62bd; --soft: #46597f; color: var(--navy); }
 .world :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-.world-canvas { position: fixed; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.9s; }
+.world-canvas { position: fixed; inset: 0 0 auto; width: 100%; height: 100vh; height: 100lvh; opacity: 0; transition: opacity 0.9s; }
 .world-canvas[data-ready="true"] { opacity: 1; }
 /* While the live night is still being made, the page already stands in a picture of it: the same place, the same light. */
-.still { position: fixed; z-index: 0; inset: 0; pointer-events: none; background: #0d1c48 69% 50% / auto 100vh; background-size: auto max(100vh, 47vw); }
+.still { position: fixed; z-index: 0; inset: 0 0 auto; height: 100vh; height: 100lvh; pointer-events: none; background: #0d1c48 69% 50% / auto 100vh; background-size: auto max(100vh, 47vw); }
 .still[data-page="home"] { background-image: url("../../../public/world/still-road.webp"); }
 /* Upright, the hole is as wide as the page and stands at 73% of its height, just like in the live picture. */
-@media (max-aspect-ratio: 105/100) { .still[data-page="home"] { background: #0d1c48 url("../../../public/world/still-road-tall.webp") 0 calc(73svh - 187.2vw) / 100% auto no-repeat; } }
+@media (max-aspect-ratio: 105/100) { .still[data-page="home"] { background: #0d1c48 url("../../../public/world/still-road-tall.webp") 0 calc(73vh - 187.2vw) / 100% auto no-repeat; } }
 .still[data-page="about"] { background-image: url("../../../public/world/still-planet.webp"); }
 .still[data-page="contact"] { background-image: url("../../../public/world/still-sky.webp"); }
 .still[data-page="work"], .still.veil { background-image: url("../../../public/world/still-quiet.webp"); }
@@ -73,7 +73,9 @@
 .dock { position: fixed; z-index: 30; display: flex; flex-direction: column; width: min(440px, calc(100% - 24px)); padding: 16px 20px 20px; border-radius: 22px; background: #122250; color: #fff; box-shadow: inset 0 0 0 1px #a9c1ee4d, 0 30px 70px -18px #030a20; opacity: 0; scale: 0.9; visibility: hidden; transition: opacity 0.2s, scale 0.4s cubic-bezier(0.2, 1.2, 0.3, 1), visibility 0.2s; }
 .dock[data-on="true"] { opacity: 1; scale: 1; visibility: visible; }
 .dock-top { display: flex; flex: none; align-items: center; gap: 2px; min-height: 40px; margin: 0 -8px 8px 0; }
-.dock-top > :first-child { flex: 1; min-width: 0; }
+.dock-top > :is(h2, .you) { flex: 1; min-width: 0; }
+.dock:focus { outline: none; }
+.grip, .veil { display: none; }
 .dock h2 { font-size: 27px; line-height: 1.25; }
 .dock[dir="rtl"] .dock-top { margin: 0 0 8px -8px; }
 .dock-say { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #a9c1ee66 transparent; transition: height 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s; }
@@ -108,6 +110,7 @@
 .dock > form:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
 .dock > form input { flex: 1; min-width: 0; height: 100%; padding: 0 20px; background: none; font-size: 16px; outline: none; }
 .world .dock > form input:focus-visible { outline: none; }
+.dock :is(input, bdi)[lang="fa"] { font-family: var(--font-vazir), sans-serif; }
 .dock > form input::placeholder { color: #435275; opacity: 1; }
 .ask { width: 40px; height: 40px; margin: 0 6px; }
 .world .ask:disabled { background: #dfe9f7; color: #53648a; opacity: 1; }
@@ -130,7 +133,7 @@
 .leave [role="alert"] { margin-top: 8px; }
 
 /* Nabat */
-.pet-tail { position: fixed; z-index: 29; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.pet-tail { position: fixed; z-index: 29; inset: 0 0 auto; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; }
 .pet-tail[data-burst] { z-index: 40; }
 .pet { position: fixed; z-index: 32; left: 0; top: 0; pointer-events: none; will-change: transform; }
 .pet canvas { position: relative; width: 100%; height: 100%; opacity: 0; transition: opacity 0.4s; }
@@ -260,7 +263,7 @@
 .deck-pile img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 14px; transform-origin: 20% 100%; box-shadow: 0 0 0 1px #ffffff33, 0 26px 44px -22px #030a20; transform: translate3d(calc(var(--u) * 2.1%), calc(var(--u) * -1.5%), calc(var(--u) * -34px)) rotate(calc(var(--u) * 2.1deg)); transition: transform 0.65s cubic-bezier(0.2, 0.9, 0.2, 1); }
 .birth { position: relative; }
 .birth-sky { position: absolute; inset: 0 calc((var(--edge) + 84px) * -1) 0 calc(var(--edge) * -1); pointer-events: none; }
-.birth-sky canvas { position: sticky; top: 0; display: block; width: 100%; height: 100svh; opacity: 0; transition: opacity 0.8s; }
+.birth-sky canvas { position: sticky; top: 0; display: block; width: 100%; height: 100vh; height: 100lvh; opacity: 0; transition: opacity 0.8s; }
 .birth-sky canvas[data-ready] { opacity: 1; }
 .birth ol { position: relative; display: grid; margin: 0; padding: 6vh 0 0; list-style: none; }
 .birth ol > li { --star: clamp(180px, 18vw, 280px); position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center; gap: clamp(28px, 5vw, 84px); min-height: 33vh; }
@@ -333,39 +336,42 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
 .map-say { min-height: 98px; margin: 0; }
 .map-say strong { display: block; font: 600 26px/1.15 var(--title); color: var(--tone); transition: color 0.3s; }
 .map-say span { display: block; margin-top: 8px; max-width: 37em; font-size: 18px; line-height: 1.5; color: #e4ecfb; text-wrap: pretty; }
-/* The projects are only their logos, white, floating where they like. The ones in use come forward and shine. */
+/* The projects are only their logos, white, floating where they like. The ones in use come forward and turn to gold. */
 .spots { position: relative; min-height: 400px; margin: 0; padding: 0; list-style: none; }
 .spots li { position: absolute; left: calc(var(--x) * 88% + 6%); top: calc(var(--y) * 84% + 7%); width: 132px; margin: -48px 0 0 -66px; animation: float 7s calc(var(--n) * -1.7s) ease-in-out infinite alternate; }
 @keyframes float { from { translate: 0 -5px; } to { translate: 0 6px; } }
 .spots a { position: relative; isolation: isolate; display: grid; justify-items: center; gap: 9px; font-size: 14.5px; font-weight: 500; line-height: 1.25; text-align: center; color: #b9caec; transition: color 0.35s, scale 0.6s cubic-bezier(0.2, 1.4, 0.3, 1); }
-.spots a::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 29px; width: 190px; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, color-mix(in srgb, var(--tone), #4f86ff 45%) 34%, transparent), transparent); opacity: 0; scale: 0.6; transition: opacity 0.5s, scale 0.7s cubic-bezier(0.2, 0.9, 0.2, 1); }
+.spots a::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 29px; width: 190px; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, #f3bd4a40, #e0a53a1f 48%, transparent); opacity: 0; scale: 0.6; transition: opacity 0.5s, scale 0.7s cubic-bezier(0.2, 0.9, 0.2, 1); }
 .spots span { position: relative; display: block; width: 58px; aspect-ratio: 1; }
 .spots img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0) invert(1); opacity: 0.42; transition: opacity 0.35s; }
-/* A gleam that crosses the logo once, when it lights up. */
-.spots span::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 38%, #f6c95c 47%, #fff3c9 50%, #f6c95c 53%, transparent 62%) 130% 0 / 300% 100% no-repeat; mask: var(--logo) center / contain no-repeat; }
-.spots li[data-on="true"] a { color: #fff; scale: 1.14; }
+/* The gold of the rest of the night, poured over the logo from one side to the other when it lights up. */
+.spots span::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, #ffe08a 0 30%, #fff6d2 37%, #ffd466 43%, #f0b83c 58%, #ffe9a8 66%, #0000 74%) 100% 0 / 420% 100% no-repeat; mask: var(--logo) center / contain no-repeat; opacity: 0; transition: background-position 0.3s, opacity 0.3s; }
+.spots li[data-on="true"] a { color: #ffe08a; scale: 1.14; }
 .spots li[data-on="true"] a::before { opacity: 1; scale: 1; }
-.spots li[data-on="true"] img { opacity: 1; }
-.spots li[data-on="true"] span::after { background-position: -30% 0; transition: background-position 1.1s calc(var(--n) * 45ms) cubic-bezier(0.4, 0.1, 0.3, 1); }
+.spots li[data-on="true"] img { opacity: 0; }
+.spots li[data-on="true"] span::after { opacity: 1; background-position: 46% 0; transition: opacity 0.2s, background-position 1.1s calc(var(--n) * 45ms) cubic-bezier(0.4, 0.1, 0.3, 1); }
 .spots a:is(:hover, :focus-visible) { color: #ffe08a; }
 /* What I learned: the degree in large, and every course on a line of its own. */
 .learned { display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr); gap: 40px clamp(36px, 6vw, 96px); margin: 26px 0 0; }
 .learned p { margin: 0; }
-.learned > div > p, .degree > span { display: block; margin-bottom: 12px; font-size: 16px; font-weight: 500; color: #ffe08a; }
+.learned > div:not(.roots) > p, .degree > span, .talk dt { display: block; margin-bottom: 12px; font-size: 16px; font-weight: 500; color: #ffe08a; }
 .degree strong { display: block; font: 600 clamp(32px, 3vw, 46px)/1.1 var(--title); color: #fff; text-wrap: balance; }
 .degree time { display: block; margin-top: 10px; font-size: 17px; color: var(--soft); font-variant-numeric: tabular-nums; }
+/* Under the degree, the two languages, so the left column is as full as the right one. */
+.roots { display: grid; align-content: space-between; gap: 40px; }
+.talk { margin: 0; }
+.talk dd { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin: 0; padding: 13px 0 14px; border-top: 1px solid #a9c1ee38; font-size: 16px; line-height: 1.4; color: var(--soft); }
+.talk dd:last-child { border-bottom: 1px solid #a9c1ee38; }
+.talk strong { font: 600 21px/1.25 var(--title); color: #fff; }
 .learned ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid #a9c1ee38; }
 .learned li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 20px; align-items: baseline; padding: 13px 0 14px; border-bottom: 1px solid #a9c1ee38; font-size: 16px; line-height: 1.4; color: var(--soft); }
 .learned li strong { font: 600 21px/1.25 var(--title); color: #fff; }
 /* Six short lists. The same line is at the same height in every list, so it can be scanned across as well as down. */
-.kit { --rows: 7; display: grid; grid-template-columns: repeat(5, minmax(0, auto)); grid-auto-rows: auto; justify-content: space-between; gap: 0 clamp(20px, 2.6vw, 48px); margin: 30px 0 0; padding-top: 22px; border-top: 1px solid #a9c1ee38; }
+.kit { --rows: 7; display: grid; grid-template-columns: repeat(5, minmax(0, auto)); grid-auto-rows: auto; justify-content: space-between; gap: 0 clamp(16px, 2.6vw, 48px); margin: 30px 0 0; padding-top: 22px; border-top: 1px solid #a9c1ee38; }
 .kit > div { display: grid; grid-row: span var(--rows); grid-template-rows: subgrid; }
-.kit dt { align-self: end; margin-bottom: 12px; font: 600 21px/1.25 var(--title); color: #fff; text-wrap: balance; }
-.kit dd { display: flex; align-items: center; gap: 11px; height: 40px; margin: 0; font-size: 15.5px; line-height: 1.3; color: #dbe8fb; white-space: nowrap; }
-.kit .talk { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 36px; grid-column: 1 / -1; grid-row: auto; margin-top: 26px; padding-top: 20px; border-top: 1px solid #a9c1ee38; }
-.kit .talk dt { margin: 0; }
-.kit svg { width: 18px; height: 18px; flex: none; color: #fff; }
-.kit small { margin-left: -6px; font-size: 15px; color: #c3d3f1; }
+.kit dt { align-self: end; margin-bottom: 8px; font: 600 21px/1.25 var(--title); color: #fff; text-wrap: balance; }
+.kit dd { display: flex; align-items: center; gap: 12px; height: 36px; margin: 0; font-size: 17px; line-height: 1.3; color: #dbe8fb; white-space: nowrap; }
+.kit svg { width: 20px; height: 20px; flex: none; color: #fff; }
 .take { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; margin-top: 64px; padding-top: 34px; border-top: 1px solid var(--line); }
 .take p { margin: 0; font: 600 28px/1.2 var(--title); }
 .take .go { display: flex; flex-wrap: wrap; gap: 12px; font: inherit; }
@@ -398,6 +404,8 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
 .tale { position: relative; }
 .stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .stage section { --v: 0; --y: 0px; position: absolute; inset: 0; z-index: 4; opacity: var(--v); }
+/* The first words are there with the page itself. They never wait for the code. */
+.stage section:first-of-type { --v: 1; }
 .stage section > * { transform: translate3d(0, var(--y), 0); }
 .stage section[inert], .stage section[inert] * { pointer-events: none; }
 .stage p { margin: 0; }
@@ -454,7 +462,7 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
   .birth-sky { inset-inline: calc(var(--edge) * -1); }
   /* The dust passes behind the words here, so it has to be quiet there. */
   .birth-words { isolation: isolate; position: relative; }
-  .birth-words::before { content: ""; position: absolute; z-index: -1; inset: -14px calc(var(--edge) * -1); background: #0c1841d9; mask-image: linear-gradient(#0000, #000 22px calc(100% - 22px), #0000); }
+  .birth-words::before { content: ""; position: absolute; z-index: -1; inset: -60px calc(var(--edge) * -1); background: #0b1739c7; mask-image: linear-gradient(#0000, #0000001f 20px, #00000073 40px, #000000d9 63px, #000 84px calc(100% - 84px), #000000d9 calc(100% - 63px), #00000073 calc(100% - 40px), #0000001f calc(100% - 20px), #0000); }
   .birth ol > li > i { order: 0 !important; translate: 0 !important; }
   .learned li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .map { gap: 30px; }
@@ -530,6 +538,7 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
   .birth-shots .tags > span { padding: 7px; }
   .birth-shots .tags b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .birth-next { min-height: 44svh; }
+  .birth-next .birth-words > h3 { font-size: 27px; }
   /* Skills: one under the other, and where each was used in two columns. */
   .map { display: none; }
   .skills { display: grid; gap: 34px; margin-top: 26px; }
@@ -552,11 +561,9 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
   .skill-more img { flex: none; width: 24px; height: 24px; object-fit: contain; filter: brightness(0) invert(1); }
   /* Tools: one group under the other, each in two columns. */
   .kit { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 0; border-top: 0; margin-top: 18px; }
-  .kit > div, .kit .talk { display: grid; grid-template: none / repeat(2, minmax(0, 1fr)); grid-row: auto; gap: 0 14px; margin: 0; padding: 16px 0 12px; border-top: 1px solid #a9c1ee38; }
-  .kit dt, .kit .talk dt { grid-column: 1 / -1; margin: 0 0 6px; font-size: 20px; }
-  .kit dd { height: 38px; font-size: 15px; }
-  .kit .talk dd { display: grid; gap: 0; height: auto; padding: 4px 0; font-weight: 500; color: #fff; }
-  .kit .talk small { margin: 0; font-size: 14px; font-weight: 400; }
+  .kit > div { display: grid; grid-template: none / repeat(2, minmax(0, 1fr)); grid-row: auto; gap: 0 14px; margin: 0; padding: 16px 0 12px; border-top: 1px solid #a9c1ee38; }
+  .kit dt { grid-column: 1 / -1; margin: 0 0 6px; font-size: 20px; }
+  .kit dd { height: 36px; gap: 10px; font-size: 16px; }
   .take { margin-top: 32px; padding-top: 28px; }
   .take .go { gap: 10px; }
   .world-head { height: 64px; }
@@ -588,9 +595,9 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
   .file-top { padding: 104px var(--edge) 20px; }
   .file section { padding-top: 72px; }
   .letter { position: relative; }
-  .letter .langs { position: absolute; top: 2px; inset-inline-end: 0; width: 128px; margin: 0; }
-  .letter[lang="fa"] .langs { right: auto; left: 0; }
-  .letter h1, .letter[lang="fa"] h1 { font-size: 28px; line-height: 1.14; padding-inline-end: 140px; }
+  /* The language has a line of its own, with air around it. */
+  .letter .langs { width: 168px; margin: 4px 0 22px; }
+  .letter h1, .letter[lang="fa"] h1 { font-size: 30px; line-height: 1.14; }
   .letter[lang="fa"] h1 { font-size: 23px; line-height: 1.5; }
   .letter .intro { font-size: 15.5px; line-height: 1.5; }
   .letter form { margin-top: 14px; }
@@ -741,18 +748,38 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
 .like:is(:hover, :focus-visible) svg { scale: 1.16; rotate: -6deg; }
 .like:active svg { scale: 0.92; }
 @media (max-aspect-ratio: 105/100) {
-  .music { display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding-top: 84px; }
+  .music { display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding-top: 84px; padding-bottom: 20px; }
+  /* From the last song to the goodbye it is one short step. */
+  .music-like { min-height: 0; margin-top: 14px; }
+  .off { min-height: 100vh; min-height: 100lvh; padding-top: 72px; }
   .music-seat { position: relative; top: auto; order: -1; align-self: stretch; flex: none; height: 46svh; max-height: none; min-height: 300px; }
   .music-words { max-width: 560px; width: 100%; margin-inline: auto; }
 }
 @media (max-height: 480px) and (min-aspect-ratio: 106/100) { .music-seat { top: 56px; height: calc(100svh - 64px); max-height: none; } }
 @media (prefers-reduced-motion: reduce) { .music .note b, .player, .player canvas, .music-like > * { animation: none; } }
 
+/* On a wide screen the five lists stay close enough to be read as one. */
+@media (min-width: 1440px) { .kit { justify-content: start; column-gap: 104px; } }
+/* On a phone Nabat is a sheet: always at the bottom, as wide as the page, standing on the keyboard when there is one. */
+@media (max-width: 760px), (max-height: 480px) and (pointer: coarse) {
+  .veil { display: block; position: fixed; z-index: 31; inset: 0 0 auto; height: 100lvh; background: #050c25a3; opacity: 0; visibility: hidden; touch-action: none; transition: opacity 0.3s, visibility 0s 0.3s; }
+  .veil[data-on="true"] { opacity: 1; visibility: visible; transition: opacity 0.3s; }
+  .world .dock { z-index: 32; inset: auto 0 var(--keys, 0px); width: 100%; max-width: 620px; max-height: max(calc(var(--see, 100svh) - 78px), min(var(--see, 100svh), 180px)); margin-inline: auto; padding: 0 18px calc(16px + env(safe-area-inset-bottom)); border-radius: 26px 26px 0 0; box-shadow: inset 0 1px 0 #a9c1ee59, 0 -24px 60px -12px #030a20; opacity: 1; scale: none; translate: 0 calc(100% + 60px); transition: translate 0.42s cubic-bezier(0.2, 0.85, 0.25, 1), bottom 0.22s, visibility 0s 0.42s; }
+  .world .dock[data-on="true"] { translate: none; transition: translate 0.42s cubic-bezier(0.2, 0.85, 0.25, 1), bottom 0.22s; }
+  .world .dock .dock-top { position: relative; min-height: 48px; margin-top: 0; padding-top: 22px; cursor: grab; touch-action: none; }
+  .grip { display: block; position: absolute; left: 50%; top: 9px; width: 40px; height: 4px; margin-left: -20px; border-radius: 9px; background: #a9c1ee8c; }
+  .pet, .pet-tail { z-index: 33; }
+  /* What does not fit goes on under the field, and that has to show. */
+  .dock-say { mask-image: linear-gradient(#000 calc(100% - 16px), #0000); }
+  .dock-say > div { padding-bottom: 14px; }
+  .world .dock > form { margin-top: 2px; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .world .dock, .world .dock[data-on="true"], .veil { transition: none; } }
+
 /* A tablet, or a phone on its side: five columns of tools and a line of words next to every badge don't fit. */
-@media (min-width: 761px) and (max-width: 960px) {
+@media (min-width: 761px) and (max-width: 1100px) {
   .kit { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .kit > div { margin-bottom: 28px; }
-  .kit .talk { margin-top: 0; }
 }
 @media (min-width: 761px) and (max-width: 1100px) {
   .birth-shots .tags { flex-wrap: nowrap; gap: 4px; }
@@ -765,8 +792,10 @@ li[data-on] > .birth-more { grid-template-rows: 1fr; opacity: 1; }
   .world:is([data-page="home"], [data-page="contact"]) main { isolation: isolate; }
   .walk li > div, .off > div, .about-top, .music-words { isolation: isolate; }
   .off > div, .about-top, .music-words { position: relative; }
-  :is(.walk li > div, .off > div, .about-top, .music-words)::before { content: ""; position: absolute; z-index: -1; inset: -56px calc(var(--edge) * -1); pointer-events: none; background: #0a1537a8; mask-image: linear-gradient(#0000, #000 60px calc(100% - 64px), #0000); }
-  .about-top::before { inset: 0 0 auto; height: 360px; mask-image: linear-gradient(#000 70%, #0000); }
+  /* It is as wide as the page, and has no edge you could see. */
+  :is(.walk li > div, .off > div, .about-top, .music-words)::before { content: ""; position: absolute; z-index: -1; inset: -64px auto -64px calc(var(--edge) * -1); width: 100vw; pointer-events: none; background: #0a1537a8; mask-image: linear-gradient(#0000, #0000001f 19px, #00000073 38px, #000000d9 60px, #000 80px calc(100% - 80px), #000000d9 calc(100% - 60px), #00000073 calc(100% - 38px), #0000001f calc(100% - 19px), #0000); }
+  .about .music-words::before { left: calc(50% - 50vw); }
+  .about .about-top::before { inset: 0 0 auto; width: auto; height: 360px; mask-image: linear-gradient(#000 70%, #0000); }
   .world:is([data-page="home"], [data-page="contact"]) main::before { content: ""; position: fixed; z-index: -1; inset: 0 0 auto; height: 58svh; pointer-events: none; background: linear-gradient(#0a1537a6, #0a153794 60%, #0a153700); }
 }
 

@@ -9,6 +9,7 @@ import { about, projects } from "./projects";
 import { ALL, around, END, STOP, WORDS } from "./scenes";
 import { rehearse } from "./rehearse";
 import { Tags } from "./tags";
+import { steady } from "./steady";
 import { WalkMe } from "./walk-me";
 import { useWorld } from "./world-context";
 
@@ -18,8 +19,9 @@ export function WorldHome() {
   const root = useRef<HTMLDivElement>(null), { run } = useWorld();
   useEffect(() => {
     const parts = [...(root.current?.querySelectorAll<HTMLElement>("[data-beat]") ?? [])];
+    let high = steady();
     const read = () => {
-      const t = Math.max(0, scrollY / innerHeight);
+      const t = Math.max(0, scrollY / high);
       run((a) => a.setScroll?.(t));
       for (const el of parts) {
         const [a, b, c, d] = el.dataset.beat!.split(",").map(Number), v = smooth(a, b, t) * (1 - smooth(c, d, t)), now = v.toFixed(3);
@@ -31,14 +33,15 @@ export function WorldHome() {
     };
     read();
     addEventListener("scroll", read, { passive: true });
-    addEventListener("resize", read);
+    const size = () => { high = steady(); read(); };
+    addEventListener("resize", size);
     const rest = rehearse("home", () => {
       for (const el of parts) if (!Number(el.dataset.v)) el.style.cssText = "--v:0.004;visibility:visible";
       return () => { for (const el of parts) delete el.dataset.v; read(); };
     });
-    return () => { rest(); removeEventListener("scroll", read); removeEventListener("resize", read); };
+    return () => { rest(); removeEventListener("scroll", read); removeEventListener("resize", size); };
   }, [run]);
-  const goTo = (t: number) => scrollTo({ top: t * innerHeight, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  const goTo = (t: number) => scrollTo({ top: t * steady(), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
 
   return (
     <div className="tale" ref={root} style={{ height: `${(END + 1) * 100}svh` }}>

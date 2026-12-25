@@ -36,7 +36,7 @@ export async function createNightLetter(canvas: HTMLCanvasElement, opt: SceneOpt
 
   // One unit is half the height of the page.
   const at = new THREE.Vector2(), home = new THREE.Vector2(), aim = new THREE.Vector3(), hands = new THREE.Vector3();
-  let wide = 1, vw = 1, vh = 1, tall = false, size = 0.9, sent = -1, away = 0, talk = "off", clock = 0, text = "", stale = false, lang: Lang = "en", now = 0, goal = 5, near = 0, met = false, waiting = false, failed = false, low = 0;
+  let wide = 1, vw = 1, vh = 1, tall = false, size = 0.9, sent = -1, away = 0, talk = "off", clock = 0, text = "", stale = false, lang: Lang = "en", now = 0, goal = 5, near = 0, met = false, waiting = false, failed = false, low = 0, tight = 1;
   st.start((w, h, k) => {
     vw = w; vh = h; wide = k; tall = wide < 1.05;
     cam.aspect = eye.aspect = wide; cam.updateProjectionMatrix();
@@ -48,6 +48,8 @@ export async function createNightLetter(canvas: HTMLCanvasElement, opt: SceneOpt
       size = Math.min(0.36, (room_ / h) * 0.86);
       home.set(wide * -0.3, 1 - ((top + room_ / 2 - 6) / h) * 2);
       low = (top + room_ / 2) / h - 0.5;
+      // With little room left, the planet stays further away, so it never touches the button.
+      tight = Math.max(1, Math.min(1.5, (0.39 * h) / room_));
     }
     land.heart.set(wide * 0.6, 0.24, 1.25);
     land.side(tall ? 0 : -1);
@@ -64,16 +66,16 @@ export async function createNightLetter(canvas: HTMLCanvasElement, opt: SceneOpt
     near = gone || (sent < 0 ? damp(near, 0, 2.4, dt) : smooth(LEAVE - 0.3, CLOSE, sent));
     const was = now;
     if (sent < LEAVE - 0.3) now += calm ? 0 : dt * 0.09; else now = calm ? goal : damp(now, goal, 1.5, dt);
-    world.step(now, calm ? 20 : clock, dt, renderer.getPixelRatio(), 1, near);
+    world.step(now, calm ? 20 : clock, dt, renderer.getPixelRatio(), 1, tall ? 0 : near);
     me.step(dt, clock, (now - was) * PART * RADIUS, { letter: sent > LAND - 0.12, us: sent > LEAVE + 0.15 });
     if (sent > LAND + 0.7 && !met) { met = true; me.greet(lang === "fa" ? "نامه‌تان رسید!" : "Your letter is here!", 6.5); }
-    const d = Math.exp(mix(Math.log(tall ? 40 : 31), Math.log(7.5), near));
+    const d = Math.exp(mix(Math.log(tall ? 40 * tight : 31), Math.log(7.5), near));
     eye.setViewOffset(vw, vh, -vw * mix(tall ? 0.28 : 0.35, tall ? 0 : 0.19, near), -vh * mix(tall ? low - 0.02 : -0.2, tall ? 0.1 : 0.02, near), vw, vh);
     eye.position.set(mouse.x * 0.02 * d, mix(0, 1.05, near) + mouse.y * 0.012 * d, d);
     eye.lookAt(aim.set(0, mix(-1.9, 0.74, near), 0));
     eye.updateMatrixWorld();
     const p = onPage(hands.set(HAND[0], HAND[1] - 0.012, 0.16), eye);
-    at.set((p.x / innerWidth * 2 - 1) * wide, 1 - (p.y / innerHeight) * 2);
+    at.set((p.x / vw * 2 - 1) * wide, 1 - (p.y / vh) * 2);
 
     const held = HAND[2] / (letter.size * eye.position.distanceTo(hands) * Math.tan(THREE.MathUtils.degToRad(15))), t = calm ? 0 : clock, g = letter.root, arc = Math.sin(fly * Math.PI);
     letter.step(fold, come, into, shut, press, 0.1 + (calm ? 0 : Math.sin(t * 0.8) * 0.05));

@@ -30,7 +30,7 @@ function stamp(star: boolean) {
 export function petTail(canvas: HTMLCanvasElement) {
   const x = canvas.getContext("2d") as CanvasRenderingContext2D, way: { x: number; y: number; age: number }[] = [], dust: Dust[] = [], twinkle = stamp(true), mote = stamp(false);
   let W = 0, H = 0, clean = true, t = 0, force = 0, left = 0, n = 0;
-  const resize = () => { const k = Math.min(1.5, devicePixelRatio); W = innerWidth; H = innerHeight; canvas.width = W * k; canvas.height = H * k; x.setTransform(k, 0, 0, k, 0, 0); };
+  const resize = () => { const k = Math.min(1.5, devicePixelRatio), w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight; if (w === W && h === H) return; W = w; H = h; canvas.width = W * k; canvas.height = H * k; x.setTransform(k, 0, 0, k, 0, 0); };
   resize();
   window.addEventListener("resize", resize);
 

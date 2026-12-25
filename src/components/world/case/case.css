@@ -35,6 +35,18 @@
 .case-facts dt { font-size: 15px; font-weight: 500; color: #ffe08a; }
 .case-facts dd { margin-top: 2px; font-size: 16px; line-height: 1.45; color: #fff; text-wrap: pretty; }
 
+/* The whole story in ten seconds: three stars, joined like a constellation. */
+.short { position: relative; padding: clamp(48px, 8vh, 84px) var(--pad) 0 var(--edge); }
+.short ol { --gap: clamp(28px, 4vw, 64px); position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--gap); margin-top: 30px; }
+.short li { position: relative; padding-top: 34px; }
+.short li:nth-child(2) { margin-top: 26px; }
+.short li:nth-child(3) { margin-top: 6px; }
+.short li::before { content: ""; position: absolute; z-index: 1; left: 0; top: 0; width: 14px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 36% 32%, #fffbe8, #ffe08a 45%, #e3ab35); box-shadow: 0 0 18px 4px #ffd97866; }
+.short li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 6px; width: calc(100% + var(--gap)); height: 26px; background: linear-gradient(to top right, #0000 calc(50% - 1px), #ffe08acc 50%, #0000 calc(50% + 1px)); }
+.short li:nth-child(2)::after { height: 20px; top: -13px; transform: scaleY(-1); }
+.short h3 { font: 600 23px/1.2 var(--title); color: #ffe08a; }
+.short p { max-width: 24em; margin-top: 8px; font-size: clamp(17px, 1.25vw, 19px); line-height: 1.55; color: #fff; text-wrap: pretty; }
+
 /* A screen: a real thing with an edge, and light on it. Press it and it opens. */
 .shot { position: relative; display: block; width: 100%; padding: 0; text-align: start; cursor: zoom-in; }
 .shot > span { position: relative; display: block; overflow: clip; border-radius: 12px; background: #0b1020; box-shadow: 0 0 0 1px #ffffff40, 0 0 0 5px #0b1229, 0 0 0 6px #ffffff38, 0 44px 70px -34px #020818; transition: box-shadow 0.35s; }
@@ -69,7 +81,7 @@
 .beat-show { min-width: 0; perspective: 1600px; }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    .beat-show > :is(.shot, .choose, .versus, .then, .strip, .pins, .four, .switches, .lens, .slim, .big, .pair, .three, .notes, .family, .tally, .stackup, .orbit, .talk-two) { animation: straighten linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; transform-origin: 50% 100%; }
+    .beat-show > :is(.shot, .choose, .versus, .then, .strip, .pins, .four, .switches, .lens, .slim, .big, .pair, .three, .notes, .family, .tally, .orbit, .talk-two) { animation: straighten linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; transform-origin: 50% 100%; }
   }
 }
 @keyframes straighten { from { transform: rotateX(16deg) rotateZ(-1.4deg) translateY(70px) scale(0.94); opacity: 0.2; } }
@@ -173,11 +185,14 @@
 .notes:is(:hover, :focus-within) li, .notes li:hover { --tilt: 0deg; }
 .notes strong { font: 600 22px/1.2 var(--title); }
 .notes span { font-size: 16px; line-height: 1.45; color: #101d45; }
-.stackup { display: grid; }
-.stackup li { padding: 26px 30px; border-radius: 18px; background: linear-gradient(160deg, color-mix(in srgb, var(--lit) 34%, #0d1c48), #10214f 80%); box-shadow: inset 0 0 0 1px #ffffff38, 0 26px 40px -26px #020818; }
-.stackup li + li { width: 74%; margin: -14px 0 0 auto; background: linear-gradient(#ffe6a3, #f6c95c); color: #101f4a; }
-.stackup strong { display: block; font: 600 25px/1.2 var(--title); }
-.stackup span { font-size: 17px; }
+/* A working day of a meeting room, drawn as one line: what is taken is pale, what is free is lit. */
+.days { display: grid; gap: 4px; }
+.days li { display: grid; grid-template-columns: 13em minmax(0, 1fr) 19em; align-items: center; gap: clamp(18px, 3vw, 44px); padding: 16px 0; border-top: 1px solid #ffffff24; }
+.days i { position: relative; height: 16px; border-radius: 8px; overflow: hidden; background: linear-gradient(90deg, #1b9fd6, #3cc3ee); }
+.days b { position: absolute; top: 0; bottom: 0; border-radius: 8px; background: #eef5ff; box-shadow: 0 0 0 3px #0c1a42; transform-origin: 0 50%; }
+.days i[data-now] b { background: linear-gradient(90deg, #2fbf92, #5fe3b6); }
+.days p { font-size: 17px; line-height: 1.45; color: #dbe8fb; text-wrap: pretty; }
+@media (max-width: 900px) { .days li { grid-template-columns: 1fr; gap: 10px; padding: 18px 0 20px; } }
 .orbit { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .orbit li { display: grid; place-items: center; min-height: 104px; padding: 16px; border-radius: 18px; font-size: 18px; font-weight: 500; text-align: center; background: #10214f; box-shadow: inset 0 0 0 1px #ffffff33; }
 .orbit::after { content: ""; position: absolute; left: 50%; top: 50%; width: 54px; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(circle at 36% 32%, #fffbe8, #ffe08a 45%, #e3ab35); box-shadow: 0 0 0 9px #0d1c48, 0 0 44px 12px #ffd97866; }
@@ -232,7 +247,7 @@ figcaption strong { font-weight: 600; color: #ffe08a; }
 /* Nan va Namak: the page that never went live, and the one who is sorry about it. */
 .sorry { position: relative; padding: 0 0 0 9%; }
 .sorry-me { position: absolute; left: -5%; bottom: -30px; width: 41%; height: auto; filter: drop-shadow(0 26px 22px #02081899); pointer-events: none; }
-.sorry p { margin: 22px 0 0 34%; font: 600 clamp(20px, 1.6vw, 25px)/1.25 var(--title); color: #fff; text-shadow: 0 0 12px #0a1537, 0 0 30px #0a1537; }
+.sorry p { position: relative; z-index: 1; margin: 22px 0 0 34%; font: 600 clamp(20px, 1.6vw, 25px)/1.25 var(--title); color: #fff; text-shadow: 0 0 12px #0a1537, 0 0 30px #0a1537; }
 .layers { position: relative; height: min(620px, 74svh); perspective: 1500px; transform-style: preserve-3d; }
 .layers > div { position: absolute; left: calc(var(--l) * 23%); top: calc(12% - var(--l) * 5%); width: 52%; height: 88%; overflow: clip; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px #ffffff66, 0 40px 60px -30px #020818; transform: rotateY(-24deg) rotateX(5deg); transition: transform 0.8s cubic-bezier(0.2, 0.9, 0.2, 1); }
 .layers:hover > div { transform: rotateY(-8deg) rotateX(2deg) translateX(calc((var(--l) - 1) * 4%)); }
@@ -340,6 +355,11 @@ figcaption strong { font-weight: 600; color: #ffe08a; }
   .case-scene { margin-top: 38px; }
   .case-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px !important; }
   .case-facts dd { font-size: 15.5px; }
+  .short { padding-top: 56px; }
+  .short ol { grid-template-columns: minmax(0, 1fr); gap: 26px; margin-top: 24px; }
+  .world .case .short li { margin: 0; padding: 0 0 0 32px; }
+  .short li::before { top: 6px; }
+  .short li:not(:last-child)::after, .short li:nth-child(2)::after { left: 6px; top: 14px; width: 1.5px; height: calc(100% + 22px); background: #ffe08a80; transform: none; }
   .case h2 { font-size: 31px; }
   .beat { padding-top: 78px; }
   .beat:is([data-as="side"], [data-as="flip"]) { grid-template-columns: minmax(0, 1fr); }

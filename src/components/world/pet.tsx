@@ -5,6 +5,7 @@ import { VISIT, type Visit } from "./api";
 import { clamp01, damp, smooth } from "./noise";
 import type { Lang } from "./lang";
 import { petTail } from "./pet-tail";
+import { SHEET } from "./steady";
 
 type Mood = "free" | "open" | "thinking" | "speaking";
 const SIZE = 176, HIT = 84;
@@ -36,11 +37,11 @@ export function Pet({ lang, mood, onPress, ref }: { lang: Lang; mood: Mood; onPr
     const me = { x: innerWidth * 0.86, y: innerHeight + 90, vx: 0, vy: 0 }, from = { x: 0, y: 0 }, to = { x: document.querySelector(".tale") ? innerWidth * (innerWidth > 760 ? 0.47 : 0.8) : document.querySelector(".file, .case") ? innerWidth - (innerWidth > 760 ? 74 : 34) : innerWidth * 0.88, y: innerHeight * (document.querySelector(".tale") ? (innerWidth > 760 ? 0.8 : 0.9) : innerWidth > 760 ? 0.62 : document.querySelector(".file, .case, .about") ? 0.91 : 0.86) }, bend = { x: 0, y: 0 }, mouse = { x: -999, y: -999 };
     const hold = { on: false, moved: false, x: 0, y: 0, ox: 0, oy: 0, hx: 0, hy: 0 };
     let rested = -1, dizzy = 0, gone = false, size = 1, patched = false, look = 0, said = 0, fade = 0;
-    let fly = 1, span = 1, wait = 7, clock = 0, last = 0, spin = 0, near = 0, scroll = scrollY, drift = 0, blink = 3, hop = 0, seen = scrollY, rush = 0, lag = 0, lx = 0, ly = 0;
+    let fly = 1, span = 1, wait = 7, settle = 0, clock = 0, last = 0, spin = 0, near = 0, scroll = scrollY, drift = 0, blink = 3, hop = 0, seen = scrollY, rush = 0, lag = 0, lx = 0, ly = 0;
     /** Smaller windows get a smaller star. */
     const big = () => Math.max(0.64, Math.min(1, innerWidth / 1440, innerHeight / 860));
     const short = () => document.documentElement.scrollHeight < innerHeight * 2;
-    const phone = () => innerWidth <= 760;
+    const phone = () => innerWidth <= 760, sheet = matchMedia(SHEET), panel = document.querySelector<HTMLElement>(".dock");
     /** On a phone there is no empty margin. It keeps to the right edge, as low as it can be without standing on a line of words. */
     const line = document.createRange();
     const onWords = (x: number, y: number) => [...document.querySelectorAll<HTMLElement>(".world main :is(h1,h2,h3,p,li,dt,dd,a,button,strong,figcaption,time,label,summary,.tags span)")].some((e) => {
@@ -190,7 +191,13 @@ export function Pet({ lang, mood, onPress, ref }: { lang: Lang; mood: Mood; onPr
         if (reach > 130 && fly >= 1) wait -= dt;
         // It gets out of the way when the page moves under it.
         if (!phone() && Math.abs(scrollY - scroll) > innerHeight * 0.5 && fly >= 1) { scroll = scrollY; wait = Math.min(wait, 0.35); }
+        // On a phone it waits until your thumb rests, and then steps off the line you are about to read.
+        if (phone() && file()) { if (scrollY !== scroll) { scroll = scrollY; settle = 0.3; } else if (settle > 0 && (settle -= dt) <= 0 && onWords(me.x, me.y)) wait = 0; }
         if (wait <= 0) { wait = 5 + Math.random() * 5; if (phone() && !onWords(me.x, me.y) && file() && Math.abs(me.x - innerWidth + 34) < 6) { spin += calm ? 0 : Math.PI * 2; hop = 1; } else go(calm ? rest() : next(), hurry); hurry = false; if (Math.random() < 0.2) spin += Math.PI * 2; }
+      } else if (sheet.matches && panel) {
+        // On a phone it sits on the edge of the sheet, wherever that edge is.
+        const r = panel.getBoundingClientRect();
+        fly = 1; to.x = panel.dir === "rtl" ? r.right - 48 : r.left + 48; to.y = r.top < 44 ? -90 : r.top - 16;
       } else if (fly >= 1) { to.x = seat.x; to.y = seat.y; }
       const px = me.x, py = me.y;
       if (calm || gone) { me.x = to.x; me.y = to.y; fly = 1; }

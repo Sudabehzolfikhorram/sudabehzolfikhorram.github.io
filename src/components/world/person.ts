@@ -8,7 +8,7 @@ import { onPage } from "./studio";
 const TOP = 1.05;
 
 /** Sudabeh in a scene: they walk as far as the ground moves, slow down and stand when it stops, and wave when you say hi. */
-export async function person(calm: boolean, cam: THREE.Camera, tall: number, wears: Parameters<typeof girl>[0] = {}) {
+export async function person(calm: boolean, cam: THREE.PerspectiveCamera, tall: number, wears: Parameters<typeof girl>[0] = {}) {
   const me = await girl(wears), v = new THREE.Vector3(), w = new THREE.Vector3(), look = new THREE.Vector2();
   let phase = 0.12, pace = 0, face = 0, spin = 0, way = 1, back = 0, wave = 0, hold = 0, began = false, met = -1, flow = 0, push = 0, told = "", tell: ((x: number, y: number, high: number) => void) | null = null;
   me.root.scale.setScalar(tall);

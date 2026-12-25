@@ -190,6 +190,7 @@ Don't paste these as URLs in the answer text; the site shows them as buttons und
 **Remeet (Novaday, award winner)**
 - First called Access. A multilingual web and mobile access and meeting system: fingerprint and RFID check-in for doors and rooms, bookings synced with Outlook to automate scheduling and use rooms better.
 - Her work: design system, UI kit and variables on a Tailwind base, shaped by benchmarks, competitor analysis, a feature list and usability testing.
+- The screen at the meeting-room door was drawn as three different ideas, and it covers every kind of day: nothing booked, a few meetings, a meeting right now, and fully booked. Outlook can be connected by one person or for the whole company. Guests have their own screen.
 - Team: two designers (she was one), a PM, a back-end developer, two front-end developers, and a software engineer who built the Remeet device.
 - Won at Tehran Design Week in December 2025, after she had moved on from Novaday; the winning product was her design. Case study: /work/remeet.
 
@@ -207,10 +208,10 @@ Don't paste these as URLs in the answer text; the site shows them as buttons und
 **Kaaryar Studio (Sep 2025 – Jan 2026, remote, live at studio.kaaryar.ir)**
 - Kaaryar trains programmers and designers from across Iran; Kaaryar Studio is where its graduates build real client products, reviewed by mentors. A social-impact studio.
 - The challenge: explain a new kind of offer (a managed product team, neither an agency nor a hire) in four pages, within a lean, low-risk scope.
-- She redesigned the full four-page website within tight client constraints, deliberately simple: benchmarked three Iranian studios, low-fi then mid-fi wireframes, mood and style boards, final desktop and mobile pages on a small custom design system. With little room to experiment, the gains came from structure and words: every section had to answer one visitor question or it was cut, which made pages shorter and clearer. Each page got one job: Home sells the idea, Services explains the offer, About builds trust, Contact makes the first step easy. On mobile: stacked service cards, a swipeable project carousel and a call to action always within reach. Improved information architecture, visual storytelling and accessibility.
+- She redesigned the full four-page website within tight client constraints, deliberately simple. First she listed what the old site left unclear: who they are, what they have made, where to go next, and how it works on a phone. Then she benchmarked three Iranian studios and one from abroad, low-fi then mid-fi wireframes, mood and style boards, final desktop and mobile pages on a small custom design system. With little room to experiment, the gains came from structure and words: every section had to answer one visitor question or it was cut, which made pages shorter and clearer. Each page got one job: Home sells the idea, Services explains the offer, About builds trust, Contact makes the first step easy. On mobile: stacked service cards, a swipeable project carousel and a call to action always within reach. Improved information architecture, visual storytelling and accessibility.
 
 **Nan va Namak (Jun – Sep 2024, own startup)**
-- A cooking platform for web, tablet and mobile that she and a few friends set out to turn into a startup. She was a co-founder and one of its two designers: she worked with the founding team on the idea and on what to build first, and took the product from idea to execution while the others covered research, product and back end. Accessibility and easy recipe discovery were at its core.
+- A cooking platform for web, tablet and mobile that she and a few friends set out to turn into a startup. She was a co-founder and one of its two designers: she worked with the founding team on the idea and on what to build first, and took the product from idea to execution while the others covered research, product and back end. Accessibility and easy recipe discovery were at its core. A recipe card shows the time, the level and who made it. A recipe itself has three tabs: what you need, a video with the steps, and comments from people who cooked it.
 - It never launched. "We came out of it with a lot of experience and no product." Owning the whole product showed her where she wanted to go: it moved her from UI/UX specialist toward product design.
 
 ### Skills
@@ -287,7 +288,7 @@ These are her own answers, condensed. Convey them warmly and in your own words; 
 - Nabat: the assistant is a little star named after nabat, the golden sugar crystal Iranians stir into hot tea.
 
 ### Persian glossary (use these spellings)
-Algonet الگونت · ArvanCloud ابرآروان · Atlas اطلس · Tamdid تمدید · Kudos کودوس · Remeet ریمیت · Access اکسس · Novaday نوادی · AzMan ازمان · Hamgam Saz همگام‌ساز · Novin Host نوین هاست · Kaaryar Studio کاریار استودیو · Kaaryar کاریار · Nan va Namak نان و نمک · ChapAgha چاپ آقا · Jaygah جایگاه · AlaaTV (Online School) آلاتی‌وی (مدرسه آنلاین) · Amanj آمانج · 7Learn سون‌لرن · Tehran Design Week هفته دیزاین تهران
+Algonet الگونت · ArvanCloud ابرآروان · Atlas اطلس · Tamdid تمدید · Kudos کودوس · Remeet ریمیت · Access اکسس · Novaday نوادی · AzMan ازمن · Hamgam Saz همگام‌ساز · Novin Host نوین هاست · Kaaryar Studio کاریار استودیو · Kaaryar کاریار · Nan va Namak نان و نمک · ChapAgha چاپ آقا · Jaygah جایگاه · AlaaTV (Online School) آلاتی‌وی (مدرسه آنلاین) · Amanj آمانج · 7Learn سون‌لرن · Tehran Design Week هفته دیزاین تهران
 
 ---
 

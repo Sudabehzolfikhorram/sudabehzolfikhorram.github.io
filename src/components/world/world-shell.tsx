@@ -7,7 +7,16 @@ import { Nabat } from "./nabat";
 import { tellVisit } from "@/lib/visit";
 import { SkyNav } from "./sky-nav";
 import { WorldContext } from "./world-context";
+import planet from "../../../public/world/still-planet.webp";
+import quiet from "../../../public/world/still-quiet.webp";
+import road from "../../../public/world/still-road.webp";
+import tall from "../../../public/world/still-road-tall.webp";
+import sky from "../../../public/world/still-sky.webp";
 import "./world.css";
+
+/** The picture each page stands in until its live night is ready. The browser is told about it first, before anything else. */
+const UPRIGHT = "(max-aspect-ratio: 105/100)";
+const STILL = { home: [[road.src, `not all and ${UPRIGHT}`], [tall.src, UPRIGHT]], about: [[planet.src]], contact: [[sky.src]], work: [[quiet.src]] };
 
 /**
  * Every page has the same header, Nabat, and a live night behind it. Home, about and contact have a scene of their own. The work
@@ -72,6 +81,7 @@ function Stage({ page, path, children }: { page: Page; path: string; children: R
   return (
     <WorldContext value={world}>
       <div className="world" data-night="" data-page={page} onPointerMove={shine}>
+        {STILL[page].map(([href, media]) => <link as="image" fetchPriority="high" href={href} key={href} media={media} rel="preload" />)}
         <div aria-hidden className="still" data-page={page} />
         <canvas aria-hidden className="world-canvas" data-ready={ready} ref={canvas} />
         <SkyNav />

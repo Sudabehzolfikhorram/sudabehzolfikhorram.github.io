@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { steady } from "./steady";
 import { useWorld } from "./world-context";
 
 const FILES = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/music`;
-/** `bpm` sets the pace of the picture, and `long` is how many seconds a song lasts. `own` is a file of our own, with its loudness next to it. */
+/** `bpm` sets the pace of the picture, and `long` is how many seconds a song lasts. `own` is a file of our own. Next to every cover is how loud the song is, twelve times a second. */
 type Song = { title: string; by: string; bpm: number; long: number; cover: string; spotify?: string; own?: string };
 const SONGS: Song[] = [
   { title: "Nightcall", by: "Kavinsky", bpm: 91, long: 258, cover: "nightcall", spotify: "0U0ldCRmgCqhVvD6ksG63j" },
@@ -44,15 +45,15 @@ export function Music() {
   useEffect(() => {
     const el = root.current, sofa = seat.current, text = words.current;
     if (!el || !sofa || !text) return;
-    let top = 0, high = 1, end = 0;
+    let top = 0, high = 1, end = 0, page = 1;
     const read = () => {
-      const d = scrollY + innerHeight / 2 - top - high / 2, spare = Math.max(0, (high - innerHeight) / 2);
-      const far = (Math.sign(d) * Math.max(0, Math.abs(d) - spare)) / innerHeight, s = Math.abs(far) < 1.2 ? sofa.getBoundingClientRect() : null;
+      const d = scrollY + page / 2 - top - high / 2, spare = Math.max(0, (high - page) / 2);
+      const far = (Math.sign(d) * Math.max(0, Math.abs(d) - spare)) / page, s = Math.abs(far) < 1.2 ? sofa.getBoundingClientRect() : null;
       run((a) => a.music?.(far, s ? { x: s.left, y: s.top, w: s.width, h: s.height } : { x: 0, y: 0, w: 0, h: 0 }, end));
     };
     const measure = () => {
       const r = el.getBoundingClientRect(), s = sofa.getBoundingClientRect(), t = text.getBoundingClientRect();
-      top = r.top + scrollY; high = r.height;
+      top = r.top + scrollY; high = r.height; page = steady();
       // Next to each other, the rings stay on their side. Under each other there is nothing to keep clear of.
       end = t.right < s.left + s.width * 0.5 ? t.right : -999;
       read();
@@ -125,7 +126,7 @@ type Playing = { song: Song; onPlay(on: boolean): void; toggleRef: React.RefObje
 /** What the player draws: how far the song is, in seconds, and since when that is known. */
 type Now = { at: number; since: number; long: number; on: boolean };
 const BARS = 72;
-/** A song from Spotify does not tell a page how loud it is, so its wave is drawn: quiet at both ends, and different for every song. */
+/** Spotify does not say which half minute a preview is, so its wave is drawn: quiet at both ends, and different for every song. */
 const drawn = (name: string) => {
   let seed = [...name].reduce((s, c) => (s * 31 + c.charCodeAt(0)) % 2147483647, 7);
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, a = rnd() * 6, b = rnd() * 6;
@@ -135,7 +136,7 @@ const drawn = (name: string) => {
 /** One player for every song: its wave, which you can press to go to another place, and the time. */
 function Player({ song, onPlay, toggleRef }: Playing) {
   const { run } = useWorld(), slot = useRef<HTMLDivElement>(null), wave = useRef<HTMLCanvasElement>(null), range = useRef<HTMLInputElement>(null), time = useRef<HTMLTimeElement>(null);
-  const now = useRef<Now>({ at: 0, since: 0, long: song.long, on: false }), seek = useRef<(s: number) => void>(() => {}), [state, setState] = useState<"coming" | "ready" | "failed">("coming"), [part, setPart] = useState(false);
+  const now = useRef<Now>({ at: 0, since: 0, long: song.long, on: false }), seek = useRef<(s: number) => void>(() => {}), [state, setState] = useState<"coming" | "ready" | "failed">("coming"), [part, setPart] = useState(false), short = useRef(false);
 
   // The sound.
   useEffect(() => {
@@ -170,7 +171,7 @@ function Player({ song, onPlay, toggleRef }: Playing) {
             // It says it is playing a little before there is sound, so the picture waits until the song really moves.
             const at = e.data.position ?? 0, long = (e.data.duration ?? 0) / 1000;
             if (!live) return;
-            if (long) setPart(long < song.long * 0.6);
+            if (long) { short.current = long < song.long * 0.6; setPart(short.current); }
             if (e.data.isPaused) set(false, at / 1000, long); else if (at !== was) set(true, at / 1000, long);
             was = at;
           });
@@ -186,12 +187,14 @@ function Player({ song, onPlay, toggleRef }: Playing) {
     const cv = wave.current, pen = cv?.getContext("2d");
     if (!cv || !pen) return;
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let raf = 0, live = true, bars = drawn(song.title), loud: number[] = [], said = -1;
-    if (song.own) fetch(`${FILES}/${song.own}.txt`).then((r) => r.text()).then((t) => {
+    const guess = drawn(song.title);
+    let raf = 0, live = true, real = guess, loud: number[] = [], said = -1;
+    const bars = Array<number>(BARS).fill(0);
+    fetch(`${FILES}/${song.cover}.txt`).then((r) => (r.ok ? r.text() : Promise.reject(new Error("No wave")))).then((t) => {
       if (!live) return;
       loud = [...t.trim()].map((c) => parseInt(c, 36) / 35);
       const each = loud.length / BARS;
-      bars = Array.from({ length: BARS }, (_, i) => { const p = loud.slice(Math.floor(i * each), Math.floor((i + 1) * each)); return 0.12 + 0.88 * (p.reduce((s, v) => s + v, 0) / p.length + Math.max(...p)) / 2; });
+      real = Array.from({ length: BARS }, (_, i) => { const p = loud.slice(Math.floor(i * each), Math.floor((i + 1) * each)); return 0.12 + 0.88 * (p.reduce((s, v) => s + v, 0) / p.length + Math.max(...p)) / 2; });
     }).catch(() => {});
     let w = 0, h = 0;
     const size = new ResizeObserver(() => { const d = Math.min(2, devicePixelRatio); w = cv.clientWidth; h = cv.clientHeight; cv.width = w * d; cv.height = h * d; pen.setTransform(d, 0, 0, d, 0, 0); });
@@ -200,13 +203,15 @@ function Player({ song, onPlay, toggleRef }: Playing) {
       raf = requestAnimationFrame(tick);
       const n = now.current, at = Math.min(n.long, n.at + (n.on ? (ms - n.since) / 1000 : 0)), done = Math.max(0, at) / n.long, sec = Math.floor(Math.max(0, at));
       if (sec !== said) { said = sec; if (time.current) time.current.textContent = clock(sec); if (range.current && document.activeElement !== range.current) range.current.value = String(sec); range.current?.setAttribute("aria-valuetext", `${clock(sec)} of ${clock(n.long)}`); }
-      if (loud.length) run((a) => a.hear?.(n.on ? loud[Math.min(loud.length - 1, Math.floor(at * 12))] : -1));
+      if (loud.length && !short.current) run((a) => a.hear?.(n.on ? loud[Math.min(loud.length - 1, Math.floor(at * 12))] : -1));
       pen.clearRect(0, 0, w, h);
       const step = w / BARS, wide = Math.max(2, step * 0.52);
       const gold = pen.createLinearGradient(0, 0, 0, h);
       gold.addColorStop(0, "#fff3c4"); gold.addColorStop(0.5, "#ffd97a"); gold.addColorStop(1, "#d9971f");
       pen.lineCap = "round"; pen.lineWidth = wide;
+      const shape = short.current ? guess : real;
       for (let i = 0; i < BARS; i++) {
+        bars[i] += (shape[i] - bars[i]) * 0.12;
         const u = (i + 0.5) / BARS, near = Math.exp(-(((u - done) * 16) ** 2)), beat = n.on && !calm ? 0.12 * Math.sin(ms * 0.006 + i * 0.9) + 0.22 * near * Math.sin(ms * 0.013 + i) : 0;
         const high = Math.max(0.06, Math.min(1, bars[i] * (1 + beat))) * (h - wide - 2), x = (i + 0.5) * step, lean = wide * 0.22;
         // Short strokes that lean a little, like the paint in the sky.

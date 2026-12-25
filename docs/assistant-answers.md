@@ -10,7 +10,7 @@
 
 ## 1. `greet`
 
-نمونه سؤال: «hi»، «سلام وقت بخیر»
+نمونه سؤال: «hi»، «سلام وقت بخیر»، «سلام نبات جان»
 
 سلام، خوشحالم که اینجا هستید! هر سؤالی درباره کارم، پروژه‌هایم یا روش کارم دارید، بپرسید.
 
@@ -18,7 +18,7 @@
 
 ## 2. `thanks`
 
-نمونه سؤال: «thanks a lot!»، «مرسی»
+نمونه سؤال: «thanks a lot!»، «مرسی»، «thank you nabat»
 
 خواهش می‌کنم! اگر سؤال دیگری دارید، در خدمتم.
 
@@ -48,7 +48,7 @@
 
 ## 6. `role`
 
-نمونه سؤال: «What does she work on these days?»
+نمونه سؤال: «What does she work on these days?»، «Are you currently employed?»، «الان شاغلی؟»
 
 پروداکت دیزاینر تمام‌وقت الگونت هستم. پروژه اصلی‌ام آنجا اطلس است؛ پلتفرمی مبتنی بر هوش مصنوعی که نشان می‌دهد کارها در یک شرکت واقعاً چطور پیش می‌رود و مسیر ساده‌تری پیشنهاد می‌دهد.
 
@@ -156,7 +156,7 @@
 
 ## 20. `nabat`
 
-نمونه سؤال: «What does Nabat mean?»، «اسمت چیه؟»
+نمونه سؤال: «What does Nabat mean?»، «اسمت چیه؟»، «نبات یعنی چی؟»
 
 نبات همان بلور شیرین و طلایی است که در چای داغ هم می‌زنیم تا حالمان بهتر شود. اینجا اسم دستیار من است؛ همان ستاره کوچکی که در سایت پرواز می‌کند. می‌توانید بگیریدش و با آن بازی کنید، فقط آرام.
 
@@ -188,7 +188,7 @@
 
 ## 24. `lawToDesign`
 
-نمونه سؤال: «سلام خوبی؟ چرا حقوق خوندی؟»
+نمونه سؤال: «What did Sudabeh do before design?»، «سلام خوبی؟ چرا حقوق خوندی؟»
 
 آن زمان علاقه‌ام حقوق بود و هنوز با دنیای تکنولوژی آن‌قدر آشنا نبودم. وقتی اولین کارم را شروع کردم، متوجه شدم می‌توانم طراح هم بشوم؛ همین مسیر را ادامه دادم و از آن روز سعی کرده‌ام هر روز پیشرفت کنم و ایده‌های خلاقانه‌تری داشته باشم. ولی حقوق را هنوز هم دوست دارم: به حق‌وحقوقم آگاه‌ترم و دیدم گسترده‌تر شده.
 
@@ -232,7 +232,7 @@
 
 ## 30. `designSystem`
 
-نمونه سؤال: «Has she built design systems?»
+نمونه سؤال: «Has she built design systems?»، «Do you know Tailwind?»
 
 بله. برای الگونت، تمدید و کاریار استودیو دیزاین‌سیستم اختصاصی ساخته‌ام، با توکن‌ها، کامپوننت‌ها و استیت‌ها، و در نوادی هم روی دیزاین‌سیستم مبتنی بر Tailwind، UI kit و variableهای کودوس و ریمیت کار کرده‌ام.
 
@@ -248,7 +248,7 @@
 
 ## 32. `dashboard`
 
-بله، زیاد. در الگونت داشبوردهای پرداده، ابزارهای مانیتورینگ و ماژول‌های ERP طراحی می‌کنم؛ برای ازمان، ERP و ابزار کارشناسانش همگام‌ساز را؛ و در نوادی، پنل ادمین و داشبورد منابع انسانی کودوس را.
+بله، زیاد. در الگونت داشبوردهای پرداده، ابزارهای مانیتورینگ و ماژول‌های ERP طراحی می‌کنم؛ برای ازمن، ERP و ابزار کارشناسانش همگام‌ساز را؛ و در نوادی، پنل ادمین و داشبورد منابع انسانی کودوس را.
 
 > Yes, plenty. At Algonet I design data-heavy dashboards, monitoring tools and ERP modules; for AzMan, its ERP and the field tool Hamgam Saz; and at Novaday, Kudos’s HR admin and dashboard.
 
@@ -292,7 +292,7 @@
 
 ## 38. `projects` 🔗
 
-پروژه‌های اصلی‌ام آیپس (نقشه مسیرهای تجاری)، مشاور سرمایه‌گذاری، تمدید (فین‌تک) و کودوس (منابع انسانی) هستند. به‌علاوه اطلس (هوش مصنوعی سازمانی)، ریمیت که جایزه گرفته، سه محصول به‌هم‌پیوسته ازمان، نوین هاست، کاریار استودیو و نان و نمک.
+پروژه‌های اصلی‌ام آیپس (نقشه مسیرهای تجاری)، مشاور سرمایه‌گذاری، تمدید (فین‌تک) و کودوس (منابع انسانی) هستند. به‌علاوه اطلس (هوش مصنوعی سازمانی)، ریمیت که جایزه گرفته، سه محصول به‌هم‌پیوسته ازمن، نوین هاست، کاریار استودیو و نان و نمک.
 
 > My lead projects are IAPS (a map of trade routes), Investment Advisor, Tamdid (fintech) and Kudos (HR). There’s also Atlas (enterprise AI), Remeet (an award winner), AzMan’s three connected products, Novin Host, Kaaryar Studio and Nan va Namak.
 
@@ -344,7 +344,9 @@
 
 ## 45. `azman` 🔗
 
-ازمان سه محصول به‌هم‌پیوسته است که از مهر ۱۴۰۴ تا آذر ۱۴۰۵ طراحی هر سه با من بود: مارکت‌پلیس ازمان برای مشتری‌ها، همگام‌ساز برای کارشناسان و ارتباطات‌شان، و ERP که هر دو را مدیریت می‌کند.
+نمونه سؤال: «درباره ازمن بگو»
+
+ازمن سه محصول به‌هم‌پیوسته است که از مهر ۱۴۰۴ تا آذر ۱۴۰۵ طراحی هر سه با من بود: مارکت‌پلیس ازمن برای مشتری‌ها، همگام‌ساز برای کارشناسان و ارتباطات‌شان، و ERP که هر دو را مدیریت می‌کند.
 
 > AzMan is three connected products, and I designed all of them between October 2025 and November 2026: the AzMan marketplace for customers, Hamgam Saz for the field experts and their communication, and the ERP that runs both.
 
@@ -352,7 +354,7 @@
 
 نمونه سؤال: «tell me about the AzMan ERP»
 
-ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش‌هایشان، نامه‌ها، قراردادها، مدارک و آگهی‌ها. تنها طراحش بودم. بخشی که بیشتر دوستش دارم کوچک است: نامه‌ای که نشان می‌دهد چه کسی دیده‌اش و منتظر چیست، تا کسی مجبور نشود بپرسد.
+ERP ازمن را از داخل می‌چرخاند: آدم‌ها و نقش‌هایشان، نامه‌ها، قراردادها، مدارک و آگهی‌ها. تنها طراحش بودم. بخشی که بیشتر دوستش دارم کوچک است: نامه‌ای که نشان می‌دهد چه کسی دیده‌اش و منتظر چیست، تا کسی مجبور نشود بپرسد.
 
 > The ERP runs AzMan from the inside: people and their roles, letters, contracts, documents and ads. I was its only designer. The part I’m proudest of is small: a letter that shows who has seen it and what it’s waiting for, so nobody has to ask.
 
@@ -360,7 +362,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 نمونه سؤال: «همگام‌ساز چیه؟»
 
-همگام‌ساز ابزار کار کارشناسان ازمان است: تماس‌ها، پیگیری‌ها و هر چیزی که مشتری تا حالا گفته. تنها طراحش بودم. با یک جمله باز می‌شود: مهم‌ترین تماس امروز و دلیلش.
+همگام‌ساز ابزار کار کارشناسان ازمن است: تماس‌ها، پیگیری‌ها و هر چیزی که مشتری تا حالا گفته. تنها طراحش بودم. با یک جمله باز می‌شود: مهم‌ترین تماس امروز و دلیلش.
 
 > Hamgam Saz is the tool AzMan’s field experts live in: calls, follow-ups and everything a customer ever said. I was its only designer. It opens with one sentence, the most important call of the day and why.
 
@@ -428,13 +430,13 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 57. `industries`
 
-در این حوزه‌ها کار کرده‌ام: فین‌تک (تمدید)، منابع انسانی (کودوس)، مدیریت دسترسی (ریمیت)، هوش مصنوعی سازمانی (اطلس)، مارکت‌پلیس خدمات و ERP آن (ازمان)، هاستینگ (نوین هاست)، استودیوی اجتماعی (کاریار استودیو)، چاپ آنلاین (چاپ آقا)، آموزش (آلاتی‌وی) و آشپزی (نان و نمک).
+در این حوزه‌ها کار کرده‌ام: فین‌تک (تمدید)، منابع انسانی (کودوس)، مدیریت دسترسی (ریمیت)، هوش مصنوعی سازمانی (اطلس)، مارکت‌پلیس خدمات و ERP آن (ازمن)، هاستینگ (نوین هاست)، استودیوی اجتماعی (کاریار استودیو)، چاپ آنلاین (چاپ آقا)، آموزش (آلاتی‌وی) و آشپزی (نان و نمک).
 
 > I’ve worked across fintech (Tamdid), HR tech (Kudos), workplace access (Remeet), enterprise AI (Atlas), a services marketplace and its ERP (AzMan), web hosting (Novin Host), a social-impact studio (Kaaryar Studio), online printing (ChapAgha), education (AlaaTV) and food (Nan va Namak).
 
 ## 58. `audience`
 
-هر دو. محصولات مصرف‌کننده: تمدید، مارکت‌پلیس ازمان و نان و نمک. ابزارهای سازمانی و داخلی: اطلس، کودوس، ریمیت و ERP ازمان.
+هر دو. محصولات مصرف‌کننده: تمدید، مارکت‌پلیس ازمن و نان و نمک. ابزارهای سازمانی و داخلی: اطلس، کودوس، ریمیت و ERP ازمن.
 
 > Both. Consumer-facing: Tamdid, AzMan’s marketplace and Nan va Namak. Business and internal tools: Atlas, Kudos, Remeet and AzMan’s ERP.
 
@@ -448,7 +450,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 60. `leaving` 📨
 
-نمونه سؤال: «Why is she leaving Algonet?»
+نمونه سؤال: «Why is she leaving Algonet?»، «Why did you leave Novaday?»، «چرا از نوادی اومدی بیرون؟»
 
 این را ترجیح می‌دهم خودم مستقیم جواب بدهم. سؤال‌تان به دست خودم رسید؛ اگر راه ارتباطی بگذارید، جواب می‌دهم.
 
@@ -456,7 +458,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 61. `inquiry` 📨
 
-نمونه سؤال: «How much would a website for my startup cost?»، «یه سایت برای شرکتم میخوام، چقدر طول میکشه؟»
+نمونه سؤال: «How much would a website for my startup cost?»، «یه سایت برای شرکتم میخوام، چقدر طول میکشه؟»، «سایتمو ریدیزاین می‌کنی؟»
 
 خوشحال می‌شوم بیشتر بدانم! زمان و هزینه به بریف بستگی دارد؛ اول آن را دقیق بررسی می‌کنم و بعد برنامه و قیمت را برایتان می‌فرستم. پیام‌تان به دست خودم رسید؛ لطفاً یک راه ارتباطی بگذارید.
 
@@ -472,7 +474,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 63. `teamSize`
 
-نمونه سؤال: «How big was the team on Kudos?»، «تیمتون چند نفر بود؟»
+نمونه سؤال: «How big was the team on Kudos?»، «تیمتون چند نفر بود؟»، «سازمان شما چند نفره؟»
 
 در کودوس تنها طراح بودم، کنار یک مدیر محصول، یک دولوپر فرانت و یک دولوپر بک‌اند. ریمیت دو طراح داشت که یکی‌شان من بودم، به‌علاوه مدیر محصول، دو دولوپر فرانت، یک دولوپر بک‌اند و یک مهندس نرم‌افزار که خود دستگاه را ساخت. در الگونت هم یکی از سه طراح هستم، کنار یک تیم فنی بزرگ.
 
@@ -496,7 +498,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 66. `results`
 
-نمونه سؤال: «What results has she achieved?»، «How does she measure success?»
+نمونه سؤال: «What results has she achieved?»، «How does she measure success?»، «How do you measure design success without data?»
 
 کودوس در شرکت‌های واقعی استفاده می‌شود؛ فقط در ابرآروان حدود ۵۰۰ نفر کاربرش هستند و ریدیزاین صفحه اصلی‌اش با تست A/B تأیید شد. ریمیت، که طراحی‌اش با من بود، در هفته دیزاین تهران برنده شد. در الگونت برای شرکت‌های بزرگ با بیش از ۲۰۰ نفر پرسنل طراحی می‌کنم و اطلس در دو سه روز از بریف به نسخه لایو رسید.
 
@@ -540,7 +542,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 72. `testing`
 
-نمونه سؤال: «Has she done A/B testing?»
+نمونه سؤال: «Has she done A/B testing?»، «How do you know users like it?»
 
 بله. در کودوس پروتوتایپ صفحه اصلیِ ریدیزاین‌شده را با داشبورد قبلی A/B تست کردم؛ چون پشتش ریسرچ و بنچمارک محکمی بود، نتیجه همان مسیر را تأیید کرد و ریدیزاین اجرا شد. از تست یوزبیلیتی و آنالیتیکس با Hotjar، Maze، Microsoft Clarity و GA4 هم استفاده می‌کنم.
 
@@ -590,7 +592,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 نمونه سؤال: «what's her biggest strength?»، «نقاط قوتش چیه؟»، «نقاط قوت‌تان چیست؟»
 
-سه چیز. تبدیل قوانین پیچیده به فلوهای روشن، مثل نقش‌ها و سطح دسترسی در ERP ازمان یا کیف پول‌ها و ترتیب پرداخت در تمدید. مالکیت کامل محصول، مثل تمدید که تنها طراحش بودم. و هندآف بی‌دردسر: در کودوس منطق، استیت‌ها و حالت‌های خاص هر صفحه را برای تیم فنی مستند کردم.
+سه چیز. تبدیل قوانین پیچیده به فلوهای روشن، مثل نقش‌ها و سطح دسترسی در ERP ازمن یا کیف پول‌ها و ترتیب پرداخت در تمدید. مالکیت کامل محصول، مثل تمدید که تنها طراحش بودم. و هندآف بی‌دردسر: در کودوس منطق، استیت‌ها و حالت‌های خاص هر صفحه را برای تیم فنی مستند کردم.
 
 > Three things. Turning dense rules into clear flows, like roles and permissions in the AzMan ERP or wallets and payment order in Tamdid. Owning a product end to end, as the only designer on Tamdid. And making handoff painless: on Kudos I documented every page’s logic, states and edge cases for engineering.
 
@@ -604,7 +606,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 81. `conflict`
 
-نمونه سؤال: «Tell me about a time she disagreed with a developer»، «با کارفرمای سخت چطور کنار میاد؟»
+نمونه سؤال: «Tell me about a time she disagreed with a developer»، «با کارفرمای سخت چطور کنار میاد؟»، «What do you do when a developer says it can't be built?»
 
 بیشتر اختلاف‌نظرهایم سر فاصله بین طراحی و چیزی بوده که در نهایت پیاده شده، و بستن همین فاصله را بخشی از کار خودم می‌دانم. وقت می‌گذارم تا محدودیت‌های تیم فنی را بفهمم، اما پای فلو و تجربه‌ای که برای کاربر درست است هم می‌ایستم.
 
@@ -676,11 +678,11 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 ## 90. `juggle`
 
-نمونه سؤال: «can she juggle multiple projects at the same time?»
+نمونه سؤال: «can she juggle multiple projects at the same time?»، «How can you work full-time at Algonet and AzMan at the same time?»، «AzMan and Algonet overlap, how?»
 
-بله. تا آذر ۱۴۰۵ کنار الگونت، ازمان و نوین هاست را هم پیش می‌بردم: الگونت تمام‌وقت و حضوری است و آن دو ریموت بودند، برای همین عصرهایم را می‌گرفتند و هیچ‌وقت با هم تداخل نداشتند. حتی به هم کمک می‌کردند: چیزی که در یک پروژه یاد می‌گرفتم، در پروژه بعدی به کار می‌بردم.
+الگونت آن‌سایت است و ازمن ریموت بود، برای همین ساعت‌هایشان روی هم نمی‌افتاد: روزها برای الگونت و عصرها برای ازمن، تا آذر ۱۴۰۵. هر چه در یکی یاد می‌گرفتم، در دیگری به کارم می‌آمد.
 
-> Yes. Until November 2026 I ran Algonet alongside AzMan and Novin Host: Algonet is full-time and on-site, the other two were remote, so they had my evenings and never overlapped. They actually fed each other: what I learned on one project, I brought to the next.
+> Algonet is on-site and AzMan was remote, so they never sat in the same hours: the day belonged to Algonet, and AzMan had my evenings, until November 2026. What I learned in one, I brought to the other.
 
 ## 91. `gap`
 
@@ -746,7 +748,255 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 > I’d rather keep this chat about my work, so I’ll pass on that one. If you’re hiring, I’m happy to tell you how my experience fits your role.
 
-## 99. `contact`
+## 99. `lookingFor`
+
+نمونه سؤال: «What role are you looking for?»، «دنبال چه موقعیتی هستی؟»
+
+دنبال نقش پروداکت دیزاین هستم، به‌صورت ریموت: تمام‌وقت، پاره‌وقت یا پروژه‌ای. محصول‌های پیچیده‌ای که باید ساده شوند را بیشتر از همه دوست دارم و قدم بعدی‌ام لید کردن یک تیم طراحی است.
+
+> A product design role, and remote: full-time, part-time or project-based all work. I’m happiest with complex products that need to feel simple, and leading a design team is the next step I want.
+
+## 100. `level` 🔗
+
+نمونه سؤال: «Are you a senior designer?»، «سطحت چیه؟ سینیوری؟»
+
+ترجیح می‌دهم کارهایم جواب بدهند. بیش از پنج سال تجربه دارم و در محصول‌هایی مثل تمدید و ERP ازمن تنها طراح بودم؛ از اولین ایده تا تحویل به تیم فنی.
+
+> I’d rather let the work answer that. I have more than five years behind me, and on products like Tamdid and AzMan ERP I was the only designer, from the first idea to the handoff.
+
+## 101. `designTask` 📨
+
+نمونه سؤال: «Can you do a design task?»، «تست طراحی قبول می‌کنی؟»
+
+این را با هم هماهنگ کنیم. بریف و زمانی را که در نظر دارید بفرستید تا خودم جواب بدهم.
+
+> Let’s agree on that together. Send me the brief and the time you have in mind, and I’ll answer you myself.
+
+## 102. `priority` 🔗
+
+نمونه سؤال: «How do you prioritize features?»، «چطور اولویت بندی می‌کنی؟»
+
+می‌پرسم کاربر همین حالا چه کاری باید انجام بدهد و همان را اول می‌گذارم. در همگام‌ساز خانه‌های زیادی طراحی کردم تا به یک جمله رسیدم: به چه کسی، چه ساعتی و چرا زنگ بزنم. بقیه منتظر نوبتشان می‌مانند.
+
+> I ask what a person needs to do right now, and that goes first. In Hamgam Saz I tried many home screens, until one sentence was left: who to call, when, and why. Everything else waits its turn.
+
+## 103. `done`
+
+نمونه سؤال: «How do you decide when a design is done?»
+
+وقتی قانون‌هایش هم نوشته شده باشد: چه کسی چه چیزی را می‌بیند، متن دقیق پیام‌ها، و اینکه اگر چیزی درست پیش نرفت چه می‌شود. تا وقتی تیم فنی باید از من بپرسد، تمام نشده است.
+
+> When its rules are written down too: who sees what, the exact words, and what happens when something goes wrong. If an engineer still has to ask me, it isn’t finished.
+
+## 104. `handoff` 🔗
+
+نمونه سؤال: «How do you hand off designs?»
+
+قانون‌ها را کنار صفحه‌ها می‌نویسم: فلوها، استیت‌ها، متن‌های دقیق و استثناها. در کودوس شش نوع یادداشت در فایل طراحی ساختم تا تیم فنی و QA بدون پرسیدن به جواب برسند. بعد هم خروجی را بررسی می‌کنم.
+
+> With the rules next to the screens: flows, states, exact texts and the exceptions. For Kudos I made six kinds of notes in the design file, so engineers and QA could find the answer without asking me. Then I check what gets built.
+
+## 105. `agile`
+
+نمونه سؤال: «Do you work agile or scrum?»
+
+در دورهای کوتاه کار می‌کنم: یک چیز واقعی نشان می‌دهم، ایرادش را می‌شنوم، درستش می‌کنم و دوباره نشان می‌دهم. مشاور سرمایه‌گذاری در یک هفته ۲۷ دور عوض شد. برای تسک‌ها هم با تیم‌هایم از ابزارهایی مثل OpenProject و ClickUp استفاده کرده‌ایم.
+
+> I work in short rounds: show something real, hear what’s wrong, fix that and show it again. Investment Advisor went through 27 rounds in one week. For the tasks, my teams have used tools like OpenProject and ClickUp.
+
+## 106. `uiOrUx`
+
+نمونه سؤال: «UI or UX, which one are you better at?»
+
+هر دو، به این ترتیب: اول اینکه چه اتفاقی باید بیفتد و بعد اینکه چه شکلی باشد. طراح UX کار با محصول را ساده می‌کند؛ من به‌عنوان پروداکت دیزاینر این را هم می‌پرسم که چرا می‌سازیمش و بعد از لانچ چه می‌شود.
+
+> Both, in this order: first what has to happen, then how it looks. A UX designer makes something easy to use. As a product designer, I also ask why we build it and what happens to it after launch.
+
+## 107. `vibeCoding` 🔗
+
+نمونه سؤال: «What is vibe coding?»، «وایب کدینگ یعنی چی؟»
+
+ایده را توضیح می‌دهم، هوش مصنوعی کدش را می‌نویسد و من نتیجه را روی صفحه زنده قضاوت می‌کنم، نه روی عکسش. آیپس و مشاور سرمایه‌گذاری را همین‌طور ساختم. سرعت از هوش مصنوعی است و تصمیم‌ها از من.
+
+> I describe an idea, AI writes the code, and I judge the result on a live screen, not on a picture of one. I made IAPS and Investment Advisor this way. The AI is fast; every decision is still mine.
+
+## 108. `aiFuture`
+
+نمونه سؤال: «Will AI replace designers?»، «به نظرت هوش مصنوعی جای دیزاینر رو می‌گیره؟»
+
+فکر نمی‌کنم. هوش مصنوعی سریع است و خسته نمی‌شود، اما به یک مسیر روشن نیاز دارد. پیدا کردن آن مسیر، و فهمیدن اینکه نتیجه کجا درست نیست، کار دیزاینر است.
+
+> I don’t think so. AI is fast and never tired, but it needs a clear direction. Finding that direction, and noticing when the result is wrong, is the designer’s job.
+
+## 109. `startHere` 🔗
+
+نمونه سؤال: «Which case study should I read first?»، «از کدوم پروژه شروع کنم؟»، «What's your best work?»
+
+بستگی دارد دنبال چه باشید. آیپس برای هوش مصنوعی و دموی زنده، کودوس برای تحقیق و تست، ERP ازمن برای یک سیستم پیچیده و تمدید برای مسیر کامل یک طراح از ایده تا تحویل. اول هر داستان یک نسخه کوتاه هم هست.
+
+> It depends on what you’re curious about. IAPS for AI and a live demo, Kudos for research and testing, AzMan ERP for a complex system, and Tamdid for one designer from idea to handoff. Each story opens with a short version.
+
+## 110. `live` 🔗
+
+نمونه سؤال: «Are these projects live? Can I use them?»، «کدوم پروژه‌ها لانچ شده؟»
+
+این‌ها را همین حالا می‌شود باز کرد: کودوس، ریمیت و کاریار استودیو لایو هستند و آیپس و مشاور سرمایه‌گذاری دموی زنده با داده نمونه دارند. اطلس پشت لاگین در حال استفاده است و تمدید در حال پیاده‌سازی.
+
+> You can open these now: Kudos, Remeet and Kaaryar Studio are live, and IAPS and Investment Advisor have live demos with sample data. Atlas is live behind a login, and Tamdid is being built.
+
+## 111. `beforeAfter` 🔗
+
+نمونه سؤال: «Do you have before and after examples?»
+
+بله، چهار تا: کودوس، نوین هاست، کاریار استودیو و مشاور سرمایه‌گذاری همه بازطراحی بودند. در کودوس و نوین هاست یک خط روی صفحه هست که با کشیدنش قبل و بعد را کنار هم می‌بینید.
+
+> Yes, four of them: Kudos, Novin Host, Kaaryar Studio and Investment Advisor were all redesigns. In Kudos and Novin Host you can pull a line across the screen and see the old and the new side by side.
+
+## 112. `advice`
+
+نمونه سؤال: «Any advice for junior designers?»، «چطور پروداکت دیزاینر بشم؟»
+
+یک مسئله کوچک و واقعی بردارید و تا آخرش بروید. برای من یک پلتفرم آشپزی با دوستانم بود؛ لانچ نشد، ولی همان من را پروداکت دیزاینر کرد. اگر درباره مسیر خودتان سؤالی دارید، برایم بنویسید.
+
+> Take one small, real problem and work on it to the end. For me that was a cooking platform with friends. It never launched, and it still made me a product designer. If you have a question about your own path, write to me.
+
+## 113. `mentorMe` 📨
+
+نمونه سؤال: «Can you mentor me?»
+
+ممنون که از من پرسیدید. کمی از خودتان و چیزی که می‌خواهید رویش کار کنید بنویسید تا خودم جواب بدهم.
+
+> That’s kind of you to ask. Tell me a little about yourself and what you’d like to work on, and I’ll answer you myself.
+
+## 114. `payment` 📨
+
+نمونه سؤال: «How do I pay you?»، «چطور پرداخت کنم؟»
+
+قبل از شروع کار، روی مبلغ و روش پرداخت با هم توافق می‌کنیم تا چیزی غافلگیرتان نکند. کمی از پروژه و محل کارتان بنویسید تا خودم جواب بدهم.
+
+> We agree on the price and the way to pay before any work starts, so there are no surprises. Tell me a little about your project and where you are, and I’ll write to you.
+
+## 115. `character` 🔗
+
+نمونه سؤال: «Who drew the character?»، «این دختره کیه توی سایت؟»
+
+خودم هستم، با همین موهای فر. تصویرها را با هوش مصنوعی از روی چهره واقعی خودم ساختم و بعد یادشان دادم در این سایت راه بروند.
+
+> That’s me, curls and all. The pictures were made with AI from how I really look, and then I taught them to walk through this site.
+
+## 116. `blackHole`
+
+نمونه سؤال: «What does the black hole mean?»
+
+عاشق آسمان شب، فیلم Interstellar و «شب پرستاره» ون‌گوگ هستم. برای همین کل این سایت در یک شب اتفاق می‌افتد و سیاه‌چاله هم ادای احترام کوچکی به همان فیلم است.
+
+> I love the night sky, Interstellar and Van Gogh’s Starry Night. So this whole site happens in one night, and the black hole is my small bow to Interstellar.
+
+## 117. `figmaFiles` 📨
+
+نمونه سؤال: «Can I see your Figma files?»، «فایل فیگما رو می‌فرستی؟»
+
+فایل‌های کاری را نمی‌فرستم، چون بیشترشان متعلق به شرکت‌هایی است که برایشان طراحی کرده‌ام. صفحه‌های مهم در کیس‌استادی‌ها هست و با کمال میل در یک جلسه بیشتر نشان می‌دهم.
+
+> I don’t hand out the working files, because most of them belong to the companies I made them for. The case studies show the screens that matter, and I’m happy to walk you through more in a call.
+
+## 118. `changedMind` 🔗
+
+نمونه سؤال: «Tell me about a time you changed your mind»
+
+در مشاور سرمایه‌گذاری چند نوع پروژه را یکی کردم تا فهرست کوتاه‌تر شود. تمیزتر شد، ولی انتخاب‌های واقعی را از کاربر می‌گرفت. برای همین هر ۷۸ نوع را برگرداندم و به‌جایش جست‌وجو را ساده کردم.
+
+> In Investment Advisor I merged some project types to make a long list shorter. It looked cleaner, but it cost people real choices. So I put all 78 back and made the list easier to search instead.
+
+## 119. `present`
+
+نمونه سؤال: «How do you present your work?»
+
+اول مسئله، بعد تصمیم و بعد صفحه. داستان‌های این سایت هم همین‌طور ساخته شده‌اند و اول هر کدام یک نسخه کوتاه برای کسانی هست که عجله دارند.
+
+> The problem first, then the decision, then the screen. The stories on this site are built the same way, and each one opens with a short version for people in a hurry.
+
+## 120. `ecommerce` 🔗
+
+نمونه سؤال: «Do you have e-commerce experience?»
+
+بله. ازمن یک مارکت‌پلیس کالا و خدمات است که پیشنهادها در آن بین دو طرف رد و بدل می‌شود. تمدید هم شارژ و بسته اینترنت می‌فروشد و در آن خرید دوم را اول طراحی کردم.
+
+> Yes. AzMan is a marketplace for goods and services, with offers that go back and forth. Tamdid sells top-ups and data packages, with the second purchase designed first.
+
+## 121. `darkMode` 🔗
+
+نمونه سؤال: «Have you designed for dark mode?»
+
+بله. تمدید، آیپس و ریمیت هر کدام تم روشن و تیره دارند که روی یک مجموعه کامپوننت ساخته شده‌اند.
+
+> Yes. Tamdid, IAPS and Remeet each have a light and a dark theme, built on one set of parts. In their stories you can switch between the two.
+
+## 122. `privacy`
+
+نمونه سؤال: «Do you save my messages?»، «حرف‌هام ذخیره میشه؟»
+
+این گفت‌وگو در مرورگر خودتان می‌ماند. فقط سؤالی که اینجا جوابش را ندارم، یا پیامی که خودتان بفرستید، به دستم می‌رسد. وقتی کسی به سایت سر می‌زند هم یک خبر کوتاه می‌گیرم: کدام صفحه، از کدام سایت، و با موبایل یا کامپیوتر. نه اینکه چه کسی هستید.
+
+> The chat stays in your browser. Only a question I can’t answer here, or a message you send, comes to me. I also get a short note when someone visits: which page, from which site, and phone or computer. Never who you are.
+
+## 123. `help`
+
+نمونه سؤال: «What can I ask you?»، «؟»، «چی بپرسم؟»
+
+از پروژه‌هایم بپرسید، از روش کارم، سابقه‌ام یا اینکه از کی می‌توانم شروع کنم. اگر نمی‌دانید از کجا شروع کنید، بپرسید کدام داستان را اول بخوانید.
+
+> Ask about my projects, how I work, my experience, or when I can start. Not sure where to begin? Ask which story to read first.
+
+## 124. `recruiter` 🔗
+
+نمونه سؤال: «I'm a recruiter»، «سلام، من ریکروتر هستم»
+
+خوش آمدید! خلاصه‌اش برای شما: پروداکت دیزاینر با بیش از ۵ سال تجربه، دنبال همکاری ریموت و آماده شروع یک ماه بعد از توافق برای نقش تمام‌وقت. رزومه‌ام هم همین‌جاست.
+
+> Welcome! The short version for you: a product designer with 5+ years of experience, looking for remote work, and ready one month after we agree on a full-time role. My CV is right here.
+
+## 125. `speed`
+
+نمونه سؤال: «How fast do you work?»
+
+اولین نسخه زنده اطلس دو تا سه روزه آماده شد و مشاور سرمایه‌گذاری هفت‌روزه. یک محصول کامل زمان بیشتری می‌خواهد: روی تمدید نزدیک به یک سال کار کردم.
+
+> Atlas had a live first version in two to three days, and Investment Advisor took seven. A whole product needs more time: I worked on Tamdid for almost a year.
+
+## 126. `reply`
+
+نمونه سؤال: «When will you reply?»، «کی جواب میدی؟»
+
+پیام‌تان همان لحظه به دستم می‌رسد. ساکن تهرانم و معمولاً از ۱۰ صبح تا ۱۰ شب به وقت تهران در دسترسم.
+
+> Your message reaches me straight away. I’m in Tehran, and I’m around between 10:00 and 22:00 my time.
+
+## 127. `play`
+
+نمونه سؤال: «بازی کنیم؟»
+
+حتماً! ستاره را بگیرید و آرام این‌طرف و آن‌طرف ببرید. چند بار که بشود تشکر می‌کند؛ اگر زیاد بشود، چسب زخم لازم دارد.
+
+> Yes, please! Pick the star up and swing it from side to side. A few times and it says thank you. Too many, and it needs a plaster.
+
+## 128. `alone`
+
+نمونه سؤال: «Did you do this alone?»، «این کار رو تنها انجام دادی؟»
+
+در تمدید، ERP ازمن، همگام‌ساز، نوین هاست و کاریار استودیو تنها طراح بودم. در کودوس کنار مدیر محصول، QA و تیم فنی کار می‌کردم و ریمیت دو طراح داشت. بالای هر داستان، زیر «My part» هم نوشته شده است.
+
+> On Tamdid, AzMan ERP, Hamgam Saz, Novin Host and Kaaryar Studio I was the only designer. On Kudos I worked with a PM, QA and engineers, and Remeet had two designers. Every story says it at the top, under “My part”.
+
+## 129. `siteBug` 📨
+
+نمونه سؤال: «I found a bug on your site»، «سایتت باگ داره»
+
+ممنون که گفتید. چه چیزی دیدید و با چه دستگاهی؟ خودم بررسی‌اش می‌کنم.
+
+> Thank you for telling me. What did you see, and on which device? I’ll look into it myself.
+
+## 130. `contact`
 
 نمونه سؤال: «How can I contact her?»، «Does she have WhatsApp?»، «شماره واتساپش رو داری؟»
 
@@ -754,7 +1004,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 > You can email me at sudabeh.a.zolfikhorram@gmail.com, message me on WhatsApp (+98 991 206 6324) or Telegram (@sudabehzolfikhorram), or find me on LinkedIn: linkedin.com/in/sudabehzolfikhorram2001. Or just write your message here and it’ll come straight to me.
 
-## 100. `cv` 🔗
+## 131. `cv` 🔗
 
 نمونه سؤال: «Can I get her CV?»
 
@@ -762,7 +1012,7 @@ ERP ازمان را از داخل می‌چرخاند: آدم‌ها و نقش�
 
 > Here’s my CV as a PDF. If something you’re looking for isn’t in it, just ask.
 
-## 101. `dribbble`
+## 132. `dribbble`
 
 نمونه‌کارهای کوتاهم در دریبل (dribbble.com/SudabehZolfikhorram) و بیهنس (behance.net/sudabehzolfikh) است و در مدیوم هم می‌نویسم (medium.com/@sudabeh.a.zolfikhorram). کیس‌استادی‌های کامل همین‌جا در سایت است.
 
